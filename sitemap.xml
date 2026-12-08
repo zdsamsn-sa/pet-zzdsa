@@ -1,579 +1,1323 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://pet.zzdsa.com/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/"/>
   </url>
   <url>
-    <loc>https://pet.zzdsa.com/products/probiotic/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://pet.zzdsa.com/types/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/types/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/types/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/types/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/types/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/types/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/types/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/types/"/>
   </url>
   <url>
-    <loc>https://pet.zzdsa.com/products/postbiotic-gel/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://pet.zzdsa.com/products/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/products/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/products/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/products/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/products/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/products/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/products/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/products/"/>
   </url>
   <url>
-    <loc>https://pet.zzdsa.com/products/hairball/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://pet.zzdsa.com/dosage/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/dosage/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/dosage/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/dosage/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/dosage/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/dosage/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/dosage/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/dosage/"/>
   </url>
   <url>
-    <loc>https://pet.zzdsa.com/products/joint-chews/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://pet.zzdsa.com/products/fish-oil/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://pet.zzdsa.com/products/skin-spray/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://pet.zzdsa.com/products/dental/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://pet.zzdsa.com/products/calm-chews/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://pet.zzdsa.com/products/multi-powder/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://pet.zzdsa.com/products/urinary/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://pet.zzdsa.com/products/milk/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://pet.zzdsa.com/products/duo-bundle/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://pet.zzdsa.com/profile/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/profile/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/profile/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/profile/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/profile/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/profile/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/profile/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/profile/"/>
   </url>
   <url>
     <loc>https://pet.zzdsa.com/factory/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/factory/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/factory/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/factory/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/factory/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/factory/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/factory/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/factory/"/>
   </url>
   <url>
     <loc>https://pet.zzdsa.com/quality/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/quality/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/quality/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/quality/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/quality/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/quality/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/quality/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/quality/"/>
   </url>
   <url>
     <loc>https://pet.zzdsa.com/contact/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/contact/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/contact/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/contact/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/contact/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/contact/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/contact/"/>
+  </url>
+  <url>
+    <loc>https://pet.zzdsa.com/shows/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/shows/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/shows/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/shows/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/shows/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/shows/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/shows/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/shows/"/>
+  </url>
+  <url>
+    <loc>https://pet.zzdsa.com/promotions/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/promotions/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/promotions/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/promotions/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/promotions/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/promotions/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/promotions/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/promotions/"/>
+  </url>
+  <url>
+    <loc>https://pet.zzdsa.com/products/probiotic/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/products/probiotic/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/products/probiotic/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/products/probiotic/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/products/probiotic/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/products/probiotic/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/products/probiotic/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/products/probiotic/"/>
+  </url>
+  <url>
+    <loc>https://pet.zzdsa.com/products/postbiotic-gel/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/products/postbiotic-gel/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/products/postbiotic-gel/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/products/postbiotic-gel/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/products/postbiotic-gel/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/products/postbiotic-gel/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/products/postbiotic-gel/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/products/postbiotic-gel/"/>
+  </url>
+  <url>
+    <loc>https://pet.zzdsa.com/products/hairball/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/products/hairball/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/products/hairball/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/products/hairball/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/products/hairball/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/products/hairball/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/products/hairball/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/products/hairball/"/>
+  </url>
+  <url>
+    <loc>https://pet.zzdsa.com/products/joint-chews/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/products/joint-chews/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/products/joint-chews/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/products/joint-chews/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/products/joint-chews/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/products/joint-chews/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/products/joint-chews/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/products/joint-chews/"/>
+  </url>
+  <url>
+    <loc>https://pet.zzdsa.com/products/fish-oil/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/products/fish-oil/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/products/fish-oil/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/products/fish-oil/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/products/fish-oil/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/products/fish-oil/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/products/fish-oil/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/products/fish-oil/"/>
+  </url>
+  <url>
+    <loc>https://pet.zzdsa.com/products/skin-spray/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/products/skin-spray/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/products/skin-spray/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/products/skin-spray/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/products/skin-spray/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/products/skin-spray/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/products/skin-spray/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/products/skin-spray/"/>
+  </url>
+  <url>
+    <loc>https://pet.zzdsa.com/products/dental/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/products/dental/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/products/dental/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/products/dental/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/products/dental/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/products/dental/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/products/dental/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/products/dental/"/>
+  </url>
+  <url>
+    <loc>https://pet.zzdsa.com/products/calm-chews/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/products/calm-chews/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/products/calm-chews/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/products/calm-chews/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/products/calm-chews/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/products/calm-chews/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/products/calm-chews/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/products/calm-chews/"/>
+  </url>
+  <url>
+    <loc>https://pet.zzdsa.com/products/multi-powder/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/products/multi-powder/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/products/multi-powder/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/products/multi-powder/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/products/multi-powder/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/products/multi-powder/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/products/multi-powder/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/products/multi-powder/"/>
+  </url>
+  <url>
+    <loc>https://pet.zzdsa.com/products/urinary/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/products/urinary/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/products/urinary/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/products/urinary/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/products/urinary/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/products/urinary/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/products/urinary/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/products/urinary/"/>
+  </url>
+  <url>
+    <loc>https://pet.zzdsa.com/products/milk/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/products/milk/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/products/milk/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/products/milk/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/products/milk/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/products/milk/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/products/milk/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/products/milk/"/>
+  </url>
+  <url>
+    <loc>https://pet.zzdsa.com/products/duo-bundle/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/products/duo-bundle/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/products/duo-bundle/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/products/duo-bundle/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/products/duo-bundle/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/products/duo-bundle/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/products/duo-bundle/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/products/duo-bundle/"/>
   </url>
   <url>
     <loc>https://pet.zzdsa.com/de/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/"/>
   </url>
   <url>
-    <loc>https://pet.zzdsa.com/de/products/probiotic/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://pet.zzdsa.com/de/types/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/types/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/types/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/types/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/types/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/types/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/types/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/types/"/>
   </url>
   <url>
-    <loc>https://pet.zzdsa.com/de/products/postbiotic-gel/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://pet.zzdsa.com/de/products/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/products/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/products/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/products/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/products/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/products/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/products/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/products/"/>
   </url>
   <url>
-    <loc>https://pet.zzdsa.com/de/products/hairball/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://pet.zzdsa.com/de/dosage/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/dosage/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/dosage/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/dosage/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/dosage/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/dosage/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/dosage/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/dosage/"/>
   </url>
   <url>
-    <loc>https://pet.zzdsa.com/de/products/joint-chews/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://pet.zzdsa.com/de/products/fish-oil/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://pet.zzdsa.com/de/products/skin-spray/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://pet.zzdsa.com/de/products/dental/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://pet.zzdsa.com/de/products/calm-chews/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://pet.zzdsa.com/de/products/multi-powder/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://pet.zzdsa.com/de/products/urinary/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://pet.zzdsa.com/de/products/milk/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://pet.zzdsa.com/de/products/duo-bundle/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://pet.zzdsa.com/de/profile/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/profile/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/profile/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/profile/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/profile/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/profile/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/profile/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/profile/"/>
   </url>
   <url>
     <loc>https://pet.zzdsa.com/de/factory/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/factory/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/factory/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/factory/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/factory/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/factory/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/factory/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/factory/"/>
   </url>
   <url>
     <loc>https://pet.zzdsa.com/de/quality/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/quality/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/quality/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/quality/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/quality/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/quality/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/quality/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/quality/"/>
   </url>
   <url>
     <loc>https://pet.zzdsa.com/de/contact/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/contact/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/contact/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/contact/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/contact/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/contact/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/contact/"/>
+  </url>
+  <url>
+    <loc>https://pet.zzdsa.com/de/shows/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/shows/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/shows/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/shows/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/shows/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/shows/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/shows/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/shows/"/>
+  </url>
+  <url>
+    <loc>https://pet.zzdsa.com/de/promotions/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/promotions/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/promotions/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/promotions/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/promotions/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/promotions/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/promotions/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/promotions/"/>
+  </url>
+  <url>
+    <loc>https://pet.zzdsa.com/de/products/probiotic/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/products/probiotic/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/products/probiotic/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/products/probiotic/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/products/probiotic/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/products/probiotic/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/products/probiotic/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/products/probiotic/"/>
+  </url>
+  <url>
+    <loc>https://pet.zzdsa.com/de/products/postbiotic-gel/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/products/postbiotic-gel/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/products/postbiotic-gel/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/products/postbiotic-gel/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/products/postbiotic-gel/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/products/postbiotic-gel/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/products/postbiotic-gel/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/products/postbiotic-gel/"/>
+  </url>
+  <url>
+    <loc>https://pet.zzdsa.com/de/products/hairball/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/products/hairball/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/products/hairball/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/products/hairball/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/products/hairball/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/products/hairball/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/products/hairball/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/products/hairball/"/>
+  </url>
+  <url>
+    <loc>https://pet.zzdsa.com/de/products/joint-chews/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/products/joint-chews/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/products/joint-chews/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/products/joint-chews/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/products/joint-chews/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/products/joint-chews/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/products/joint-chews/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/products/joint-chews/"/>
+  </url>
+  <url>
+    <loc>https://pet.zzdsa.com/de/products/fish-oil/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/products/fish-oil/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/products/fish-oil/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/products/fish-oil/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/products/fish-oil/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/products/fish-oil/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/products/fish-oil/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/products/fish-oil/"/>
+  </url>
+  <url>
+    <loc>https://pet.zzdsa.com/de/products/skin-spray/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/products/skin-spray/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/products/skin-spray/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/products/skin-spray/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/products/skin-spray/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/products/skin-spray/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/products/skin-spray/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/products/skin-spray/"/>
+  </url>
+  <url>
+    <loc>https://pet.zzdsa.com/de/products/dental/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/products/dental/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/products/dental/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/products/dental/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/products/dental/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/products/dental/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/products/dental/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/products/dental/"/>
+  </url>
+  <url>
+    <loc>https://pet.zzdsa.com/de/products/calm-chews/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/products/calm-chews/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/products/calm-chews/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/products/calm-chews/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/products/calm-chews/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/products/calm-chews/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/products/calm-chews/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/products/calm-chews/"/>
+  </url>
+  <url>
+    <loc>https://pet.zzdsa.com/de/products/multi-powder/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/products/multi-powder/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/products/multi-powder/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/products/multi-powder/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/products/multi-powder/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/products/multi-powder/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/products/multi-powder/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/products/multi-powder/"/>
+  </url>
+  <url>
+    <loc>https://pet.zzdsa.com/de/products/urinary/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/products/urinary/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/products/urinary/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/products/urinary/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/products/urinary/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/products/urinary/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/products/urinary/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/products/urinary/"/>
+  </url>
+  <url>
+    <loc>https://pet.zzdsa.com/de/products/milk/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/products/milk/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/products/milk/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/products/milk/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/products/milk/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/products/milk/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/products/milk/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/products/milk/"/>
+  </url>
+  <url>
+    <loc>https://pet.zzdsa.com/de/products/duo-bundle/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/products/duo-bundle/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/products/duo-bundle/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/products/duo-bundle/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/products/duo-bundle/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/products/duo-bundle/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/products/duo-bundle/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/products/duo-bundle/"/>
   </url>
   <url>
     <loc>https://pet.zzdsa.com/es/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/"/>
   </url>
   <url>
-    <loc>https://pet.zzdsa.com/es/products/probiotic/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://pet.zzdsa.com/es/types/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/types/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/types/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/types/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/types/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/types/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/types/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/types/"/>
   </url>
   <url>
-    <loc>https://pet.zzdsa.com/es/products/postbiotic-gel/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://pet.zzdsa.com/es/products/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/products/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/products/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/products/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/products/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/products/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/products/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/products/"/>
   </url>
   <url>
-    <loc>https://pet.zzdsa.com/es/products/hairball/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://pet.zzdsa.com/es/dosage/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/dosage/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/dosage/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/dosage/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/dosage/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/dosage/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/dosage/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/dosage/"/>
   </url>
   <url>
-    <loc>https://pet.zzdsa.com/es/products/joint-chews/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://pet.zzdsa.com/es/products/fish-oil/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://pet.zzdsa.com/es/products/skin-spray/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://pet.zzdsa.com/es/products/dental/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://pet.zzdsa.com/es/products/calm-chews/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://pet.zzdsa.com/es/products/multi-powder/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://pet.zzdsa.com/es/products/urinary/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://pet.zzdsa.com/es/products/milk/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://pet.zzdsa.com/es/products/duo-bundle/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://pet.zzdsa.com/es/profile/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/profile/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/profile/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/profile/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/profile/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/profile/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/profile/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/profile/"/>
   </url>
   <url>
     <loc>https://pet.zzdsa.com/es/factory/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/factory/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/factory/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/factory/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/factory/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/factory/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/factory/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/factory/"/>
   </url>
   <url>
     <loc>https://pet.zzdsa.com/es/quality/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/quality/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/quality/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/quality/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/quality/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/quality/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/quality/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/quality/"/>
   </url>
   <url>
     <loc>https://pet.zzdsa.com/es/contact/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/contact/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/contact/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/contact/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/contact/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/contact/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/contact/"/>
+  </url>
+  <url>
+    <loc>https://pet.zzdsa.com/es/shows/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/shows/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/shows/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/shows/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/shows/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/shows/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/shows/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/shows/"/>
+  </url>
+  <url>
+    <loc>https://pet.zzdsa.com/es/promotions/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/promotions/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/promotions/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/promotions/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/promotions/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/promotions/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/promotions/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/promotions/"/>
+  </url>
+  <url>
+    <loc>https://pet.zzdsa.com/es/products/probiotic/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/products/probiotic/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/products/probiotic/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/products/probiotic/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/products/probiotic/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/products/probiotic/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/products/probiotic/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/products/probiotic/"/>
+  </url>
+  <url>
+    <loc>https://pet.zzdsa.com/es/products/postbiotic-gel/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/products/postbiotic-gel/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/products/postbiotic-gel/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/products/postbiotic-gel/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/products/postbiotic-gel/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/products/postbiotic-gel/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/products/postbiotic-gel/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/products/postbiotic-gel/"/>
+  </url>
+  <url>
+    <loc>https://pet.zzdsa.com/es/products/hairball/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/products/hairball/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/products/hairball/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/products/hairball/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/products/hairball/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/products/hairball/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/products/hairball/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/products/hairball/"/>
+  </url>
+  <url>
+    <loc>https://pet.zzdsa.com/es/products/joint-chews/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/products/joint-chews/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/products/joint-chews/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/products/joint-chews/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/products/joint-chews/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/products/joint-chews/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/products/joint-chews/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/products/joint-chews/"/>
+  </url>
+  <url>
+    <loc>https://pet.zzdsa.com/es/products/fish-oil/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/products/fish-oil/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/products/fish-oil/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/products/fish-oil/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/products/fish-oil/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/products/fish-oil/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/products/fish-oil/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/products/fish-oil/"/>
+  </url>
+  <url>
+    <loc>https://pet.zzdsa.com/es/products/skin-spray/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/products/skin-spray/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/products/skin-spray/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/products/skin-spray/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/products/skin-spray/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/products/skin-spray/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/products/skin-spray/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/products/skin-spray/"/>
+  </url>
+  <url>
+    <loc>https://pet.zzdsa.com/es/products/dental/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/products/dental/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/products/dental/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/products/dental/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/products/dental/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/products/dental/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/products/dental/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/products/dental/"/>
+  </url>
+  <url>
+    <loc>https://pet.zzdsa.com/es/products/calm-chews/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/products/calm-chews/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/products/calm-chews/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/products/calm-chews/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/products/calm-chews/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/products/calm-chews/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/products/calm-chews/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/products/calm-chews/"/>
+  </url>
+  <url>
+    <loc>https://pet.zzdsa.com/es/products/multi-powder/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/products/multi-powder/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/products/multi-powder/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/products/multi-powder/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/products/multi-powder/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/products/multi-powder/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/products/multi-powder/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/products/multi-powder/"/>
+  </url>
+  <url>
+    <loc>https://pet.zzdsa.com/es/products/urinary/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/products/urinary/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/products/urinary/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/products/urinary/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/products/urinary/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/products/urinary/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/products/urinary/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/products/urinary/"/>
+  </url>
+  <url>
+    <loc>https://pet.zzdsa.com/es/products/milk/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/products/milk/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/products/milk/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/products/milk/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/products/milk/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/products/milk/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/products/milk/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/products/milk/"/>
+  </url>
+  <url>
+    <loc>https://pet.zzdsa.com/es/products/duo-bundle/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/products/duo-bundle/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/products/duo-bundle/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/products/duo-bundle/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/products/duo-bundle/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/products/duo-bundle/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/products/duo-bundle/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/products/duo-bundle/"/>
   </url>
   <url>
     <loc>https://pet.zzdsa.com/ja/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/"/>
   </url>
   <url>
-    <loc>https://pet.zzdsa.com/ja/products/probiotic/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://pet.zzdsa.com/ja/types/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/types/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/types/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/types/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/types/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/types/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/types/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/types/"/>
   </url>
   <url>
-    <loc>https://pet.zzdsa.com/ja/products/postbiotic-gel/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://pet.zzdsa.com/ja/products/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/products/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/products/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/products/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/products/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/products/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/products/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/products/"/>
   </url>
   <url>
-    <loc>https://pet.zzdsa.com/ja/products/hairball/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://pet.zzdsa.com/ja/dosage/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/dosage/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/dosage/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/dosage/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/dosage/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/dosage/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/dosage/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/dosage/"/>
   </url>
   <url>
-    <loc>https://pet.zzdsa.com/ja/products/joint-chews/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://pet.zzdsa.com/ja/products/fish-oil/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://pet.zzdsa.com/ja/products/skin-spray/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://pet.zzdsa.com/ja/products/dental/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://pet.zzdsa.com/ja/products/calm-chews/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://pet.zzdsa.com/ja/products/multi-powder/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://pet.zzdsa.com/ja/products/urinary/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://pet.zzdsa.com/ja/products/milk/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://pet.zzdsa.com/ja/products/duo-bundle/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://pet.zzdsa.com/ja/profile/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/profile/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/profile/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/profile/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/profile/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/profile/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/profile/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/profile/"/>
   </url>
   <url>
     <loc>https://pet.zzdsa.com/ja/factory/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/factory/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/factory/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/factory/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/factory/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/factory/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/factory/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/factory/"/>
   </url>
   <url>
     <loc>https://pet.zzdsa.com/ja/quality/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/quality/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/quality/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/quality/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/quality/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/quality/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/quality/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/quality/"/>
   </url>
   <url>
     <loc>https://pet.zzdsa.com/ja/contact/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/contact/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/contact/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/contact/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/contact/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/contact/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/contact/"/>
+  </url>
+  <url>
+    <loc>https://pet.zzdsa.com/ja/shows/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/shows/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/shows/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/shows/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/shows/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/shows/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/shows/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/shows/"/>
+  </url>
+  <url>
+    <loc>https://pet.zzdsa.com/ja/promotions/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/promotions/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/promotions/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/promotions/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/promotions/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/promotions/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/promotions/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/promotions/"/>
+  </url>
+  <url>
+    <loc>https://pet.zzdsa.com/ja/products/probiotic/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/products/probiotic/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/products/probiotic/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/products/probiotic/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/products/probiotic/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/products/probiotic/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/products/probiotic/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/products/probiotic/"/>
+  </url>
+  <url>
+    <loc>https://pet.zzdsa.com/ja/products/postbiotic-gel/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/products/postbiotic-gel/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/products/postbiotic-gel/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/products/postbiotic-gel/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/products/postbiotic-gel/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/products/postbiotic-gel/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/products/postbiotic-gel/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/products/postbiotic-gel/"/>
+  </url>
+  <url>
+    <loc>https://pet.zzdsa.com/ja/products/hairball/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/products/hairball/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/products/hairball/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/products/hairball/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/products/hairball/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/products/hairball/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/products/hairball/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/products/hairball/"/>
+  </url>
+  <url>
+    <loc>https://pet.zzdsa.com/ja/products/joint-chews/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/products/joint-chews/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/products/joint-chews/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/products/joint-chews/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/products/joint-chews/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/products/joint-chews/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/products/joint-chews/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/products/joint-chews/"/>
+  </url>
+  <url>
+    <loc>https://pet.zzdsa.com/ja/products/fish-oil/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/products/fish-oil/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/products/fish-oil/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/products/fish-oil/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/products/fish-oil/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/products/fish-oil/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/products/fish-oil/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/products/fish-oil/"/>
+  </url>
+  <url>
+    <loc>https://pet.zzdsa.com/ja/products/skin-spray/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/products/skin-spray/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/products/skin-spray/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/products/skin-spray/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/products/skin-spray/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/products/skin-spray/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/products/skin-spray/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/products/skin-spray/"/>
+  </url>
+  <url>
+    <loc>https://pet.zzdsa.com/ja/products/dental/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/products/dental/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/products/dental/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/products/dental/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/products/dental/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/products/dental/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/products/dental/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/products/dental/"/>
+  </url>
+  <url>
+    <loc>https://pet.zzdsa.com/ja/products/calm-chews/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/products/calm-chews/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/products/calm-chews/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/products/calm-chews/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/products/calm-chews/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/products/calm-chews/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/products/calm-chews/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/products/calm-chews/"/>
+  </url>
+  <url>
+    <loc>https://pet.zzdsa.com/ja/products/multi-powder/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/products/multi-powder/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/products/multi-powder/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/products/multi-powder/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/products/multi-powder/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/products/multi-powder/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/products/multi-powder/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/products/multi-powder/"/>
+  </url>
+  <url>
+    <loc>https://pet.zzdsa.com/ja/products/urinary/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/products/urinary/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/products/urinary/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/products/urinary/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/products/urinary/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/products/urinary/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/products/urinary/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/products/urinary/"/>
+  </url>
+  <url>
+    <loc>https://pet.zzdsa.com/ja/products/milk/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/products/milk/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/products/milk/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/products/milk/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/products/milk/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/products/milk/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/products/milk/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/products/milk/"/>
+  </url>
+  <url>
+    <loc>https://pet.zzdsa.com/ja/products/duo-bundle/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/products/duo-bundle/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/products/duo-bundle/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/products/duo-bundle/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/products/duo-bundle/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/products/duo-bundle/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/products/duo-bundle/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/products/duo-bundle/"/>
   </url>
   <url>
     <loc>https://pet.zzdsa.com/pt/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/"/>
   </url>
   <url>
-    <loc>https://pet.zzdsa.com/pt/products/probiotic/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://pet.zzdsa.com/pt/types/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/types/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/types/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/types/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/types/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/types/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/types/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/types/"/>
   </url>
   <url>
-    <loc>https://pet.zzdsa.com/pt/products/postbiotic-gel/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://pet.zzdsa.com/pt/products/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/products/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/products/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/products/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/products/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/products/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/products/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/products/"/>
   </url>
   <url>
-    <loc>https://pet.zzdsa.com/pt/products/hairball/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://pet.zzdsa.com/pt/dosage/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/dosage/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/dosage/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/dosage/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/dosage/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/dosage/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/dosage/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/dosage/"/>
   </url>
   <url>
-    <loc>https://pet.zzdsa.com/pt/products/joint-chews/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://pet.zzdsa.com/pt/products/fish-oil/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://pet.zzdsa.com/pt/products/skin-spray/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://pet.zzdsa.com/pt/products/dental/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://pet.zzdsa.com/pt/products/calm-chews/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://pet.zzdsa.com/pt/products/multi-powder/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://pet.zzdsa.com/pt/products/urinary/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://pet.zzdsa.com/pt/products/milk/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://pet.zzdsa.com/pt/products/duo-bundle/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://pet.zzdsa.com/pt/profile/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/profile/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/profile/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/profile/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/profile/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/profile/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/profile/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/profile/"/>
   </url>
   <url>
     <loc>https://pet.zzdsa.com/pt/factory/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/factory/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/factory/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/factory/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/factory/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/factory/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/factory/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/factory/"/>
   </url>
   <url>
     <loc>https://pet.zzdsa.com/pt/quality/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/quality/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/quality/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/quality/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/quality/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/quality/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/quality/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/quality/"/>
   </url>
   <url>
     <loc>https://pet.zzdsa.com/pt/contact/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/contact/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/contact/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/contact/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/contact/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/contact/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/contact/"/>
+  </url>
+  <url>
+    <loc>https://pet.zzdsa.com/pt/shows/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/shows/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/shows/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/shows/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/shows/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/shows/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/shows/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/shows/"/>
+  </url>
+  <url>
+    <loc>https://pet.zzdsa.com/pt/promotions/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/promotions/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/promotions/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/promotions/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/promotions/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/promotions/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/promotions/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/promotions/"/>
+  </url>
+  <url>
+    <loc>https://pet.zzdsa.com/pt/products/probiotic/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/products/probiotic/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/products/probiotic/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/products/probiotic/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/products/probiotic/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/products/probiotic/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/products/probiotic/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/products/probiotic/"/>
+  </url>
+  <url>
+    <loc>https://pet.zzdsa.com/pt/products/postbiotic-gel/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/products/postbiotic-gel/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/products/postbiotic-gel/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/products/postbiotic-gel/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/products/postbiotic-gel/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/products/postbiotic-gel/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/products/postbiotic-gel/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/products/postbiotic-gel/"/>
+  </url>
+  <url>
+    <loc>https://pet.zzdsa.com/pt/products/hairball/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/products/hairball/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/products/hairball/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/products/hairball/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/products/hairball/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/products/hairball/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/products/hairball/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/products/hairball/"/>
+  </url>
+  <url>
+    <loc>https://pet.zzdsa.com/pt/products/joint-chews/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/products/joint-chews/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/products/joint-chews/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/products/joint-chews/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/products/joint-chews/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/products/joint-chews/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/products/joint-chews/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/products/joint-chews/"/>
+  </url>
+  <url>
+    <loc>https://pet.zzdsa.com/pt/products/fish-oil/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/products/fish-oil/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/products/fish-oil/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/products/fish-oil/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/products/fish-oil/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/products/fish-oil/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/products/fish-oil/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/products/fish-oil/"/>
+  </url>
+  <url>
+    <loc>https://pet.zzdsa.com/pt/products/skin-spray/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/products/skin-spray/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/products/skin-spray/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/products/skin-spray/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/products/skin-spray/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/products/skin-spray/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/products/skin-spray/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/products/skin-spray/"/>
+  </url>
+  <url>
+    <loc>https://pet.zzdsa.com/pt/products/dental/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/products/dental/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/products/dental/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/products/dental/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/products/dental/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/products/dental/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/products/dental/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/products/dental/"/>
+  </url>
+  <url>
+    <loc>https://pet.zzdsa.com/pt/products/calm-chews/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/products/calm-chews/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/products/calm-chews/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/products/calm-chews/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/products/calm-chews/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/products/calm-chews/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/products/calm-chews/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/products/calm-chews/"/>
+  </url>
+  <url>
+    <loc>https://pet.zzdsa.com/pt/products/multi-powder/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/products/multi-powder/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/products/multi-powder/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/products/multi-powder/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/products/multi-powder/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/products/multi-powder/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/products/multi-powder/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/products/multi-powder/"/>
+  </url>
+  <url>
+    <loc>https://pet.zzdsa.com/pt/products/urinary/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/products/urinary/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/products/urinary/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/products/urinary/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/products/urinary/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/products/urinary/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/products/urinary/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/products/urinary/"/>
+  </url>
+  <url>
+    <loc>https://pet.zzdsa.com/pt/products/milk/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/products/milk/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/products/milk/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/products/milk/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/products/milk/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/products/milk/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/products/milk/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/products/milk/"/>
+  </url>
+  <url>
+    <loc>https://pet.zzdsa.com/pt/products/duo-bundle/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/products/duo-bundle/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/products/duo-bundle/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/products/duo-bundle/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/products/duo-bundle/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/products/duo-bundle/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/products/duo-bundle/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/products/duo-bundle/"/>
   </url>
   <url>
     <loc>https://pet.zzdsa.com/zh/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/"/>
   </url>
   <url>
-    <loc>https://pet.zzdsa.com/zh/products/probiotic/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://pet.zzdsa.com/zh/types/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/types/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/types/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/types/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/types/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/types/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/types/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/types/"/>
   </url>
   <url>
-    <loc>https://pet.zzdsa.com/zh/products/postbiotic-gel/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://pet.zzdsa.com/zh/products/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/products/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/products/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/products/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/products/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/products/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/products/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/products/"/>
   </url>
   <url>
-    <loc>https://pet.zzdsa.com/zh/products/hairball/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://pet.zzdsa.com/zh/dosage/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/dosage/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/dosage/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/dosage/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/dosage/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/dosage/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/dosage/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/dosage/"/>
   </url>
   <url>
-    <loc>https://pet.zzdsa.com/zh/products/joint-chews/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://pet.zzdsa.com/zh/products/fish-oil/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://pet.zzdsa.com/zh/products/skin-spray/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://pet.zzdsa.com/zh/products/dental/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://pet.zzdsa.com/zh/products/calm-chews/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://pet.zzdsa.com/zh/products/multi-powder/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://pet.zzdsa.com/zh/products/urinary/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://pet.zzdsa.com/zh/products/milk/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://pet.zzdsa.com/zh/products/duo-bundle/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://pet.zzdsa.com/zh/profile/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/profile/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/profile/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/profile/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/profile/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/profile/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/profile/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/profile/"/>
   </url>
   <url>
     <loc>https://pet.zzdsa.com/zh/factory/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/factory/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/factory/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/factory/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/factory/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/factory/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/factory/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/factory/"/>
   </url>
   <url>
     <loc>https://pet.zzdsa.com/zh/quality/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/quality/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/quality/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/quality/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/quality/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/quality/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/quality/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/quality/"/>
   </url>
   <url>
     <loc>https://pet.zzdsa.com/zh/contact/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/contact/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/contact/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/contact/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/contact/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/contact/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/contact/"/>
+  </url>
+  <url>
+    <loc>https://pet.zzdsa.com/zh/shows/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/shows/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/shows/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/shows/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/shows/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/shows/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/shows/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/shows/"/>
+  </url>
+  <url>
+    <loc>https://pet.zzdsa.com/zh/promotions/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/promotions/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/promotions/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/promotions/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/promotions/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/promotions/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/promotions/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/promotions/"/>
+  </url>
+  <url>
+    <loc>https://pet.zzdsa.com/zh/products/probiotic/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/products/probiotic/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/products/probiotic/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/products/probiotic/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/products/probiotic/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/products/probiotic/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/products/probiotic/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/products/probiotic/"/>
+  </url>
+  <url>
+    <loc>https://pet.zzdsa.com/zh/products/postbiotic-gel/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/products/postbiotic-gel/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/products/postbiotic-gel/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/products/postbiotic-gel/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/products/postbiotic-gel/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/products/postbiotic-gel/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/products/postbiotic-gel/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/products/postbiotic-gel/"/>
+  </url>
+  <url>
+    <loc>https://pet.zzdsa.com/zh/products/hairball/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/products/hairball/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/products/hairball/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/products/hairball/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/products/hairball/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/products/hairball/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/products/hairball/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/products/hairball/"/>
+  </url>
+  <url>
+    <loc>https://pet.zzdsa.com/zh/products/joint-chews/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/products/joint-chews/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/products/joint-chews/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/products/joint-chews/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/products/joint-chews/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/products/joint-chews/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/products/joint-chews/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/products/joint-chews/"/>
+  </url>
+  <url>
+    <loc>https://pet.zzdsa.com/zh/products/fish-oil/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/products/fish-oil/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/products/fish-oil/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/products/fish-oil/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/products/fish-oil/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/products/fish-oil/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/products/fish-oil/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/products/fish-oil/"/>
+  </url>
+  <url>
+    <loc>https://pet.zzdsa.com/zh/products/skin-spray/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/products/skin-spray/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/products/skin-spray/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/products/skin-spray/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/products/skin-spray/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/products/skin-spray/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/products/skin-spray/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/products/skin-spray/"/>
+  </url>
+  <url>
+    <loc>https://pet.zzdsa.com/zh/products/dental/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/products/dental/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/products/dental/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/products/dental/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/products/dental/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/products/dental/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/products/dental/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/products/dental/"/>
+  </url>
+  <url>
+    <loc>https://pet.zzdsa.com/zh/products/calm-chews/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/products/calm-chews/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/products/calm-chews/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/products/calm-chews/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/products/calm-chews/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/products/calm-chews/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/products/calm-chews/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/products/calm-chews/"/>
+  </url>
+  <url>
+    <loc>https://pet.zzdsa.com/zh/products/multi-powder/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/products/multi-powder/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/products/multi-powder/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/products/multi-powder/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/products/multi-powder/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/products/multi-powder/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/products/multi-powder/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/products/multi-powder/"/>
+  </url>
+  <url>
+    <loc>https://pet.zzdsa.com/zh/products/urinary/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/products/urinary/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/products/urinary/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/products/urinary/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/products/urinary/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/products/urinary/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/products/urinary/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/products/urinary/"/>
+  </url>
+  <url>
+    <loc>https://pet.zzdsa.com/zh/products/milk/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/products/milk/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/products/milk/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/products/milk/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/products/milk/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/products/milk/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/products/milk/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/products/milk/"/>
+  </url>
+  <url>
+    <loc>https://pet.zzdsa.com/zh/products/duo-bundle/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/products/duo-bundle/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/products/duo-bundle/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/products/duo-bundle/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/products/duo-bundle/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/products/duo-bundle/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/products/duo-bundle/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/products/duo-bundle/"/>
   </url>
 </urlset>

@@ -1,0 +1,450 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<script>
+/* Image fallback: if an assets/ image fails to load (e.g. this page was
+   deployed without its assets folder), retry the same file from the GitHub
+   CDN mirror, which hosts byte-identical copies of every image. */
+(function () {
+  var CDN = "https://cdn.jsdelivr.net/gh/zdsamsn-sa/pet-zzdsa@main/";
+  document.addEventListener("error", function (e) {
+    var t = e.target;
+    if (!t || t.tagName !== "IMG" || t.dataset.cdnTried) return;
+    var src = t.getAttribute("src") || "";
+    var i = src.indexOf("assets/");
+    if (i < 0) return;
+    t.dataset.cdnTried = "1";
+    t.src = CDN + src.slice(i);
+  }, true);
+})();
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<title>会社概要 | pet-zzdsa — プライベートラベル OEM・MOQ 500</title>
+<meta name="description" content="会社概要" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<link rel="canonical" href="https://pet.zzdsa.com/ja/profile/" />
+<link rel="alternate" hreflang="en" href="https://pet.zzdsa.com/profile/" />
+<link rel="alternate" hreflang="de" href="https://pet.zzdsa.com/de/profile/" />
+<link rel="alternate" hreflang="es" href="https://pet.zzdsa.com/es/profile/" />
+<link rel="alternate" hreflang="ja" href="https://pet.zzdsa.com/ja/profile/" />
+<link rel="alternate" hreflang="pt" href="https://pet.zzdsa.com/pt/profile/" />
+<link rel="alternate" hreflang="zh-CN" href="https://pet.zzdsa.com/zh/profile/" />
+<link rel="alternate" hreflang="x-default" href="https://pet.zzdsa.com/profile/" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="pet-zzdsa" />
+<meta property="og:title" content="会社概要 | pet-zzdsa — プライベートラベル OEM・MOQ 500" />
+<meta property="og:description" content="会社概要" />
+<meta property="og:url" content="https://pet.zzdsa.com/ja/profile/" />
+<meta property="og:image" content="https://cdn.jsdelivr.net/gh/zdsamsn-sa/pet-zzdsa@main/assets/logo/logo-full.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" type="image/png" href="../../assets/logo/logo-favicon.png" />
+<style>
+@font-face{font-family:'Plus Jakarta Sans';font-style:normal;font-weight:400;font-display:swap;src:url(../../assets/fonts/jakarta-400-latin.woff2) format('woff2')}
+:root{--green:#0a6656;--green-deep:#084c46;--green-dark:#063a36;--mint:#e6f2ef;--bg:#f6faf8;--paper:#fff;--ink:#1b2420;--ink-soft:#54685f;--line:#d8e9e3;--card-line:#bcd9cf;--amber:#b97f16;--amber-bg:#fdf3e0;--shadow:0 12px 32px rgba(8,76,70,.10);color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root{--green:#4cb69e;--green-deep:#0d4a43;--green-dark:#09332f;--mint:#122723;--bg:#0d1512;--paper:#16211d;--ink:#eef3ec;--ink-soft:#a9bbae;--line:#23423a;--card-line:#2f574c;--amber:#e0aa4e;--amber-bg:#2e2410}}
+*{box-sizing:border-box}body{margin:0;font-family:"Plus Jakarta Sans",system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
+button,select,input,textarea{font:inherit}img{max-width:100%;display:block}a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-weight:800;line-height:1.18;margin:0;letter-spacing:-.01em}
+.kicker{font-size:.82rem;font-weight:800;color:var(--green);letter-spacing:.14em;margin:0 0 10px;text-transform:uppercase}
+.btn{display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:12px 24px;font-weight:700;text-decoration:none;border:1.5px solid transparent;font-size:.96rem;background:transparent;color:var(--ink)}
+.btn-primary{background:var(--green);color:#fff;border-color:var(--green)}.btn-primary:hover{background:var(--green-deep)}
+.btn-ghost{border-color:var(--card-line);background:var(--paper)}.btn-ghost:hover{border-color:var(--green);color:var(--green)}
+.btn-light{background:#fff;color:var(--green-dark);border-color:#fff}
+.btn-outline-w{border-color:rgba(255,255,255,.55);color:#fff}.btn-outline-w:hover{border-color:#fff}
+.topbar{background:var(--green-dark);color:#dcefe1;font-size:.83rem;font-weight:600}
+.topbar .wrap{display:flex;justify-content:space-between;gap:14px;padding-top:8px;padding-bottom:8px;flex-wrap:wrap}
+.topbar a{color:#fff;text-decoration:none;font-weight:700}.topbar a:hover{text-decoration:underline}
+.co-banner{background:var(--paper);border-bottom:1px solid var(--line)}
+.co-in{display:flex;align-items:center;gap:18px;padding:18px 0;flex-wrap:wrap}
+.co-logo{width:68px;height:68px;object-fit:contain;flex:none}
+.co-name{font-size:1.55rem;font-weight:800;line-height:1.15;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.verified{display:inline-flex;align-items:center;gap:6px;background:var(--mint);color:var(--green-deep);font-size:.76rem;font-weight:800;border-radius:999px;padding:4px 12px}
+.verified svg{width:14px;height:14px;stroke:currentColor;fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.co-meta{margin-top:6px;font-size:.9rem;color:var(--ink-soft);font-weight:600;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.co-meta .dot{color:var(--card-line)}.co-meta b{color:var(--ink)}
+.co-actions{margin-left:auto;display:flex;align-items:center;gap:10px;flex-wrap:wrap}.co-actions .btn{padding:10px 20px}
+.lang-switcher{display:flex;align-items:center;gap:7px;background:var(--mint);border:1.5px solid var(--card-line);border-radius:999px;padding:5px 8px 5px 12px}
+.lang-switcher svg{width:17px;height:17px;stroke:var(--green);fill:none;stroke-width:1.8;flex:none}
+.lang-switcher select{border:0;background:transparent;color:var(--ink);font-weight:800;font-size:.88rem;padding:2px;min-height:1.9rem;cursor:pointer;max-width:9.5rem}
+.storenav{position:sticky;top:0;z-index:60;background:var(--paper);border-bottom:2px solid var(--green);box-shadow:0 4px 18px rgba(8,76,70,.06)}
+.storenav .wrap{display:flex;align-items:stretch;gap:4px;flex-wrap:wrap}
+.storenav nav{display:flex;gap:2px;flex-wrap:wrap}
+.storenav nav a{text-decoration:none;font-weight:700;font-size:.95rem;padding:13px 16px;color:var(--ink);border-bottom:3px solid transparent;margin-bottom:-2px}
+.storenav nav a:hover,.storenav nav a[aria-current="page"]{color:var(--green);border-bottom-color:var(--green)}
+.crumbs{font-size:.86rem;color:var(--ink-soft);font-weight:600;padding:20px 0 0}
+.crumbs a{color:var(--green);text-decoration:none;font-weight:700}.crumbs a:hover{text-decoration:underline}
+section.block{padding:44px 0 8px}
+.sec-head h2{font-size:clamp(1.5rem,3vw,2.05rem)}.sec-head p{color:var(--ink-soft);max-width:46rem;margin:10px 0 0}
+.pd{display:grid;grid-template-columns:1fr 1fr;gap:36px;padding:18px 0 8px;align-items:start}
+.pd-photo{border-radius:18px;overflow:hidden;border:1px solid var(--line);background:#fff}
+.pd-photo img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.pd h1{font-size:clamp(1.7rem,3.4vw,2.4rem)}
+.pd .spec{font-size:1.05rem;font-weight:700;color:var(--green-deep);margin-top:10px}
+@media (prefers-color-scheme:dark){.pd .spec{color:#8fd8c3}}
+.pd .desc{color:var(--ink-soft);margin:12px 0 0;font-size:1rem}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:20px}
+.facts div{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:12px 15px}
+.facts span{display:block;font-size:.76rem;font-weight:800;color:var(--ink-soft);letter-spacing:.05em;text-transform:uppercase}
+.facts b{font-size:1rem}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}
+.chips span{background:var(--mint);border-radius:7px;padding:5px 11px;font-size:.82rem;font-weight:700;color:var(--green-deep)}
+@media (prefers-color-scheme:dark){.chips span{color:#b5e8d5}}
+.pd-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.flora{margin-top:22px;background:var(--mint);border-radius:16px;padding:20px 22px}
+.flora h3{font-size:1.05rem;margin-bottom:6px}.flora p{margin:0;font-size:.93rem;color:var(--ink-soft)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:24px}
+.mini{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:20px}
+.mini h3{font-size:1rem;margin-bottom:10px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:24px}
+.step{background:var(--mint);border-radius:14px;padding:16px}
+.step .n{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--green);color:#fff;font-weight:800;font-size:.85rem;margin-bottom:9px}
+.step b{display:block;font-size:.94rem;margin-bottom:3px}.step span{font-size:.82rem;color:var(--ink-soft);font-weight:600}
+.qstrip{margin-top:26px;background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:24px 26px;display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+.qstrip h3{font-size:1.15rem}.qstrip p{margin:5px 0 0;color:var(--ink-soft);max-width:42rem}
+.qstrip a{margin-left:auto;font-weight:800;color:var(--green);text-decoration:none}.qstrip a:hover{text-decoration:underline}
+.rel-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:22px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;transition:transform .18s ease,box-shadow .18s ease}
+.card:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.card a{text-decoration:none;color:inherit;display:flex;flex-direction:column;height:100%}
+.card img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.card .body{padding:14px 15px 16px;display:flex;flex-direction:column;gap:5px;flex:1}
+.card h3{font-size:.98rem;line-height:1.45}.card .sub{font-size:.82rem;color:var(--ink-soft);font-weight:600}
+.card .go{font-size:.84rem;font-weight:800;color:var(--green);margin-top:auto;padding-top:6px}
+.cta-band{margin-top:34px;background:var(--green-deep);border-radius:22px;padding:32px;color:#e6f2e9;display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+.cta-band h2{color:#fff;font-size:1.5rem}.cta-band p{margin:6px 0 0;color:#c3dcc9;max-width:38rem}
+.cta-band .btn{margin-left:auto}
+.page-hero{padding:38px 0 6px}.page-hero h1{font-size:clamp(1.9rem,4vw,2.7rem)}
+.page-hero .intro{color:var(--ink-soft);max-width:48rem;margin:12px 0 0;font-size:1.02rem}
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:26px}
+.shot{margin:0;background:var(--paper);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.shot img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.shot figcaption{padding:14px 18px}.shot figcaption b{display:block;font-size:.98rem;margin-bottom:3px}
+.shot figcaption span{font-size:.86rem;color:var(--ink-soft)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:24px}
+.stats div{background:var(--mint);border-radius:14px;padding:16px}
+.stats b{display:block;font-size:1.3rem;color:var(--green-deep)}
+@media (prefers-color-scheme:dark){.stats b{color:#8fd8c3}}
+.stats span{font-size:.84rem;color:var(--ink-soft);font-weight:600}
+.prose p{color:var(--ink-soft);margin:0 0 12px;max-width:52rem}.prose p b{color:var(--ink)}
+.pillrow{display:flex;flex-wrap:wrap;gap:9px;margin-top:14px}
+.pillrow span{border:1.5px solid var(--card-line);background:var(--paper);border-radius:999px;padding:8px 16px;font-weight:700;font-size:.92rem}
+.cert-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:24px}
+.cert-grid figure{margin:0;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.cert-grid img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:top}
+.cert-grid figcaption{padding:9px 11px;font-size:.8rem;font-weight:800;color:#063a36;text-align:center}
+.cert-wide{margin-top:22px}.cert-wide img{width:100%;border-radius:14px;border:1px solid var(--line)}
+.cert-wide figcaption{font-size:.84rem;color:var(--ink-soft);margin-top:8px;font-weight:600}
+.qc-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:22px}
+.qc-item{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.qc-item h3{font-size:1rem;margin-bottom:4px}.qc-item p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:34px;margin-top:8px;align-items:start}
+.c-rows{display:grid;gap:12px}
+.c-rows div{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:14px 17px}
+.c-rows span{display:block;font-size:.78rem;color:var(--ink-soft);font-weight:700;letter-spacing:.04em}
+.c-rows b,.c-rows a{font-size:1.02rem;font-weight:700;text-decoration:none}
+.c-rows a{color:var(--green)}.c-rows a:hover{text-decoration:underline}
+.inq-form{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:26px}
+.inq-form h2{font-size:1.15rem}.inq-form .hint{font-size:.86rem;color:var(--ink-soft);margin:6px 0 16px}
+.field{margin-bottom:13px}.field label{display:block;font-size:.83rem;font-weight:700;margin-bottom:5px}
+.field input,.field select,.field textarea{width:100%;border:1.5px solid var(--card-line);border-radius:10px;padding:10px 13px;background:var(--paper);color:var(--ink)}
+.field textarea{min-height:84px;resize:vertical}
+.field-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.inq-form .submit{width:100%;justify-content:center}
+.inq-ok{display:none;background:var(--mint);border-radius:12px;padding:14px 16px;font-size:.9rem;margin-top:14px}
+.inq-ok b{color:var(--green-deep)}.inq-ok a{font-weight:800;color:var(--green)}
+footer.site{margin-top:60px;background:var(--green-dark);color:#c3dcc9;padding:42px 0 28px}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:26px}
+footer.site h4{margin:0 0 12px;color:#fff;font-size:.95rem}
+footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:8px;font-size:.9rem}
+footer.site a{text-decoration:none}footer.site a:hover{text-decoration:underline;color:#fff}
+.foot-base{border-top:1px solid rgba(255,255,255,.15);margin-top:30px;padding-top:18px;font-size:.82rem;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.foot-logo{background:#fff;border-radius:14px;padding:10px 16px;width:230px;max-width:100%;height:auto;margin-bottom:16px}
+@media (max-width:1020px){.grid3,.rel-grid{grid-template-columns:repeat(2,1fr)}.cert-grid{grid-template-columns:repeat(3,1fr)}.foot-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:820px){.pd,.gallery,.contact-grid{grid-template-columns:1fr}.grid3,.steps,.qc-grid{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}.rel-grid{grid-template-columns:1fr 1fr}.cert-grid{grid-template-columns:repeat(2,1fr)}.field-row{grid-template-columns:1fr}.co-actions{margin-left:0}.cta-band .btn,.qstrip a{margin-left:0}}
+@media (max-width:430px){.rel-grid{grid-template-columns:1fr}.co-name{font-size:1.35rem}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+.store-search{margin-left:auto;display:flex;align-items:center;gap:8px;padding:7px 0}
+.store-search input{border:1.5px solid var(--card-line);border-radius:999px;padding:8px 16px;background:var(--paper);color:var(--ink);width:230px;max-width:56vw}
+.store-search input:focus-visible{outline:2px solid var(--green);outline-offset:1px}
+.store-search button{background:var(--green);color:#fff;border:0;border-radius:999px;padding:8px 18px;font-weight:700;cursor:pointer}
+.store-search button:hover{background:var(--green-deep)}
+footer.site address{font-style:normal;font-size:.9rem;margin-top:12px;line-height:1.75}
+footer.site address a{font-weight:700}
+.cert-stage{margin:22px 0 0}
+.cert-stage img{width:100%;height:auto;border-radius:14px;border:1px solid var(--line)}
+.cert-stage figcaption{font-size:.88rem;color:var(--ink-soft);margin-top:9px}
+.cert-stage figcaption b{display:block;color:var(--ink);font-size:.95rem;margin-bottom:2px}
+@media (max-width:820px){.store-search{margin-left:0;width:100%}.store-search input{flex:1;width:auto;max-width:none}}
+
+/* Section styles carried over from the homepage */
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.kicker{font-size:.82rem;font-weight:800;color:var(--green);letter-spacing:.14em;margin:0 0 10px;text-transform:uppercase}
+@media (prefers-color-scheme: dark){.kicker{color:#8fd8c3}}
+.topbar .wrap{display:flex;justify-content:space-between;gap:14px;padding-top:8px;padding-bottom:8px;flex-wrap:wrap}
+.storenav .wrap{display:flex;align-items:stretch;gap:4px;flex-wrap:wrap}
+.hero2 .wrap{display:grid;grid-template-columns:1.08fr .92fr;gap:38px;align-items:center;padding-top:18px;padding-bottom:18px}
+section.block{padding:54px 0 8px;scroll-margin-top:170px}
+.sec-head h2{font-size:clamp(1.6rem,3vw,2.2rem)}
+.sec-head p{color:var(--ink-soft);max-width:46rem;margin:10px 0 0}
+.profile-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:34px;margin-top:24px;align-items:start}
+.profile-txt p{margin:0 0 12px;color:var(--ink-soft);font-size:.98rem}
+.profile-txt p:first-child{color:var(--ink)}
+.readmore-btn{background:none;border:0;color:var(--green);font-weight:800;padding:6px 0;font-size:.92rem}
+.readmore-btn:hover{text-decoration:underline}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:26px}
+.shot{margin:0;background:var(--paper);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.shot img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.shot figcaption{padding:14px 18px}
+.shot figcaption b{display:block;font-size:.98rem;margin-bottom:3px}
+.shot figcaption span{font-size:.85rem;color:var(--ink-soft)}
+.fine-note{font-size:.82rem;color:var(--ink-soft);margin:12px 0 0}
+.card .sub{font-size:.8rem;color:var(--ink-soft);font-weight:600;line-height:1.45}
+.trustbar .wrap{display:flex;flex-wrap:wrap;gap:10px 26px;padding-top:14px;padding-bottom:14px;align-items:center}
+.media-slots{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px}
+.slot{position:relative;border-radius:18px;overflow:hidden;border:1px solid var(--line);background:var(--green-deep);min-height:210px}
+.slot>img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55}
+.slot .fade2{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;animation:hfade 8s infinite}
+.slot .fade2.d2{animation-delay:4s}
+.slot .slot-in{position:relative;z-index:2;height:100%;display:flex;flex-direction:column;justify-content:flex-end;padding:18px 20px;color:#fff;background:linear-gradient(0deg,rgba(6,58,54,.88),rgba(6,58,54,.05) 65%)}
+.slot .slot-tag{align-self:flex-start;background:#fff;color:var(--green-dark);font-size:.76rem;font-weight:800;border-radius:999px;padding:5px 12px;margin-bottom:auto;display:inline-flex;align-items:center;gap:7px}
+.slot .play{width:52px;height:52px;border-radius:50%;background:rgba(255,255,255,.92);display:grid;place-items:center;margin-bottom:12px;animation:pulse 1.8s infinite}
+.slot .play svg{width:22px;height:22px;fill:var(--green-deep);margin-left:3px}
+.slot b{font-size:1.02rem;display:block}
+.slot span{font-size:.85rem;color:#cfe6d6}
+@media (max-width:820px){.types-grid,.dosage-grid,.media-slots{grid-template-columns:1fr}
+.hero2 .wrap,.profile-grid,.certs-flex,.inquiry{grid-template-columns:1fr}
+.gallery{grid-template-columns:1fr}}
+.hero-slide-plain .wrap{padding-top:44px;padding-bottom:52px}
+@media (max-width:820px){section.block,.cert-banner{scroll-margin-top:240px}}
+.why-banner{margin-top:26px;background:linear-gradient(118deg,var(--green-dark),var(--green-deep) 60%,#0a5a4a);border-radius:22px;padding:30px;color:#e6f2e9}
+.why-banner h3{color:#fff;font-size:1.35rem}
+.why-banner .sub{color:#c3dcc9;margin:6px 0 0;font-size:.92rem}
+.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:20px}
+.why-cell{display:flex;gap:12px;align-items:flex-start;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:15px 16px}
+.why-cell svg{width:26px;height:26px;stroke:#c9a227;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.why-cell b{display:block;color:#fff;font-size:.96rem}
+.why-cell span{font-size:.82rem;color:#c3dcc9}
+.buyers{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.buyers span{border:1.5px solid var(--card-line);background:var(--paper);border-radius:999px;padding:9px 18px;font-weight:800;font-size:.92rem}
+.buyers span b{color:var(--green)}
+.tour{margin-top:18px;background:var(--paper);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.tour-tabs{display:flex;gap:6px;padding:12px 14px 0;flex-wrap:wrap}
+.tour-tabs button{border:1.5px solid var(--card-line);background:var(--paper);border-radius:999px;padding:8px 18px;font-weight:800;font-size:.9rem}
+.tour-tabs button[aria-selected="true"]{background:var(--green);border-color:var(--green);color:#fff}
+.tour-stage{position:relative;margin:12px 14px 14px;border-radius:12px;overflow:hidden;background:var(--green-deep)}
+.tour-stage img{width:100%;aspect-ratio:16/8;object-fit:cover}
+.tour-stage .tour-cap{position:absolute;left:0;right:0;bottom:0;background:linear-gradient(0deg,rgba(6,58,54,.92),rgba(6,58,54,0));color:#fff;padding:34px 18px 13px;font-size:.9rem}
+.tour-fs{position:absolute;top:10px;right:10px;background:rgba(6,58,54,.88);color:#fff;border:0;border-radius:999px;padding:8px 16px;font-weight:800;font-size:.82rem;min-height:0}
+.tour-stage:fullscreen img{height:100%;aspect-ratio:auto}
+@media (max-width:820px){.mini-cards,.why-grid,.cert-thumbs{grid-template-columns:1fr}}
+@keyframes hfade{0%{opacity:0}4%{opacity:1}25%{opacity:1}29%{opacity:0}100%{opacity:0}}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
+.sec-head h1{font-size:clamp(1.5rem,3vw,2.05rem)}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="wrap">
+  <span>工場直販ペットサプリメント · OEM / ODM · MOQ 500 · 30カ国以上へ供給</span>
+  <span><a href="mailto:pet@zzdsa.com">pet@zzdsa.com</a> · <a href="tel:+14808185845">+1 480 818 5845</a> · <a href="../contact/">見積もりを取得</a></span>
+</div></div>
+<div class="co-banner"><div class="wrap co-in">
+  <img class="co-logo" src="../../assets/logo/logo-emblem.png" alt="" width="68" height="68" />
+  <div>
+    <div class="co-name"><span>pet-zzdsa</span>
+      <span class="verified"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>認証済みサプライヤー</span></span>
+    </div>
+    <div class="co-meta"><span>中国・河南省鄭州</span><span class="dot">·</span><span><b>プロバイオティクス · 関節ソフトチュウ · フィッシュオイル · 皮膚・被毛 · 総合栄養</b></span></div>
+  </div>
+  <div class="co-actions">
+    <label class="lang-switcher" title="Market">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3Z"/></svg>
+      <select id="marketSelect" aria-label="Market"><option value="us">US · English</option><option value="de">DE · Deutsch</option><option value="es">ES · Español</option><option value="ja" selected>日本 · 日本語</option><option value="pt">BR · Português</option><option value="zh">中国 · 中文</option></select>
+    </label>
+    <a class="btn btn-primary" href="../contact/">サプライヤーに連絡</a>
+    <a class="btn btn-ghost" href="https://wa.me/14808185845?text=%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF%20pet-zzdsa%E3%80%81%E3%83%97%E3%83%A9%E3%82%A4%E3%83%99%E3%83%BC%E3%83%88%E3%83%A9%E3%83%99%E3%83%AB%E3%81%AE%E3%83%9A%E3%83%83%E3%83%88%E3%82%B5%E3%83%97%E3%83%AA%E3%83%A1%E3%83%B3%E3%83%88%EF%BC%88MOQ%20500%EF%BC%89%E3%81%AE%E8%A6%8B%E7%A9%8D%E3%82%82%E3%82%8A%E3%82%92%E3%81%8A%E9%A1%98%E3%81%84%E3%81%97%E3%81%BE%E3%81%99%E3%80%82" target="_blank" rel="noopener">今すぐチャット</a>
+  </div>
+</div></div>
+<div class="storenav"><div class="wrap"><nav aria-label="Store navigation"><a href="../">ホーム</a><a href="../types/">製品タイプ</a><a href="../products/">製品</a><a href="../dosage/">剤形カスタマイズ</a><a href="../profile/" aria-current="page">会社概要</a><a href="../factory/">工場</a><a href="../quality/">品質と認証</a><a href="../contact/">お問い合わせ</a><a href="../shows/">展示会事例</a><a href="../promotions/">プロモーション</a></nav><form class="store-search" id="storeSearch" role="search" data-home="../"><input type="search" id="searchInput" list="prodList" placeholder="店舗内で製品を検索…" aria-label="店舗内検索" /><datalist id="prodList"><option value="Live-Flora™ プロバイオティクスパウダー"></option><option value="ポストバイオティクス スージングジェル"></option><option value="ヘアボールコントロールペースト"></option><option value="関節ケア ソフトチュウ"></option><option value="天然フィッシュオイル ソフトジェル"></option><option value="スキン＆コート スプレー"></option><option value="デンタルスティック（犬用）"></option><option value="カーミングチュウ"></option><option value="デイリー総合ビタミンパウダー"></option><option value="クランベリー泌尿器ケアチュウ"></option><option value="ヤギミルクパウダー"></option><option value="デュオ ウェルネス ギフトボックス"></option></datalist><button type="submit">検索</button></form></div></div>
+<script>
+"use strict";
+var SEARCH_PRODUCTS = [{"u": "../products/probiotic/", "n": ["Live-Flora™ 益生菌粉", "Live-Flora™ プロバイオティクスパウダー", "Live-Flora™ Probiotic Powder", "Probiotic Complete Powder"]}, {"u": "../products/postbiotic-gel/", "n": ["ポストバイオティクス スージングジェル", "Postbiotics Gel 15ml", "Postbiotics Soothing Gel", "后生元调理凝胶"]}, {"u": "../products/hairball/", "n": ["ヘアボールコントロールペースト", "化毛营养膏", "Hairball Control Paste"]}, {"u": "../products/joint-chews/", "n": ["关节养护软咀嚼", "関節ケア ソフトチュウ", "Hip & Joint Soft Chews"]}, {"u": "../products/fish-oil/", "n": ["Wild Fish Oil Softgels", "天然フィッシュオイル ソフトジェル", "野生深海鱼油软胶囊"]}, {"u": "../products/skin-spray/", "n": ["スキン＆コート スプレー", "Skin & Coat Spray 200ml", "Skin & Coat Spray", "皮毛护理喷雾"]}, {"u": "../products/dental/", "n": ["洁齿磨牙棒", "デンタルスティック（犬用）", "Dental Sticks for Dogs"]}, {"u": "../products/calm-chews/", "n": ["カーミングチュウ", "舒缓咀嚼片", "Calming Chews"]}, {"u": "../products/multi-powder/", "n": ["Daily Multivitamin Powder", "デイリー総合ビタミンパウダー", "每日综合维生素粉"]}, {"u": "../products/urinary/", "n": ["クランベリー泌尿器ケアチュウ", "Cranberry Urinary Chews", "蔓越莓泌尿咀嚼片"]}, {"u": "../products/milk/", "n": ["幼宠羊奶粉", "ヤギミルクパウダー", "Goat Milk Powder"]}, {"u": "../products/duo-bundle/", "n": ["デュオ ウェルネス ギフトボックス", "Duo Wellness Gift Box", "犬猫健康组合礼盒"]}];
+document.getElementById("storeSearch").addEventListener("submit", function(e){
+  e.preventDefault();
+  var q = document.getElementById("searchInput").value.trim().toLowerCase();
+  if (q){ for (var i=0;i<SEARCH_PRODUCTS.length;i++){ var ns = SEARCH_PRODUCTS[i].n;
+    for (var j=0;j<ns.length;j++){ var n = ns[j].toLowerCase();
+      if (n === q || n.indexOf(q) >= 0 || q.indexOf(n) >= 0){ window.location.href = SEARCH_PRODUCTS[i].u; return; } } } }
+  window.location.href = "../#products";
+});
+</script>
+<script>
+"use strict";
+var MARKET_DIRS = {us:"", de:"de/", es:"es/", ja:"ja/", pt:"pt/", zh:"zh/"};
+document.getElementById("marketSelect").addEventListener("change", function(){
+  window.location.href = "../../" + (MARKET_DIRS[this.value] || "") + "profile/";
+});
+</script>
+<main>
+<section class="block wrap" id="profile">
+    <div class="sec-head">
+      <p class="kicker" data-i18n-entry="公司简介">会社概要</p>
+      <h1 data-i18n-entry="公司简介">会社概要</h1>
+    </div>
+    <div class="profile-grid">
+      <div class="profile-txt">
+        <p data-i18n-entry="泽达宠物是位于河南郑州的宠物保健品 OEM/ODM 制造商，拥有 15+ 年生产经验，产品出口 30+ 国家和地区。我们专注于宠物益生菌、关节、皮毛、口腔与日常营养产品，支持贴牌、私有品牌与定制配方，贴牌起订量 MOQ 500 件 / SKU，样品 7 天内寄出。">pet-zzdsaは中国・河南省鄭州にあるペットサプリメントのOEM/ODMメーカーで、生産実績15年以上、30以上の国と地域へ輸出しています。ペット用プロバイオティクス、関節、皮膚・被毛、口腔、日常栄養製品に特化し、プライベートラベルとカスタム処方に対応。プライベートラベルはSKUあたりMOQ 500個から、サンプルは7日以内に発送します。</p>
+        <p id="profileMore" hidden="" data-i18n-entry="核心技术 Live-Flora™ 采用微囊包埋工艺与芽孢菌株 Bacillus coagulans GBI-30, 6086：益生菌在加工与货架期内保持休眠、在肠道中激活，标签保证 500 亿 CFU 活菌数至 24 个月保质期末，并逐批提供实验室检测报告。工厂持有营业执照、饲料生产许可证、美国 FDA 注册与 HACCP 体系认证，欢迎视频验厂与实地验厂。">中核技術Live-Flora™は、マイクロカプセル化と芽胞形成菌Bacillus coagulans GBI-30, 6086を組み合わせています。プロバイオティクスは加工と保存期間中は休眠し、腸内で活性化。ラベルでは24ヶ月の賞味期限末まで500億CFUを保証し、全バッチにラボレポートを添付します。工場は営業許可証、飼料生産許可証、米国FDA登録、HACCP認証を保有し、動画監査と現地監査を歓迎します。</p>
+        <button class="readmore-btn" id="readMoreBtn" type="button" aria-expanded="false" data-i18n-entry="展开全部">続きを読む</button>
+        <div class="gallery" style="margin-top:20px">
+          <figure class="shot">
+            <img src="../../assets/images/factory-line.webp" alt="クリーンルーム内のペットサプリメント充填・ラベルライン" loading="lazy" decoding="async" data-alt-entry="洁净车间内的宠物保健品灌装与贴标生产线">
+            <figcaption><b data-i18n-entry="洁净车间 · 灌装贴标线">クリーンルーム · 充填・ラベルライン</b><span data-i18n-entry="灌装、封盖、贴标一条线完成，批号与生产日期逐瓶可追溯。">充填、キャッピング、ラベル貼りを1ラインで完結。バッチ番号と製造日はボトルごとに追跡可能。</span></figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="../../assets/images/factory-lab.jpg" alt="ラボの品質検査担当者がサンプルチューブを検査中" loading="lazy" decoding="async" data-alt-entry="实验室质检人员正在检测样品试管">
+            <figcaption><b data-i18n-entry="自有实验室 · 批次质检">自社ラボ · バッチ品質検査</b><span data-i18n-entry="CFU 计数、重金属、微生物与水分逐批检测，结果写入随单 COA。">CFU数、重金属、微生物、水分をバッチごとに検査し、結果は出荷時のCOAに記載します。</span></figcaption>
+          </figure>
+        </div>
+        <p class="fine-note" data-i18n-entry="车间与实验室照片为生产场景示意；欢迎预约视频验厂或实地验厂，亲眼看产线、实验室与质检流程。">工場とラボの写真は生産シーンのイメージです。ライブ動画監査または現地訪問を予約して、ライン、ラボ、品質管理をご自身でご確認ください。</p>
+      </div>
+      <div>
+        <h3 style="font-size:1.15rem;margin-bottom:6px" data-i18n-entry="我们服务谁">お取引先について</h3>
+        <p style="margin:0;color:var(--ink-soft);font-size:.93rem" data-i18n-entry="五类客户用同一套工厂能力，按各自渠道调整包装、单证与交期：">5タイプのお客様が同じ工場能力を共有し、チャネルごとに包装・書類・納期を調整します：</p>
+        <div class="buyers">
+          <span data-i18n-entry="全球品牌方">グローバルブランド</span>
+          <span data-i18n-entry="进出口商">輸出入業者</span>
+          <span data-i18n-entry="零售商">小売業者</span>
+          <span data-i18n-entry="电商平台">ECプラットフォーム</span>
+          <span data-i18n-entry="兽医诊所">動物病院</span>
+        </div>
+        <p style="margin:14px 0 0;color:var(--ink-soft);font-size:.93rem">品牌方做贴牌与定制配方，进出口商走现货配方快速出货，零售商与电商平台用小批量多 SKU 测款，兽医诊所采购有 COA 背书的肠胃与关节护理线。</p>
+      </div>
+    </div>
+
+    <!-- WHY CHOOSE US BANNER -->
+    <div class="why-banner">
+      <p class="kicker" style="color:#c9a227" data-i18n-entry="为什么选择我们">選ばれる理由</p>
+      <h3 data-i18n-entry="为什么选择我们">選ばれる理由</h3>
+      <p class="sub" data-i18n-entry="六项能力支撑每一笔 OEM/ODM 订单，从配方到单证一次对接完成。">6つの能力がすべてのOEM/ODM受注を支えます。処方から書類まで一括対応。</p>
+      <div class="why-grid">
+        <div class="why-cell"><svg viewbox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10"></path><circle cx="19" cy="17" r="2"></circle></svg><div><b data-i18n-entry="一站式 OEM/ODM 方案">ワンストップOEM/ODM</b><span data-i18n-entry="配方、剂型、包装、单证一个窗口对接">処方・剤型・包装・書類を一つの窓口で対応</span></div></div>
+        <div class="why-cell"><svg viewbox="0 0 24 24"><circle cx="8" cy="9" r="3.2"></circle><circle cx="16.5" cy="10" r="2.6"></circle><path d="M3.5 20c.6-3 2.4-4.5 4.5-4.5S11.9 17 12.5 20M14 15.8c2.8-.4 5.4 1.2 6.2 4.2"></path></svg><div><b data-i18n-entry="犬猫全品类">犬猫フルラインナップ</b><span data-i18n-entry="只做犬猫：肠胃、关节、皮毛、口腔、日常营养">犬猫専用：消化・関節・皮膚被毛・口腔・日常栄養</span></div></div>
+        <div class="why-cell"><svg viewbox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3.5 2"></path></svg><div><b data-i18n-entry="15+ 年经验">15年以上の経験</b><span data-i18n-entry="宠物保健品制造 15+ 年，出口 30+ 国家">ペットサプリ製造15年以上、30カ国以上へ輸出</span></div></div>
+        <div class="why-cell"><svg viewbox="0 0 24 24"><path d="M9 3c4 3 4 6 0 9s-4 6 0 9M15 3c-4 3-4 6 0 9s4 6 0 9M7 8h10M7 16h10"></path></svg><div><b data-i18n-entry="成熟配方与活菌技术">実績処方と生菌技術</b><span data-i18n-entry="Live-Flora™ 微囊包埋，Bacillus coagulans GBI-30, 6086，500 亿 CFU 保证到保质期末">Live-Flora™マイクロカプセル化、Bacillus coagulans GBI-30, 6086、賞味期限末まで500億CFU保証</span></div></div>
+        <div class="why-cell"><svg viewbox="0 0 24 24"><path d="M4 5h16v14H4z"></path><path d="M8 9h8M8 13h5"></path><path d="M16.5 16.5l2 2"></path></svg><div><b data-i18n-entry="全程可追溯">完全なトレーサビリティ</b><span data-i18n-entry="原料、批号、检测逐批留档，COA 随货同行">原料・ロット・検査をロットごとに保管し、COAを同梱出荷</span></div></div>
+        <div class="why-cell"><svg viewbox="0 0 24 24"><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6l7-3Z"></path><path d="M9 12l2 2 4-4"></path></svg><div><b data-i18n-entry="认证体系">認証体制</b><span data-i18n-entry="HACCP、美国 FDA 注册、饲料生产许可、AAA 信用">HACCP、米国FDA登録、飼料生産許可、AAA信用格付け</span></div></div>
+      </div>
+    </div>
+
+    <!-- COMPANY VIDEO + VIRTUAL TOUR -->
+    <div class="media-slots">
+      <!-- Factory video slot (60-90 sec): when the factory YouTube link is provided, replace this .slot with the YouTube embed iframe. -->
+      <div class="slot" data-video-slot="youtube-embed">
+        <img class="bg" src="../../assets/images/factory-line.webp" alt="工場動画枠：ライン写真カルーセル（動画待ち）" loading="lazy" decoding="async" data-alt-entry="工厂视频位：生产线图片轮播（待视频替换）">
+        <img class="fade2" src="../../assets/images/factory-lab.jpg" alt="" loading="lazy" decoding="async" aria-hidden="true">
+        <img class="fade2 d2" src="../../assets/images/factory-fill.jpg" alt="" loading="lazy" decoding="async" aria-hidden="true">
+        <div class="slot-in">
+          <span class="slot-tag" data-i18n-entry="工厂视频位 · 60–90 秒">工場動画 · 60〜90秒</span>
+          <span class="play" aria-hidden="true"><svg viewbox="0 0 24 24"><path d="M8 5v14l11-7z"></path></svg></span>
+          <b data-i18n-entry="工厂视频（60–90 秒）">工場動画（60〜90秒）</b>
+          <span data-i18n-entry="这里预留 60–90 秒工厂视频的 YouTube 嵌入位：原料进场、混合与冷压、实验室测 CFU、包装、仓库一次看完。视频由工厂提供后替换到这里；现在先用车间、实验室图片轮播展示，不使用任何外部工厂视频。">ここは60〜90秒の工場動画（YouTube埋め込み）の予約枠です。原料の搬入、混合とコールドプレス、ラボでのCFU測定、包装、倉庫までを一本で。工場から動画が届き次第ここに差し替えます。それまでは作業場とラボの写真カルーセルで代替し、他社工場の動画は使いません。</span>
+        </div>
+      </div>
+      <div class="slot">
+        <img class="bg" src="../../assets/images/prod-chews.webp" alt="関節ケアソフトチュウのアニメーション枠" loading="lazy" decoding="async" data-alt-entry="关节养护软咀嚼产品动图位">
+        <img class="fade2 d2" src="../../assets/images/prod-fishoil.webp" alt="" loading="lazy" decoding="async" aria-hidden="true">
+        <div class="slot-in">
+          <span class="slot-tag" data-i18n-entry="动图位">アニメーション枠</span>
+          <b data-i18n-entry="产品动图位">製品アニメーション枠</b>
+          <span data-i18n-entry="等用户提供产品动图后替换，现为产品图片自动轮播。">製品アニメーションが提供され次第差し替えます。現在は製品写真の自動ローテーションです。</span>
+        </div>
+      </div>
+    </div>
+    <div class="tour" id="factoryTour">
+      <div style="padding:16px 18px 0">
+        <h3 style="font-size:1.12rem" data-i18n-entry="虚拟工厂导览">バーチャル工場ツアー</h3>
+        <p style="margin:4px 0 0;font-size:.88rem;color:var(--ink-soft)" data-i18n-entry="切换标签在线看车间、实验室与办公区，点右上角可全屏查看。照片为工厂场景图，正式导览素材更新后同步替换。">タブ切り替えで工場・ラボ・オフィスをご覧いただけます。右上ボタンで全画面表示。写真は工場シーンで、公式素材に順次更新します。</p>
+      </div>
+      <div class="tour-tabs" role="tablist" aria-label="バーチャルツアーエリア" data-aria-entry="虚拟工厂导览区域">
+        <button type="button" role="tab" aria-selected="true" data-tour="workshop" data-i18n-entry="生产车间">生産工場</button>
+        <button type="button" role="tab" aria-selected="false" data-tour="lab" data-i18n-entry="实验室">ラボ</button>
+        <button type="button" role="tab" aria-selected="false" data-tour="office" data-i18n-entry="办公区">オフィス</button>
+      </div>
+      <div class="tour-stage" id="tourStage">
+        <img id="tourImg" src="../../assets/images/factory-line.webp" alt="バーチャルツアー：充填・ラベリングライン" loading="lazy" decoding="async" data-alt-entry="虚拟导览：生产车间灌装贴标线">
+        <button type="button" class="tour-fs" id="tourFs" data-i18n-entry="⛶ 全屏查看">⛶ 全画面で見る</button>
+        <div class="tour-cap" id="tourCap" data-i18n-entry="生产车间：灌装、封盖、贴标一条线完成，批号逐瓶可追溯。">生産工場：充填・キャップ・ラベリングを一ラインで完結し、ロット番号はボトルごとに追跡可能。</div>
+      </div>
+    </div>
+  </section>
+  
+</main>
+<footer class="site"><div class="wrap">
+  <div class="foot-grid">
+    <div>
+      <img class="foot-logo" src="../../assets/logo/logo-full.png" alt="pet-zzdsa" />
+      <h4>pet-zzdsa · ペットサプリメント工場</h4>
+      <p style="margin:0;font-size:.9rem">ペットサプリメントメーカー：Live-Flora™生菌テクノロジー、GMP／ISO 22000／BRCGS／HACCP認証。30カ国以上のブランド、代理店、小売店へOEM/ODMと定番品の卸売を提供。</p>
+      <address>中国・鄭州<br/>メール：<a href="mailto:pet@zzdsa.com">pet@zzdsa.com</a><br/>電話 / WhatsApp：<a href="tel:+14808185845">+1 480 818 5845</a></address>
+    </div>
+    <div><h4>製品ライン</h4><ul><li><a href="../#products">腸内とプロバイオティクス</a></li><li><a href="../#products">関節と運動性</a></li><li><a href="../#products">皮膚と被毛</a></li><li><a href="../#products">口腔と鎮静</a></li><li><a href="../#products">総合栄養</a></li></ul></div>
+    <div><h4>提携</h4><ul>
+      <li><a href="../#modes">OEM／プライベートラベル</a></li>
+      <li><a href="../#modes">定番品の卸売</a></li>
+      <li><a href="../#modes">カスタム処方</a></li>
+      <li><a href="../contact/">無料サンプルを請求</a></li>
+      <li><a href="../#faq">よくある質問</a></li>
+    </ul></div>
+    <div><h4>工場</h4><ul>
+      <li><a href="../factory/">工場の強み</a></li>
+      <li><a href="../quality/">品質と書類</a></li>
+      <li><a href="../quality/">認証書</a></li>
+      <li><a href="../#cases">導入事例</a></li>
+      <li><a href="../#shows">2027年展示会予定</a></li>
+      <li><a href="../../assets/catalog-2026.html">カタログをダウンロード（2026）</a></li>
+      <li><a href="https://pet.zzdsa.com/" target="_blank" rel="noopener">pet.zzdsa.com</a></li>
+    </ul></div>
+  </div>
+  <div class="foot-base"><span>© 2026 pet-zzdsa. 著作権は当社に帰属します。</span><span>ペットにも地球にも優しく：リサイクル可能なパッケージを優先し、年間利益の一部を動物福祉団体に寄付しています。</span></div>
+</div></footer>
+<script>
+"use strict";
+(function(){
+  var btn = document.getElementById("readMoreBtn"), more = document.getElementById("profileMore");
+  if (btn && more){
+    var expandLabel = btn.textContent, collapseLabel = "閉じる";
+    btn.addEventListener("click", function(){
+      var open = more.hidden;
+      more.hidden = !open;
+      btn.setAttribute("aria-expanded", open ? "true" : "false");
+      btn.textContent = open ? collapseLabel : expandLabel;
+    });
+  }
+  var TOUR = {workshop:{img:"../../assets/images/factory-line.webp", alt:"バーチャルツアー：充填・ラベリングライン", cap:"生産工場：充填・キャップ・ラベリングを一ラインで完結し、ロット番号はボトルごとに追跡可能。"},lab:{img:"../../assets/images/factory-lab.jpg", alt:"虚拟导览：实验室质检检测", cap:"ラボ：CFU数・重金属・微生物・水分をロットごとに検査し、結果はCOAに記載。"},office:{img:"../../assets/images/factory-fill.jpg", alt:"虚拟导览：办公区与灌装区场景", cap:"オフィス：貿易・サンプルチームが同棟にあり、サンプル承認と書類を一括対応。"}};
+  var img = document.getElementById("tourImg");
+  if (!img) return;
+  var cap = document.getElementById("tourCap");
+  document.querySelectorAll("[data-tour]").forEach(function(b){
+    b.addEventListener("click", function(){
+      document.querySelectorAll("[data-tour]").forEach(function(x){ x.setAttribute("aria-selected", "false"); });
+      b.setAttribute("aria-selected", "true");
+      var t = TOUR[b.getAttribute("data-tour")];
+      if (!t) return;
+      img.src = t.img; img.alt = t.alt;
+      if (cap) cap.textContent = t.cap;
+    });
+  });
+  var fs = document.getElementById("tourFs");
+  if (fs) fs.addEventListener("click", function(){
+    var stage = document.getElementById("tourStage");
+    if (stage.requestFullscreen) stage.requestFullscreen();
+    else if (stage.webkitRequestFullscreen) stage.webkitRequestFullscreen();
+  });
+})();
+</script>
+</body>
+</html>
