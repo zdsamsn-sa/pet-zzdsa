@@ -168,6 +168,19 @@ footer.site a{text-decoration:none}footer.site a:hover{text-decoration:underline
 @media (max-width:820px){.pd,.gallery,.contact-grid{grid-template-columns:1fr}.grid3,.steps,.qc-grid{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}.rel-grid{grid-template-columns:1fr 1fr}.cert-grid{grid-template-columns:repeat(2,1fr)}.field-row{grid-template-columns:1fr}.co-actions{margin-left:0}.cta-band .btn,.qstrip a{margin-left:0}}
 @media (max-width:430px){.rel-grid{grid-template-columns:1fr}.co-name{font-size:1.35rem}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+.store-search{margin-left:auto;display:flex;align-items:center;gap:8px;padding:7px 0}
+.store-search input{border:1.5px solid var(--card-line);border-radius:999px;padding:8px 16px;background:var(--paper);color:var(--ink);width:230px;max-width:56vw}
+.store-search input:focus-visible{outline:2px solid var(--green);outline-offset:1px}
+.store-search button{background:var(--green);color:#fff;border:0;border-radius:999px;padding:8px 18px;font-weight:700;cursor:pointer}
+.store-search button:hover{background:var(--green-deep)}
+footer.site address{font-style:normal;font-size:.9rem;margin-top:12px;line-height:1.75}
+footer.site address a{font-weight:700}
+.cert-stage{margin:22px 0 0}
+.cert-stage img{width:100%;height:auto;border-radius:14px;border:1px solid var(--line)}
+.cert-stage figcaption{font-size:.88rem;color:var(--ink-soft);margin-top:9px}
+.cert-stage figcaption b{display:block;color:var(--ink);font-size:.95rem;margin-bottom:2px}
+@media (max-width:820px){.store-search{margin-left:0;width:100%}.store-search input{flex:1;width:auto;max-width:none}}
 </style>
 </head>
 <body>
@@ -192,7 +205,19 @@ footer.site a{text-decoration:none}footer.site a:hover{text-decoration:underline
     <a class="btn btn-ghost" href="https://wa.me/14808185845?text=Hola%20pet-zzdsa%2C%20quiero%20una%20cotizaci%C3%B3n%20de%20suplementos%20para%20mascotas%20de%20marca%20propia%20%28MOQ%20500%29." target="_blank" rel="noopener">Chatear ahora</a>
   </div>
 </div></div>
-<div class="storenav"><div class="wrap"><nav aria-label="Store navigation"><a href="../../">Inicio</a><a href="../../#products">Productos</a><a href="../../factory/">Fábrica</a><a href="../../quality/">Calidad y certificaciones</a><a href="../../contact/">Contáctanos</a></nav></div></div>
+<div class="storenav"><div class="wrap"><nav aria-label="Store navigation"><a href="../../">Inicio</a><a href="../../#types">Tipos de producto</a><a href="../../#products">Productos</a><a href="../../#dosage">Personalización de formas</a><a href="../../#profile">Perfil de la empresa</a><a href="../../factory/">Fábrica</a><a href="../../quality/">Calidad y certificaciones</a><a href="../../contact/">Contáctanos</a><a href="../../#shows">Casos de ferias</a><a href="../../#oem">Promociones</a></nav><form class="store-search" id="storeSearch" role="search" data-home="../../"><input type="search" id="searchInput" list="prodList" placeholder="Buscar productos en la tienda…" aria-label="Buscar en la tienda" /><datalist id="prodList"><option value="Polvo probiótico Live-Flora™"></option><option value="Gel calmante de posbióticos"></option><option value="Pasta anti bolas de pelo"></option><option value="Masticables blandos para cadera y articulaciones"></option><option value="Cápsulas blandas de aceite de pescado salvaje"></option><option value="Spray para piel y pelaje"></option><option value="Sticks dentales para perros"></option><option value="Masticables calmantes"></option><option value="Polvo multivitamínico diario"></option><option value="Masticables urinarios de arándano"></option><option value="Leche de cabra en polvo"></option><option value="Caja regalo Duo Wellness"></option></datalist><button type="submit">Buscar</button></form></div></div>
+<script>
+"use strict";
+var SEARCH_PRODUCTS = [{"u": "../probiotic/", "n": ["Live-Flora™ 益生菌粉", "Polvo probiótico Live-Flora™", "Live-Flora™ Probiotic Powder", "Probiotic Complete Powder"]}, {"u": "../postbiotic-gel/", "n": ["后生元调理凝胶", "Postbiotics Gel 15ml", "Postbiotics Soothing Gel", "Gel calmante de posbióticos"]}, {"u": "../hairball/", "n": ["Pasta anti bolas de pelo", "化毛营养膏", "Hairball Control Paste"]}, {"u": "../joint-chews/", "n": ["Masticables blandos para cadera y articulaciones", "关节养护软咀嚼", "Hip & Joint Soft Chews"]}, {"u": "../fish-oil/", "n": ["Wild Fish Oil Softgels", "Cápsulas blandas de aceite de pescado salvaje", "野生深海鱼油软胶囊"]}, {"u": "../skin-spray/", "n": ["Spray para piel y pelaje", "Skin & Coat Spray 200ml", "Skin & Coat Spray", "皮毛护理喷雾"]}, {"u": "../dental/", "n": ["洁齿磨牙棒", "Sticks dentales para perros", "Dental Sticks for Dogs"]}, {"u": "../calm-chews/", "n": ["Calming Chews", "舒缓咀嚼片", "Masticables calmantes"]}, {"u": "../multi-powder/", "n": ["Polvo multivitamínico diario", "Daily Multivitamin Powder", "每日综合维生素粉"]}, {"u": "../urinary/", "n": ["Cranberry Urinary Chews", "蔓越莓泌尿咀嚼片", "Masticables urinarios de arándano"]}, {"u": "../milk/", "n": ["Leche de cabra en polvo", "幼宠羊奶粉", "Goat Milk Powder"]}, {"u": "../duo-bundle/", "n": ["犬猫健康组合礼盒", "Duo Wellness Gift Box", "Caja regalo Duo Wellness"]}];
+document.getElementById("storeSearch").addEventListener("submit", function(e){
+  e.preventDefault();
+  var q = document.getElementById("searchInput").value.trim().toLowerCase();
+  if (q){ for (var i=0;i<SEARCH_PRODUCTS.length;i++){ var ns = SEARCH_PRODUCTS[i].n;
+    for (var j=0;j<ns.length;j++){ var n = ns[j].toLowerCase();
+      if (n === q || n.indexOf(q) >= 0 || q.indexOf(n) >= 0){ window.location.href = SEARCH_PRODUCTS[i].u; return; } } } }
+  window.location.href = "../../#products";
+});
+</script>
 <script>
 "use strict";
 var MARKET_DIRS = {us:"", de:"de/", es:"es/", ja:"ja/", pt:"pt/", zh:"zh/"};
@@ -212,7 +237,7 @@ document.getElementById("marketSelect").addEventListener("change", function(){
       <p class="spec">250 g jar · Dogs &amp; cats</p>
       <p class="desc">Probióticos en esporas de 50 000 millones de UFC + fibra prebiótica. Recuento viable garantizado al vencimiento: para estómagos sensibles y heces blandas.</p>
       <div class="facts">
-        <div><span>MOQ</span><b>500 unidades / SKU</b></div>
+        <div><span>MOQ</span><b>500 unidades / SKU</b></div><div><span>Precio de referencia FOB</span><b>US$ 3.20–4.10 / unidad</b></div>
         <div><span>Muestras</span><b>Gratis · en 7 días</b></div>
         <div><span>Producción</span><b>15–20 días</b></div>
         <div><span>Documentos</span><b>COA en cada lote</b></div>
@@ -252,22 +277,29 @@ document.getElementById("marketSelect").addEventListener("change", function(){
   <div class="foot-grid">
     <div>
       <img class="foot-logo" src="../../../assets/logo/logo-full.png" alt="pet-zzdsa" />
-      <p style="margin:0;font-size:.9rem">Fabricante OEM/ODM de suplementos para mascotas: tecnología de cultivo vivo Live-Flora™, certificación HACCP y registro FDA de EE. UU., para marcas, distribuidores y minoristas en 30+ países.</p>
+      <h4>pet-zzdsa · Fábrica de suplementos para mascotas</h4>
+      <p style="margin:0;font-size:.9rem">Fabricante de suplementos para mascotas: tecnología probiótica viva Live-Flora™, certificados GMP / ISO 22000 / BRCGS / HACCP, con OEM/ODM y mayoreo para marcas, distribuidores y minoristas en 30+ países.</p>
+      <address>Zhengzhou, China<br/>Correo: <a href="mailto:pet@zzdsa.com">pet@zzdsa.com</a><br/>Teléfono / WhatsApp: <a href="tel:+14808185845">+1 480 818 5845</a></address>
     </div>
-    <div><h4>Líneas de producto</h4><ul><li><a href="../../products/probiotic/">Polvo probiótico Live-Flora™</a></li><li><a href="../../products/postbiotic-gel/">Gel calmante de posbióticos</a></li><li><a href="../../products/hairball/">Pasta anti bolas de pelo</a></li><li><a href="../../products/joint-chews/">Masticables blandos para cadera y articulaciones</a></li><li><a href="../../products/fish-oil/">Cápsulas blandas de aceite de pescado salvaje</a></li></ul></div>
-    <div><h4>Empresa</h4><ul>
-      <li><a href="../../factory/">Fábrica</a></li>
-      <li><a href="../../quality/">Calidad y certificaciones</a></li>
-      <li><a href="../../contact/">Contáctanos</a></li>
-      <li><a href="../../">Inicio</a></li>
+    <div><h4>Líneas de producto</h4><ul><li><a href="../../#products">Digestión y probióticos</a></li><li><a href="../../#products">Articulaciones y movilidad</a></li><li><a href="../../#products">Piel y pelaje</a></li><li><a href="../../#products">Oral y calma</a></li><li><a href="../../#products">Nutrición diaria</a></li></ul></div>
+    <div><h4>Colaboración</h4><ul>
+      <li><a href="../../#modes">OEM / Marca propia</a></li>
+      <li><a href="../../#modes">Mayoreo en stock</a></li>
+      <li><a href="../../#modes">Fórmula a medida</a></li>
+      <li><a href="../../contact/">Pedir muestras gratis</a></li>
+      <li><a href="../../#faq">Preguntas frecuentes</a></li>
     </ul></div>
-    <div><h4>Contacto</h4><ul>
-      <li><a href="mailto:pet@zzdsa.com">pet@zzdsa.com</a></li>
-      <li><a href="tel:+14808185845">+1 480 818 5845</a></li>
-      <li>Zhengzhou, Henan, China</li>
+    <div><h4>Fábrica</h4><ul>
+      <li><a href="../../factory/">La fábrica</a></li>
+      <li><a href="../../quality/">Calidad y documentos</a></li>
+      <li><a href="../../quality/">Certificados</a></li>
+      <li><a href="../../#cases">Casos de clientes</a></li>
+      <li><a href="../../#shows">Ferias 2027</a></li>
+      <li><a href="../../../assets/catalog-2026.html">Descargar catálogo (2026)</a></li>
+      <li><a href="https://pet.zzdsa.com/" target="_blank" rel="noopener">pet.zzdsa.com</a></li>
     </ul></div>
   </div>
-  <div class="foot-base"><span>© 2026 pet-zzdsa. Todos los derechos reservados.</span><span>pet.zzdsa.com</span></div>
+  <div class="foot-base"><span>© 2026 pet-zzdsa. Todos los derechos reservados.</span><span>Bueno para las mascotas y para el planeta: envases reciclables primero, y parte del beneficio anual va a organizaciones de bienestar animal.</span></div>
 </div></footer>
 </body>
 </html>

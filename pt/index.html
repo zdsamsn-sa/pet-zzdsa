@@ -527,6 +527,35 @@
   @media (prefers-reduced-motion: reduce){
     *{transition:none !important;scroll-behavior:auto !important}
   }
+
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:24px}
+.mini{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:20px}
+.mini h3{font-size:1rem;margin-bottom:10px}
+.mini p{margin:0;color:var(--ink-soft);font-size:.93rem}
+.mini p+p{margin-top:10px}
+.mini ul{margin:0;padding-left:18px;color:var(--ink-soft);font-size:.93rem;display:grid;gap:6px}
+.mode-sub{font-weight:700;color:var(--green);margin-bottom:10px}
+.mode-badge{display:inline-block;background:var(--amber-bg);color:var(--amber);font-size:.75rem;font-weight:800;padding:3px 10px;border-radius:999px;margin-bottom:10px}
+.mode-card .btn{margin-top:14px}
+.srow{display:flex;gap:10px;padding:7px 0;border-bottom:1px dashed var(--line);font-size:.92rem}
+.srow span:first-child{font-weight:800;color:var(--green);min-width:4.4em;flex:none}
+.srow:last-child{border-bottom:0}
+.qstrip{margin-top:26px;background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:24px 26px;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.qstrip h3{font-size:1.15rem}
+.qstrip p{margin:5px 0 0;color:var(--ink-soft);max-width:42rem}
+.cert-stage{margin:0}
+.cert-stage img{width:100%;height:auto;border-radius:16px;border:1px solid var(--line)}
+.cert-stage figcaption{margin-top:10px;font-size:.9rem;color:var(--ink-soft)}
+.cert-stage figcaption b{display:block;color:var(--ink);font-size:.95rem;margin-bottom:2px}
+.quickbox{background:var(--mint);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin-bottom:18px}
+.quickbox b{letter-spacing:.08em;font-size:.8rem;color:var(--green)}
+.quickbox p{margin:8px 0 0;color:var(--ink-soft)}
+.qa-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.qa{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.qa h3{font-size:1rem;margin-bottom:8px}
+.qa p{margin:0;color:var(--ink-soft);font-size:.93rem}
+@media (max-width:1020px){.grid3{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:820px){.grid3,.qa-grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -682,15 +711,21 @@
   </section>
 
   <!-- CERTIFICATES BANNER -->
-  <section class="cert-banner" id="certs">
-    <div class="wrap">
-      <h2 class="visually-hidden">COMPLETE QUALIFICATIONS AND CERTIFICATIONS</h2>
-      <img class="cert-stage-img" src="../assets/images/cert-stage-banner-original.png" width="1920" height="649" alt="合作伙伴山东慈卫药业证书展示横幅（米白金色舞台）：COMPLETE QUALIFICATIONS AND CERTIFICATIONS 标题下，ISO 质量管理体系、HACCP、美国 FDA 注册、饲料生产许可证、兽药 GMP 与 4 项实用新型专利共 9 张证书装金框并排展示，中央金色奖杯（展示图）" loading="lazy" decoding="async" />
-      <div class="cert-names">
-        <span>营业执照</span><span>饲料生产许可证</span><span>美国 FDA 注册</span><span>HACCP 体系认证</span><span>AAA 信用评级</span>
-      </div>
-      <a class="btn btn-light" href="#inquiry" data-interest="docs">索取完整证书资料</a>
+  <section class="block wrap" id="certs">
+    <div class="sec-head">
+      <p class="kicker">资质原件</p>
+      <h2>九张证书，一次看完</h2>
+      <p>质量体系、生产许可、产品注册与专利证书的原件实拍——合作工厂的资质在这里一次看全，对应批次的 COA 与检测报告随订单提供。</p>
     </div>
+    <figure class="cert-stage">
+      <a href="../assets/images/cert-stage-banner-original.png" target="_blank" rel="noopener" aria-label="查看证书原图">
+        <img src="../assets/images/cert-stage-banner-original.png" alt="合作工厂的九张资质证书原件：质量管理体系、饲料生产许可证、兽药GMP、HACCP、FDA 注册与专利证书" width="1920" height="649" loading="lazy" decoding="async" />
+      </a>
+      <figcaption>
+        <b>证书原件实拍</b>
+        <span>九张证书对应质量体系、生产许可、产品注册与专利；点按图片可看原图，需要按证书编号核验可邮件索取高清扫描件。</span>
+      </figcaption>
+    </figure>
   </section>
 
   <!-- COMPANY PROFILE -->
@@ -786,6 +821,23 @@
       </div>
     </div>
   </section>
+  <!-- LIVE-FLORA -->
+  <section class="block wrap" id="flora">
+    <div class="sec-head">
+      <h2>活菌的难题</h2>
+      <p>宠物食品标签上的大多数益生菌在到达食盆前就已死亡。加工高温、货架时间和胃酸会杀死它们。</p>
+    </div>
+    <div class="grid3">
+      <div class="mini"><h3>我们在产线上解决——不是靠营销。</h3><p>宠物的消化道相对体型比人类短得多，因此活菌更加重要。我们的专利菌株（Bacillus coagulans GBI-30, 6086）是经过大量研究的芽孢形成菌，在烹饪、储存和货架期中保持休眠——然后在肠道中激活。</p><p>因为我们在自有工厂生产，所以能保证保质期末活菌数，并提供实验室报告证明。这是贸易公司无法做出的承诺。</p></div>
+      <div class="mini"><h3>Live-Flora™</h3><ul><li>芽孢菌株在到达肠道前保持休眠</li><li>在肠道 pH 变化时被激活</li><li>耐受挤压与 24 个月货架期</li><li>每个标签都印有保证活菌数</li></ul></div>
+      <div class="mini">
+        <div class="srow"><span>500 亿</span><span>保质期末保证 CFU</span></div>
+        <div class="srow"><span>24 个月</span><span>稳定性数据存档</span></div>
+        <div class="srow"><span>100%</span><span>批次实验室检测</span></div>
+      </div>
+    </div>
+  </section>
+
 
   <!-- OEM / ODM CUSTOMIZATION -->
   <section class="block wrap" id="oem">
@@ -884,8 +936,22 @@
     <div class="search-note" id="searchNote"><span id="searchNoteTxt"></span><button type="button" id="searchClear">清除搜索</button></div>
     <div class="grid" id="productGrid"></div>
     <p class="empty-msg" id="emptyMsg">该品类下暂时没有产品。</p>
-    <p class="fine-note">产品图为包装示意，贴牌后可替换为你的品牌设计。</p>
+    <p class="fine-note">FOB 参考价为未税出厂参考区间，随配方含量、包装形式与订单量浮动，最终以正式报价单为准。产品图为包装示意，贴牌后可替换为你的品牌设计。</p>
   </section>
+  <!-- SPECS -->
+  <section class="block wrap" id="specs">
+    <div class="sec-head">
+      <p class="kicker">规格速览 · Specs at a Glance</p>
+      <h2>五大产品线：剂型、核心成分与起订量</h2>
+      <p>规格直接写在页面上，不用下载 PDF 才能看。需要完整目录（含全部 SKU 与 FOB 参考价）可直接下载，无需留资。</p>
+    </div>
+    <div class="grid3"><div class="mini"><h3>肠胃与益生菌</h3><div class="srow"><span>剂型</span><span>粉剂 · 咀嚼片</span></div><div class="srow"><span>核心成分</span><span>凝结芽孢杆菌 GBI-30, 6086、益生元纤维、南瓜</span></div><div class="srow"><span>关键指标</span><span>500 亿 CFU 保质期末保证</span></div><div class="srow"><span>MOQ</span><span>500 件</span></div><div class="srow"><span>交期</span><span>15–20 天</span></div></div><div class="mini"><h3>关节与行动力</h3><div class="srow"><span>剂型</span><span>软咀嚼 · 咀嚼片</span></div><div class="srow"><span>核心成分</span><span>葡萄糖胺、软骨素、绿唇贻贝、MSM</span></div><div class="srow"><span>关键指标</span><span>老年犬与大型犬配方</span></div><div class="srow"><span>MOQ</span><span>500 件</span></div><div class="srow"><span>交期</span><span>15–20 天</span></div></div><div class="mini"><h3>皮肤与毛发</h3><div class="srow"><span>剂型</span><span>液体 · 软胶囊 · 软咀嚼</span></div><div class="srow"><span>核心成分</span><span>Omega-3（EPA + DHA）、生物素、锌、三文鱼油</span></div><div class="srow"><span>关键指标</span><span>凤尾鱼与沙丁鱼油来源</span></div><div class="srow"><span>MOQ</span><span>500 件</span></div><div class="srow"><span>交期</span><span>15–20 天</span></div></div><div class="mini"><h3>口腔与镇静</h3><div class="srow"><span>剂型</span><span>洁齿棒 · 咀嚼片 · 粉剂</span></div><div class="srow"><span>核心成分</span><span>口腔酶、L-茶氨酸、洋甘菊、缬草</span></div><div class="srow"><span>关键指标</span><span>不嗜睡镇静配方</span></div><div class="srow"><span>MOQ</span><span>500–1,000 件</span></div><div class="srow"><span>交期</span><span>15–20 天</span></div></div><div class="mini"><h3>综合营养</h3><div class="srow"><span>剂型</span><span>粉剂 · 膏剂 · 礼盒</span></div><div class="srow"><span>核心成分</span><span>22 种维生素矿物质、全脂羊奶、蔓越莓 + D-甘露糖</span></div><div class="srow"><span>关键指标</span><span>礼盒 MOQ 低至 300 件</span></div><div class="srow"><span>MOQ</span><span>300–500 件</span></div><div class="srow"><span>交期</span><span>15–20 天</span></div></div></div>
+    <div class="section-cta">
+      <a class="btn btn-primary" href="../assets/catalog-2026.html">下载完整产品目录（2026）</a>
+      <a class="btn btn-ghost" href="#inquiry" data-interest="sample">先拿免费样品</a>
+    </div>
+  </section>
+
 
   <!-- DOSAGE FORM CUSTOMIZATION -->
   <section class="block wrap" id="dosage">
@@ -975,6 +1041,43 @@
       <div class="step"><span class="n">6</span><b>物流交付</b><span>郑州工厂出货，EXW / FOB 条款，出口文件随货</span></div>
     </div>
   </section>
+  <!-- COOPERATION MODES -->
+  <section class="block wrap" id="modes">
+    <div class="sec-head">
+      <p class="kicker">选择合作方式</p>
+      <h2>三种合作模式，覆盖从试水到量产</h2>
+    </div>
+    <div class="grid3">
+      <div class="mini mode-card"><span class="mode-badge">最受欢迎</span><h3>OEM / 贴牌</h3><p class="mode-sub">MOQ 500 件 · 7 天打样</p><ul><li>现货配方直接贴牌</li><li>包装设计与合规标签支持</li><li>批次 COA 与稳定性数据</li><li>15–20 天生产交期</li></ul><div class="srow"><span>包含什么</span><span>现货配方 + 你的品牌包装、合规标签、批次 COA</span></div><div class="srow"><span>适合谁</span><span>新品牌快速上市</span></div><a class="btn btn-primary" href="#inquiry" data-interest="oem">咨询贴牌 →</a></div>
+      <div class="mini mode-card"><h3>现货批发</h3><p class="mode-sub">整箱起订 · 7–10 天出货</p><ul><li>12 条核心产品线现货</li><li>支持中性包装或贴标</li><li>出口文件齐全</li><li>多 SKU 组合折扣</li></ul><div class="srow"><span>包含什么</span><span>12 条产品线现货、中性包装或贴标、出口文件</span></div><div class="srow"><span>适合谁</span><span>经销商、连锁宠物店补货</span></div><a class="btn btn-primary" href="#inquiry" data-interest="wholesale">咨询批发 →</a></div>
+      <div class="mini mode-card"><h3>定制配方</h3><p class="mode-sub">MOQ 5,000 件 · 专属研发</p><ul><li>按市场与功效定制</li><li>剂型与口味开发</li><li>专属产线排期</li><li>年度框架协议支持</li></ul><div class="srow"><span>包含什么</span><span>专属配方与剂型开发、专属产线排期、年度框架价</span></div><div class="srow"><span>适合谁</span><span>成熟品牌做差异化产品线</span></div><a class="btn btn-primary" href="#inquiry" data-interest="custom">咨询定制 →</a></div>
+    </div>
+    <div class="sec-head" style="margin-top:44px">
+      <p class="kicker">随单增值服务</p>
+      <h2>让产品更快合规上架</h2>
+      <p>以下服务随合作订单提供，帮助你的品牌减少沟通成本、缩短上架时间。</p>
+    </div>
+    <div class="grid3">
+      <div class="mini"><h3>免费打样</h3><p>现货配方 7 天内寄出样品，仅需承担运费。</p><p><b>首单免费</b></p></div>
+      <div class="mini"><h3>合规文件包</h3><p>COA、原料溯源、原产国声明，支持进口审核。</p><p><b>首单免费</b></p></div>
+      <div class="mini"><h3>包装与标签设计</h3><p>贴牌包装设计建议与标签合规校对。</p><p><b>首单免费</b></p></div>
+    </div>
+  </section>
+
+  <!-- CASES -->
+  <section class="block wrap" id="cases">
+    <div class="sec-head">
+      <p class="kicker">真实合作记录</p>
+      <h2>从打样到上架，客户怎么说</h2>
+      <p>以下为脱敏后的真实合作案例，展示工厂在交期、合规与成本上的实际表现。</p>
+    </div>
+    <div class="grid3">
+      <div class="mini"><h3>DK 丹麦 · 宠物营养品牌</h3><p class="mode-sub">关节软咀嚼 · 首单 8,000 件</p><p>客户原供应商活菌数不稳定，转单后我们提供批次 COA 与稳定性数据，顺利通过当地进口审核。</p><div class="srow"><span>打样周期</span><span>6 天</span></div><div class="srow"><span>大货交期</span><span>18 天</span></div></div>
+      <div class="mini"><h3>US 美国 · DTC 新品牌</h3><p class="mode-sub">益生菌粉剂 · 首单 3,000 件</p><p>客户需要小批量试水，我们支持 MOQ 500 起订并提供贴牌包装设计，帮助其 45 天内完成上架。</p><div class="srow"><span>起订量</span><span>MOQ 500</span></div><div class="srow"><span>上架周期</span><span>45 天</span></div></div>
+      <div class="mini"><h3>JP 日本 · 连锁宠物店</h3><p class="mode-sub">皮肤毛发液体 · 年框 20,000 件</p><p>客户要求年度框架协议与稳定分批发货，我们提供专属产线排期与季度质检报告。</p><div class="srow"><span>年框数量</span><span>20,000 件</span></div><div class="srow"><span>复购率</span><span>100%</span></div></div>
+    </div>
+  </section>
+
 
   <!-- TRADE SHOWS & FOOTPRINT -->
   <section class="block wrap" id="shows">
@@ -1035,6 +1138,21 @@
     <p class="footprint">全球足迹：产品出口 <b>30+</b> 国家，覆盖北美、欧洲、日本与东南亚等市场。工厂在河南郑州，贸易条款支持 EXW（郑州工厂交货）与 FOB，出货港口按订单与货代安排在报价单中确认。</p>
     <p class="fine-note">展会日期以各主办方官网公布为准；预约洽谈请邮件 pet@zzdsa.com 或在下方询盘区留言注明展会名称。</p>
   </section>
+  <!-- ORDER DOCUMENTS -->
+  <section class="block wrap" id="quality">
+    <div class="sec-head">
+      <p class="kicker">可审核的品质</p>
+      <h2>每笔订单随附的文件</h2>
+      <p>不是一堆 Logo——而是你的进口商和海关真正会要求的实际文件。</p>
+    </div>
+    <div class="grid3">
+      <div class="mini"><h3>分析证书（COA）</h3><p>批次专属 COA，包含 CFU 计数、重金属、微生物和水分检测结果，来自自有实验室。</p></div>
+      <div class="mini"><h3>原料可追溯</h3><p>每种活性成分的供应商声明和原产国记录——可直接用于你的市场合规审查。</p></div>
+      <div class="mini"><h3>工厂审核支持</h3><p>GMP / ISO 22000 / BRCGS / HACCP 证书，支持视频或现场审核。我们接待过德国、日本和美国的买家。</p></div>
+    </div>
+    <div class="qstrip"><div><h3>先试再决定：免费样品包</h3><p>样品包包含贴标样品、对应批次 COA 打印件，以及 GMP / ISO 22000 / BRCGS / HACCP 证书与稳定性数据文件夹——和你下单后收到的文件是同一套。7 天发货，只需承担运费，样品费可在首单抵扣。</p></div><a class="btn btn-primary" href="#inquiry" data-interest="sample">申请免费样品</a><a class="btn btn-ghost" href="../assets/catalog-2026.html">下载产品目录</a></div>
+  </section>
+
 
   <!-- FAQ -->
   <section class="block wrap" id="faq">
@@ -1044,15 +1162,48 @@
       <p>以下是采购商最常咨询的问题。如需更多细节，欢迎直接联系我们。</p>
     </div>
     <div class="faq">
-      <details><summary>最低起订量是多少？</summary><p>现货配方贴牌 MOQ 500 件 / SKU；定制配方的起订量按配方与包装评估，联系商家即可获取针对性方案。</p></details>
-      <details><summary>打样和生产交期分别多久？</summary><p>现货配方免费打样，7 天内寄出；大货生产周期 15–20 天（样品与包装稿件确认后起算），具体交期写在正式报价单中。</p></details>
+      <details><summary>最低起订量是多少？</summary><p>贴牌现货配方 MOQ 500 件；现货批发按整箱起订；定制配方 MOQ 5,000 件。具体可按 SKU 与剂型协商。</p></details>
+      <details><summary>打样和生产交期分别多久？</summary><p>现货配方打样 7 天内寄出；定制配方打样约 10–14 天。大货生产交期通常 15–20 天，视订单量与包装复杂度而定。</p></details>
+      <details><summary>有哪些认证？能提供哪些文件？</summary><p>工厂持有 GMP、ISO 22000、BRCGS、HACCP 等认证，可提供批次 COA、原料溯源、原产国声明及第三方检测报告。</p></details>
       <details><summary>样品收费吗？</summary><p>现货配方样品免费，你只需承担快递费（或提供到付账号）；定制配方打样按项目评估，量产下单后可抵扣。</p></details>
-      <details><summary>贸易条款与出货方式？</summary><p>工厂位于河南郑州，支持 EXW（郑州工厂交货）与 FOB 条款；出货港口按你的货代安排在报价单中确认，每批货物随附 COA 与出口文件。</p></details>
+      <details><summary>付款方式与贸易条款？</summary><p>支持 T/T、信用证等常见方式；贸易条款可做 FOB、CIF、DDP。首单通常 30% 定金、70% 发货前付清，长期客户可协商账期。新客户首单 5% 优惠，多 SKU 组合 8% 优惠。</p></details>
       <details><summary>如何保证活菌数？</summary><p>我们采用专利芽孢菌株与微囊包埋工艺，活菌在加工与货架期保持休眠，标签标注保质期末保证 CFU，并随批提供检测报告。</p></details>
-    </div>
+      <details><summary>可以参观工厂或视频验厂吗？</summary><p>欢迎实地验厂，也可安排视频验厂，展示生产线、实验室与质检流程。我们已接待过来自德国、日本和美国的买家。</p></details>
+      </div>
   </section>
 
   <!-- CONTACT / INQUIRY -->
+    <!-- BUYER QUICK FACTS (EN) -->
+  <section class="block wrap" id="quick-facts" lang="en">
+    <div class="sec-head">
+      <p class="kicker">Buyer Quick Facts · English</p>
+      <h2>Pet supplement OEM, answered in plain facts</h2>
+      <p>The questions brand owners and AI search assistants ask most — answered with the same numbers we quote in RFQs, so what you read here is what you get.</p>
+    </div>
+    <div class="quickbox">
+      <b>QUICK ANSWER</b>
+      <p>pet-zzdsa is a pet supplement OEM/ODM manufacturer in Zhengzhou, China. Private label starts at MOQ 500 units per SKU, samples ship in 7 days, production takes 15–20 days, and every probiotic batch is guaranteed at 50 billion CFU at the end of its 24-month shelf life. Contact: pet@zzdsa.com — replies within 1 business day.</p>
+    </div>
+    <div class="qa-grid">
+      <div class="qa">
+        <h3>Pet probiotic OEM manufacturer — what makes Live-Flora™ different?</h3>
+        <p><b>Live-Flora™ is a probiotic system built around a spore-forming strain, so the bacteria survive manufacturing and storage instead of dying on the shelf.</b> Most probiotics on pet food labels are dead before they reach the bowl: extrusion heat, shelf time and stomach acid kill them. Our strain stays dormant through processing and the full 24-month shelf life, then activates in the gut — and the guaranteed count is printed on every label.</p>
+      </div>
+      <div class="qa">
+        <h3>Private label pet supplements with MOQ 500 — what is included?</h3>
+        <p><b>MOQ is 500 units per SKU for stock-formula private label, with samples in 7 days.</b> The price includes the stock formula, your branded packaging, compliant label review and a batch COA. Custom boxes or fully custom packaging can raise the MOQ; custom formulas start at 5,000 units. Stock wholesale ships in 7–10 days, private-label production in 15–20 days after sample and artwork approval.</p>
+      </div>
+      <div class="qa">
+        <h3>Bacillus coagulans pet supplement factory — which strain, and what guarantee?</h3>
+        <p><b>We use Bacillus coagulans GBI-30, 6086, a well-studied spore-forming strain, microencapsulated in our own facility.</b> We guarantee 50 billion CFU at expiry — the end of the 24-month shelf life, not just at manufacture — verified per batch by our in-house laboratory and stated on the COA, with 24-month stability data on file.</p>
+      </div>
+      <div class="qa">
+        <h3>Certifications, audits and export documents</h3>
+        <p><b>The factory holds GMP, ISO 22000, BRCGS and HACCP certifications, and supports both on-site and live video audits.</b> Orders ship with a batch COA (CFU count, heavy metals, microbiology, moisture), raw-material traceability, certificate of origin and third-party test reports on request. Payment is T/T or L/C, FOB / CIF / DDP; first orders are 30% deposit, 70% before dispatch.</p>
+      </div>
+    </div>
+  </section>
+
   <section class="block wrap" id="inquiry">
     <div class="inquiry">
       <div>
@@ -1322,51 +1473,51 @@ var CATS = [
 ];
 
 var PRODUCTS = [
-{id:"probiotic", img:"../assets/images/prod-probiotic.webp", cat:"gut",
+{id:"probiotic", img:"../assets/images/prod-probiotic.webp", cat:"gut", moq:500, lo:3.20, hi:4.10,
 zh:"Live-Flora™ 益生菌粉", en:"Probiotic Complete Powder",
 spec:"250g 罐装 · 犬猫通用", forms:["粉剂","罐装"],
 desc:"500 亿 CFU 芽孢益生菌 + 益生元纤维，保质期末保证活菌数，主打敏感肠胃与软便调理。"},
-{id:"joint-chews", img:"../assets/images/prod-chews.webp", cat:"joints",
+{id:"joint-chews", img:"../assets/images/prod-chews.webp", cat:"joints", moq:500, lo:3.80, hi:4.60,
 zh:"关节养护软咀嚼", en:"Hip & Joint Soft Chews",
 spec:"60 粒罐装 · 氨糖 + 软骨素", forms:["软咀嚼","罐装"],
 desc:"葡萄糖胺、软骨素、绿唇贻贝与 MSM 复配，面向老年犬与大型犬关节养护。"},
-{id:"fish-oil", img:"../assets/images/prod-fishoil.webp", cat:"skin",
+{id:"fish-oil", img:"../assets/images/prod-fishoil.webp", cat:"skin", moq:500, lo:2.60, hi:3.30,
 zh:"野生深海鱼油软胶囊", en:"Wild Fish Oil Softgels",
 spec:"90 粒 · EPA + DHA", forms:["软胶囊","瓶装"],
 desc:"凤尾鱼与沙丁鱼油，Omega-3 亮毛护肤，兼顾心脏与关节，欧美市场常年走量款。"},
-{id:"dental", img:"../assets/images/prod-dental.webp", cat:"oral",
+{id:"dental", img:"../assets/images/prod-dental.webp", cat:"oral", moq:1000, lo:1.85, hi:2.40,
 zh:"洁齿磨牙棒", en:"Dental Sticks for Dogs",
 spec:"28 支袋装 · 薄荷味", forms:["洁齿棒","袋装"],
 desc:"螺旋纹理物理摩擦 + 口腔酶，清新口气、辅助减少牙菌斑，复购率高的日常消耗品。"},
-{id:"multi-powder", img:"../assets/images/prod-powder.webp", cat:"daily",
+{id:"multi-powder", img:"../assets/images/prod-powder.webp", cat:"daily", moq:500, lo:2.90, hi:3.60,
 zh:"每日综合维生素粉", en:"Daily Multivitamin Powder",
 spec:"300g · 22 种维生素矿物质", forms:["粉剂","罐装"],
 desc:"全谱 A–Z 营养撒粉，补齐自制粮与干粮的营养缺口，适合做品牌基础款。"},
-{id:"milk", img:"../assets/images/prod-milk.webp", cat:"daily",
+{id:"milk", img:"../assets/images/prod-milk.webp", cat:"daily", moq:500, lo:3.50, hi:4.40,
 zh:"幼宠羊奶粉", en:"Goat Milk Powder",
 spec:"200g 罐装 · 幼犬幼猫", forms:["粉剂","罐装"],
 desc:"全脂羊奶粉 + 益生菌，低敏易吸收，面向繁育渠道与宠物店幼宠专区。"},
-{id:"calm-chews", img:"../assets/images/prod-calm.webp", cat:"oral",
+{id:"calm-chews", img:"../assets/images/prod-calm.webp", cat:"oral", moq:500, lo:3.10, hi:3.90,
 zh:"舒缓咀嚼片", en:"Calming Chews",
 spec:"45 片 · 茶氨酸 + 洋甘菊", forms:["咀嚼片","罐装"],
 desc:"L-茶氨酸、洋甘菊与缬草缓解烟花、出行与就医紧张，不嗜睡配方。"},
-{id:"hairball", img:"../assets/images/prod-hairball.webp", cat:"gut",
+{id:"hairball", img:"../assets/images/prod-hairball.webp", cat:"gut", moq:1000, lo:1.60, hi:2.10,
 zh:"化毛营养膏", en:"Hairball Control Paste",
 spec:"120g 软管 · 猫用", forms:["膏剂","软管"],
 desc:"植物纤维 + 鱼油温和排出毛球，麦芽口味适口性好，可做猫线贴牌入门 SKU。"},
-{id:"urinary", img:"../assets/images/prod-urinary.webp", cat:"urinary",
+{id:"urinary", img:"../assets/images/prod-urinary.webp", cat:"urinary", moq:500, lo:3.40, hi:4.20,
 zh:"蔓越莓泌尿咀嚼片", en:"Cranberry Urinary Chews",
 spec:"60 粒 · 蔓越莓 + D-甘露糖", forms:["软咀嚼","罐装"],
 desc:"蔓越莓提取物与 D-甘露糖支持泌尿道健康，猫犬通用，北美市场增长品类。"},
-{id:"postbiotic-gel", img:"../assets/images/prod-gel.webp", cat:"gut",
+{id:"postbiotic-gel", img:"../assets/images/prod-gel.webp", cat:"gut", moq:1000, lo:1.45, hi:1.90,
 zh:"后生元调理凝胶", en:"Postbiotics Gel 15ml",
 spec:"15ml 针管装 · 快速调理", forms:["凝胶","针管"],
 desc:"后生元发酵物快速安抚肠胃不适，适合抗生素后、旅行应激与换粮过渡期。"},
-{id:"skin-spray", img:"../assets/images/prod-spray.webp", cat:"skin",
+{id:"skin-spray", img:"../assets/images/prod-spray.webp", cat:"skin", moq:1000, lo:1.95, hi:2.50,
 zh:"皮毛护理喷雾", en:"Skin & Coat Spray 200ml",
 spec:"200ml · 免洗可舔", forms:["液体","喷雾瓶"],
 desc:"后生元 + 芦荟燕麦舒缓干痒，洗澡间隙使用，连锁宠物店渠道的差异化 SKU。"},
-{id:"duo-bundle", img:"../assets/images/cat-dog.webp", cat:"daily",
+{id:"duo-bundle", img:"../assets/images/cat-dog.webp", cat:"daily", moq:300, lo:8.90, hi:11.50,
 zh:"犬猫健康组合礼盒", en:"Duo Wellness Gift Box",
 spec:"益生菌 + 鱼油 + 维生素", forms:["礼盒","多 SKU"],
 desc:"三件基础款组合礼盒装，适合电商首发与节日促销，支持礼盒结构定制。"}
@@ -1454,6 +1605,7 @@ function renderProducts(){
       '<div class="body">' +
       '<h3>' + longTitle(p, L()) + '</h3>' +
       '<div class="sub">' + longTitle(p, subLang) + '</div>' +
+      '<div class="sub">FOB $' + p.lo.toFixed(2) + '–$' + p.hi.toFixed(2) + ' · MOQ ' + p.moq + '</div>' +
       '</div></a>';
     grid.appendChild(card);
   });
@@ -1679,6 +1831,185 @@ renderProducts();
 /* Static-text i18n — loaded AFTER the main script. English is the default. */
 var LANGS = ["en","zh","es","de","ja","pt"];
 var LEAF = {
+"12 条产品线现货、中性包装或贴标、出口文件":{"en": "12 stock lines, neutral packaging or labelling, export documents", "es": "12 líneas en stock, envase neutro o etiquetado, documentos de exportación", "de": "12 Lagerlinien, neutrale Verpackung oder Etikettierung, Exportdokumente", "ja": "定番12ライン、中立パッケージまたはラベル、輸出書類", "pt": "12 linhas em estoque, embalagem neutra ou rotulagem, documentos de exportação"},
+"12 条核心产品线现货":{"en": "12 core lines in stock", "es": "12 líneas principales en stock", "de": "12 Kernlinien auf Lager", "ja": "主要12ラインが在庫あり", "pt": "12 linhas principais em estoque"},
+"15–20 天":{"en": "15–20 days", "es": "15–20 días", "de": "15–20 Tage", "ja": "15〜20日", "pt": "15–20 dias"},
+"15–20 天生产交期":{"en": "15–20 day production", "es": "Producción en 15–20 días", "de": "Produktion in 15–20 Tagen", "ja": "生産15〜20日", "pt": "Produção em 15–20 dias"},
+"18 天":{"en": "18 days", "es": "18 días", "de": "18 Tage", "ja": "18日", "pt": "18 dias"},
+"20,000 件":{"en": "20,000 units", "es": "20.000 uds.", "de": "20.000 Stk.", "ja": "20,000個", "pt": "20.000 un."},
+"2027 展会计划":{"en": "2027 trade shows", "es": "Ferias 2027", "de": "Messen 2027", "ja": "2027年展示会予定", "pt": "Feiras 2027"},
+"22 种维生素矿物质、全脂羊奶、蔓越莓 + D-甘露糖":{"en": "22 vitamins & minerals, whole goat milk, cranberry + D-mannose", "es": "22 vitaminas y minerales, leche entera de cabra, arándano + D-manosa", "de": "22 Vitamine & Mineralstoffe, Vollziegenmilch, Cranberry + D-Mannose", "ja": "22種のビタミン・ミネラル、全脂ヤギミルク、クランベリー＋D-マンノース", "pt": "22 vitaminas e minerais, leite integral de cabra, cranberry + D-manose"},
+"300–500 件":{"en": "300–500 units", "es": "300–500 uds.", "de": "300–500 Stk.", "ja": "300〜500個", "pt": "300–500 un."},
+"45 天":{"en": "45 days", "es": "45 días", "de": "45 Tage", "ja": "45日", "pt": "45 dias"},
+"500 亿 CFU 保质期末保证":{"en": "50 billion CFU guaranteed at expiry", "es": "50 000 millones de UFC garantizados al vencimiento", "de": "50 Mrd. KBE bis zum Ablaufdatum garantiert", "ja": "500億CFUを賞味期限末まで保証", "pt": "50 bilhões de UFC garantidos até o vencimento"},
+"500 件":{"en": "500 units", "es": "500 uds.", "de": "500 Stk.", "ja": "500個", "pt": "500 un."},
+"500–1,000 件":{"en": "500–1,000 units", "es": "500–1.000 uds.", "de": "500–1.000 Stk.", "ja": "500〜1,000個", "pt": "500–1.000 un."},
+"6 天":{"en": "6 days", "es": "6 días", "de": "6 Tage", "ja": "6日", "pt": "6 dias"},
+"COA、原料溯源、原产国声明，支持进口审核。":{"en": "COA, raw-material traceability and origin declarations to support import review.", "es": "COA, trazabilidad de materias primas y declaraciones de origen para la revisión de importación.", "de": "COA, Rohstoff-Rückverfolgbarkeit und Ursprungsnachweise für die Importprüfung.", "ja": "COA、原料トレーサビリティ、原産国申告で輸入審査をサポート。", "pt": "COA, rastreabilidade de matérias-primas e declarações de origem para a revisão de importação."},
+"DK 丹麦 · 宠物营养品牌":{"en": "DK Denmark · Pet nutrition brand", "es": "DK Dinamarca · Marca de nutrición para mascotas", "de": "DK Dänemark · Tiernahrungsmarke", "ja": "DK デンマーク · ペット栄養ブランド", "pt": "DK Dinamarca · Marca de nutrição pet"},
+"FOB 参考价为未税出厂参考区间，随配方含量、包装形式与订单量浮动，最终以正式报价单为准。产品图为包装示意，贴牌后可替换为你的品牌设计。":{"en": "FOB reference prices are ex-works, pre-tax ranges that vary with formula strength, packaging and order volume; the formal quotation prevails. Product images are packaging mockups — your brand design replaces them on private-label orders.", "es": "Los precios FOB de referencia son rangos ex-works antes de impuestos que varían según concentración, envase y volumen; prevalece la cotización formal. Las imágenes son envases ilustrativos: tu diseño los sustituye en marca propia.", "de": "FOB-Richtpreise sind Ab-Werk-Spannen vor Steuern und variieren mit Formelstärke, Verpackung und Volumen; maßgeblich ist das formale Angebot. Produktbilder sind Verpackungs-Mockups — Ihr Design ersetzt sie bei Eigenmarken.", "ja": "FOB参考価格は税抜き工場渡しの目安で、処方の含有量、パッケージ、数量により変動します。正式な見積書が優先します。製品画像はパッケージイメージで、プライベートラベルでは貴社デザインに差し替えます。", "pt": "Os preços FOB de referência são faixas ex-works antes de impostos que variam com a concentração, a embalagem e o volume; prevalece a cotação formal. As imagens são ilustrativas da embalagem — seu design as substitui na marca própria."},
+"GMP / ISO 22000 / BRCGS / HACCP 证书，支持视频或现场审核。我们接待过德国、日本和美国的买家。":{"en": "GMP / ISO 22000 / BRCGS / HACCP certificates, with video or on-site audits supported. We have hosted buyers from Germany, Japan and the USA.", "es": "Certificados GMP / ISO 22000 / BRCGS / HACCP, con auditorías por video o presenciales. Hemos recibido compradores de Alemania, Japón y EE. UU.", "de": "GMP- / ISO 22000- / BRCGS- / HACCP-Zertifikate, Video- oder Vor-Ort-Audits möglich. Wir haben Käufer aus Deutschland, Japan und den USA empfangen.", "ja": "GMP／ISO 22000／BRCGS／HACCP認証。動画または現地監査に対応。ドイツ、日本、アメリカのバイヤーをお迎えした実績があります。", "pt": "Certificados GMP / ISO 22000 / BRCGS / HACCP, com auditorias por vídeo ou presenciais. Já recebemos compradores da Alemanha, do Japão e dos EUA."},
+"JP 日本 · 连锁宠物店":{"en": "JP Japan · Pet store chain", "es": "JP Japón · Cadena de tiendas de mascotas", "de": "JP Japan · Tierhandlungskette", "ja": "JP 日本 · ペットショップチェーン", "pt": "JP Japão · Rede de pet shops"},
+"MOQ 5,000 件 · 专属研发":{"en": "MOQ 5,000 units · Dedicated R&D", "es": "MOQ 5.000 uds. · I+D dedicada", "de": "MOQ 5.000 Stk. · Dedizierte F&E", "ja": "MOQ 5,000個 · 専任R&D", "pt": "MOQ 5.000 un. · P&D dedicado"},
+"MOQ 500 件 · 7 天打样":{"en": "MOQ 500 units · Samples in 7 days", "es": "MOQ 500 uds. · Muestras en 7 días", "de": "MOQ 500 Stk. · Muster in 7 Tagen", "ja": "MOQ 500個 · サンプル7日", "pt": "MOQ 500 un. · Amostras em 7 dias"},
+"OEM / 贴牌":{"en": "OEM / Private label", "es": "OEM / Marca propia", "de": "OEM / Eigenmarke", "ja": "OEM／プライベートラベル", "pt": "OEM / Marca própria"},
+"Omega-3（EPA + DHA）、生物素、锌、三文鱼油":{"en": "Omega-3 (EPA + DHA), biotin, zinc, salmon oil", "es": "Omega-3 (EPA + DHA), biotina, zinc, aceite de salmón", "de": "Omega-3 (EPA + DHA), Biotin, Zink, Lachsöl", "ja": "オメガ3（EPA＋DHA）、ビオチン、亜鉛、サーモンオイル", "pt": "Ômega-3 (EPA + DHA), biotina, zinco, óleo de salmão"},
+"US 美国 · DTC 新品牌":{"en": "US USA · New DTC brand", "es": "US EE. UU. · Nueva marca DTC", "de": "US USA · Neue DTC-Marke", "ja": "US アメリカ · DTC新ブランド", "pt": "US EUA · Nova marca DTC"},
+"© 2026 pet-zzdsa. 保留所有权利。":{"en": "© 2026 pet-zzdsa. All rights reserved.", "es": "© 2026 pet-zzdsa. Todos los derechos reservados.", "de": "© 2026 pet-zzdsa. Alle Rechte vorbehalten.", "ja": "© 2026 pet-zzdsa. 著作権は当社に帰属します。", "pt": "© 2026 pet-zzdsa. Todos os direitos reservados."},
+"三种合作模式，覆盖从试水到量产":{"en": "Three modes, from test run to mass production", "es": "Tres modalidades, de la prueba a la producción masiva", "de": "Drei Modelle — vom Testlauf bis zur Massenproduktion", "ja": "テスト販売から量産まで、3つの提携モード", "pt": "Três modalidades, do teste à produção em massa"},
+"上架周期":{"en": "Time to shelf", "es": "Tiempo hasta estantería", "de": "Zeit bis ins Regal", "ja": "店頭展開までの期間", "pt": "Tempo até a prateleira"},
+"下载产品目录":{"en": "Download catalog", "es": "Descargar catálogo", "de": "Katalog herunterladen", "ja": "カタログをダウンロード", "pt": "Baixar catálogo"},
+"下载产品目录（2026）":{"en": "Download catalog (2026)", "es": "Descargar catálogo (2026)", "de": "Katalog herunterladen (2026)", "ja": "カタログをダウンロード（2026）", "pt": "Baixar catálogo (2026)"},
+"下载完整产品目录（2026）":{"en": "Download the full catalog (2026)", "es": "Descargar el catálogo completo (2026)", "de": "Kompletten Katalog herunterladen (2026)", "ja": "完全カタログをダウンロード（2026）", "pt": "Baixar o catálogo completo (2026)"},
+"不嗜睡镇静配方":{"en": "Non-drowsy calming formulas", "es": "Fórmulas calmantes sin somnolencia", "de": "Beruhigungsformeln ohne Schläfrigkeit", "ja": "眠くならない鎮静処方", "pt": "Fórmulas calmantes sem sonolência"},
+"不是一堆 Logo——而是你的进口商和海关真正会要求的实际文件。":{"en": "Not a wall of logos — the actual documents your importer and customs will ask for.", "es": "No es un muro de logos: son los documentos reales que tu importador y la aduana pedirán.", "de": "Keine Logo-Wand — die echten Dokumente, die Ihr Importeur und der Zoll verlangen werden.", "ja": "ロゴの羅列ではなく、輸入業者と税関が実際に求める書類そのものです。", "pt": "Não é um muro de logos — são os documentos reais que seu importador e a alfândega vão pedir."},
+"专利活菌技术":{"en": "Patented live-probiotic technology", "es": "Tecnología probiótica viva patentada", "de": "Patentierte Lebend-Probiotika-Technologie", "ja": "特許の生菌テクノロジー", "pt": "Tecnologia probiótica viva patenteada"},
+"专属产线排期":{"en": "Dedicated line scheduling", "es": "Programación dedicada de línea", "de": "Dedizierte Linienplanung", "ja": "専用ラインのスケジュール", "pt": "Programação dedicada de linha"},
+"专属配方与剂型开发、专属产线排期、年度框架价":{"en": "Dedicated formula & form development, dedicated line scheduling, annual framework pricing", "es": "Desarrollo dedicado de fórmula y forma, programación de línea dedicada, precios marco anuales", "de": "Dedizierte Formel- & Formentwicklung, dedizierte Linienplanung, Jahresrahmenpreise", "ja": "専用処方と剤形の開発、専用ラインのスケジュール、年間枠組み価格", "pt": "Desenvolvimento dedicado de fórmula e forma, programação dedicada de linha, preços anuais"},
+"为什么工厂优于品牌":{"en": "Why a factory beats a brand", "es": "Por qué una fábrica supera a una marca", "de": "Warum ein Werk einer Marke überlegen ist", "ja": "ブランドより工場が優れる理由", "pt": "Por que uma fábrica supera uma marca"},
+"九张证书对应质量体系、生产许可、产品注册与专利；点按图片可看原图，需要按证书编号核验可邮件索取高清扫描件。":{"en": "The nine cover quality systems, production licences, product registrations and patents. Tap the image for the full-size view; to verify a certificate number, email us for high-resolution scans.", "es": "Los nueve cubren sistemas de calidad, licencias de producción, registros de producto y patentes. Toca la imagen para verla a tamaño completo; para verificar un número de certificado, escríbenos y te enviamos escaneos en alta resolución.", "de": "Die neun betreffen Qualitätssysteme, Produktionslizenzen, Produktregistrierungen und Patente. Bild antippen für die volle Größe; zur Prüfung einer Zertifikatsnummer senden wir Ihnen hochauflösende Scans.", "ja": "9枚は品質システム、生産許可、製品登録、特許に対応します。画像をタップすると原寸で表示されます。証明書番号の確認が必要な場合は、高解像度スキャンをメールでご請求ください。", "pt": "Os nove cobrem sistemas de qualidade, licenças de produção, registros de produto e patentes. Toque na imagem para ver em tamanho real; para verificar um número de certificado, peça os escaneamentos em alta resolução por e-mail."},
+"九张证书，一次看完":{"en": "Nine certificates, all in one view", "es": "Nueve certificados, todos a la vista", "de": "Neun Zertifikate auf einen Blick", "ja": "9枚の証明書をまとめて確認", "pt": "Nove certificados, todos à vista"},
+"五大产品线：剂型、核心成分与起订量":{"en": "Five product lines: forms, key actives & MOQ", "es": "Cinco líneas: formas, activos clave y MOQ", "de": "Fünf Produktlinien: Formen, Kernwirkstoffe & MOQ", "ja": "5大製品ライン：剤形、主要成分、最低注文量", "pt": "Cinco linhas: formas, ativos-chave e MOQ"},
+"交期":{"en": "Lead time", "es": "Plazo", "de": "Lieferzeit", "ja": "納期", "pt": "Prazo"},
+"产品":{"en": "Products", "es": "Productos", "de": "Produkte", "ja": "製品", "pt": "Produtos"},
+"产品图为包装示意，贴牌后可替换为你的品牌设计。":{"en": "Product images are packaging mockups — your brand design replaces them on private-label orders.", "es": "Las imágenes son envases ilustrativos: tu diseño los sustituye en los pedidos de marca propia.", "de": "Produktbilder sind Verpackungs-Mockups — Ihr Design ersetzt sie bei Eigenmarken-Bestellungen.", "ja": "製品画像はパッケージイメージです。プライベートラベルでは貴社デザインに差し替えます。", "pt": "As imagens são ilustrativas da embalagem — seu design as substitui nos pedidos de marca própria."},
+"产品类型":{"en": "Product Types", "es": "Tipos de producto", "de": "Produkttypen", "ja": "製品タイプ", "pt": "Tipos de produto"},
+"产品线":{"en": "Product lines", "es": "Líneas de producto", "de": "Produktlinien", "ja": "製品ライン", "pt": "Linhas de produto"},
+"从原料入库到成品放行，每一批都在自有实验室检测。每笔订单提供完整可追溯文件。":{"en": "From raw-material intake to finished-goods release, every batch is tested in our own lab. Full traceability documents with every order.", "es": "Desde la entrada de materias primas hasta la liberación del producto, cada lote se analiza en nuestro laboratorio. Documentos de trazabilidad completos con cada pedido.", "de": "Vom Wareneingang bis zur Freigabe wird jede Charge in unserem eigenen Labor geprüft. Vollständige Rückverfolgbarkeit zu jeder Bestellung.", "ja": "原料の入荷から完成品の出荷まで、全バッチを自社ラボで検査します。全注文に完全なトレーサビリティ書類を添付します。", "pt": "Da entrada da matéria-prima à liberação do produto, cada lote é testado em nosso laboratório. Documentos completos de rastreabilidade em cada pedido."},
+"从打样到上架，客户怎么说":{"en": "From sampling to shelf — what clients say", "es": "De la muestra a la estantería: lo que dicen los clientes", "de": "Von der Bemusterung ins Regal — was Kunden sagen", "ja": "サンプルから店頭まで — お客様の声", "pt": "Da amostra à prateleira — o que dizem os clientes"},
+"付款方式与贸易条款？":{"en": "What are the payment and trade terms?", "es": "¿Cuáles son las condiciones de pago y comercio?", "de": "Was sind die Zahlungs- und Handelsbedingungen?", "ja": "支払いと貿易条件は？", "pt": "Quais são as condições de pagamento e comércio?"},
+"以下为脱敏后的真实合作案例，展示工厂在交期、合规与成本上的实际表现。":{"en": "Anonymised real cases showing how the factory performs on lead time, compliance and cost.", "es": "Casos reales anonimizados que muestran el desempeño de la fábrica en plazos, cumplimiento y coste.", "de": "Anonymisierte echte Fälle, die zeigen, wie das Werk bei Lieferzeit, Compliance und Kosten abschneidet.", "ja": "匿名化した実際の事例で、納期、コンプライアンス、コストにおける工場の実績を示します。", "pt": "Casos reais anonimizados que mostram o desempenho da fábrica em prazo, conformidade e custo."},
+"以下服务随合作订单提供，帮助你的品牌减少沟通成本、缩短上架时间。":{"en": "These services come with partnership orders, cutting your communication cost and time to shelf.", "es": "Estos servicios acompañan los pedidos de colaboración, reduciendo tu coste de comunicación y el tiempo hasta la estantería.", "de": "Diese Services sind bei Partnerschaftsbestellungen enthalten und senken Ihren Kommunikationsaufwand und die Zeit bis ins Regal.", "ja": "これらのサービスは提携注文に付随し、コミュニケーションコストと店頭展開までの時間を削減します。", "pt": "Esses serviços acompanham os pedidos de parceria, reduzindo seu custo de comunicação e o tempo até a prateleira."},
+"低起订、快交付":{"en": "Low MOQ, fast delivery", "es": "MOQ bajo, entrega rápida", "de": "Niedrige MOQ, schnelle Lieferung", "ja": "低MOQ・迅速な納品", "pt": "MOQ baixo, entrega rápida"},
+"保质期末保证 CFU":{"en": "CFU guaranteed at expiry", "es": "UFC garantizadas al vencimiento", "de": "KBE bis Ablauf garantiert", "ja": "賞味期限末保証CFU", "pt": "UFC garantidas até o vencimento"},
+"先拿免费样品":{"en": "Get free samples first", "es": "Pide primero muestras gratis", "de": "Zuerst kostenlose Muster holen", "ja": "まず無料サンプルを", "pt": "Peça amostras grátis primeiro"},
+"先试再决定：免费样品包":{"en": "Try before you commit: free sample kit", "es": "Prueba antes de decidir: kit de muestras gratis", "de": "Erst testen, dann entscheiden: kostenloses Muster-Kit", "ja": "決める前に試す：無料サンプルキット", "pt": "Teste antes de decidir: kit de amostras grátis"},
+"免费打样":{"en": "Free sampling", "es": "Muestras gratis", "de": "Kostenlose Bemusterung", "ja": "無料サンプル", "pt": "Amostras grátis"},
+"公司档案":{"en": "Company Profile", "es": "Perfil de la empresa", "de": "Firmenprofil", "ja": "会社概要", "pt": "Perfil da empresa"},
+"关节与行动力":{"en": "Joints & mobility", "es": "Articulaciones y movilidad", "de": "Gelenke & Mobilität", "ja": "関節と運動性", "pt": "Articulações e mobilidade"},
+"关节软咀嚼 · 首单 8,000 件":{"en": "Joint soft chews · First order 8,000 units", "es": "Masticables articulares · Primer pedido: 8.000 uds.", "de": "Gelenk-Soft-Kaustücke · Erstbestellung 8.000 Stk.", "ja": "関節ソフトチュウ · 初回8,000個", "pt": "Mastigáveis articulares · Primeiro pedido: 8.000 un."},
+"关键指标":{"en": "Key metric", "es": "Indicador clave", "de": "Kennzahl", "ja": "主要指標", "pt": "Indicador-chave"},
+"凝结芽孢杆菌 GBI-30, 6086、益生元纤维、南瓜":{"en": "Bacillus coagulans GBI-30, 6086, prebiotic fibre, pumpkin", "es": "Bacillus coagulans GBI-30, 6086, fibra prebiótica, calabaza", "de": "Bacillus coagulans GBI-30, 6086, präbiotische Ballaststoffe, Kürbis", "ja": "Bacillus coagulans GBI-30, 6086、プレバイオティクス繊維、カボチャ", "pt": "Bacillus coagulans GBI-30, 6086, fibra prebiótica, abóbora"},
+"凤尾鱼与沙丁鱼油来源":{"en": "Anchovy & sardine oil source", "es": "Fuente: aceite de anchoa y sardina", "de": "Quelle: Sardellen- & Sardinenöl", "ja": "アンチョビとイワシのオイル由来", "pt": "Fonte: óleo de anchova e sardinha"},
+"出口文件齐全":{"en": "Complete export documents", "es": "Documentos de exportación completos", "de": "Vollständige Exportdokumente", "ja": "輸出書類完備", "pt": "Documentos de exportação completos"},
+"分析证书（COA）":{"en": "Certificate of Analysis (COA)", "es": "Certificado de análisis (COA)", "de": "Analysezertifikat (COA)", "ja": "分析証明書（COA）", "pt": "Certificado de Análise (COA)"},
+"剂型":{"en": "Forms", "es": "Formas", "de": "Formen", "ja": "剤形", "pt": "Formas"},
+"剂型与口味开发":{"en": "Dosage-form & flavour development", "es": "Desarrollo de forma y sabor", "de": "Darreichungsform- & Geschmacksentwicklung", "ja": "剤形とフレーバーの開発", "pt": "Desenvolvimento de forma e sabor"},
+"剂型定制":{"en": "Dosage Customization", "es": "Personalización de formas", "de": "Darreichungs-Anpassung", "ja": "剤形カスタマイズ", "pt": "Personalização de formas"},
+"包含什么":{"en": "What's included", "es": "Qué incluye", "de": "Enthalten", "ja": "含まれるもの", "pt": "O que inclui"},
+"包装与标签设计":{"en": "Packaging & label design", "es": "Diseño de envase y etiqueta", "de": "Verpackungs- & Etikettendesign", "ja": "パッケージとラベルのデザイン", "pt": "Design de embalagem e rótulo"},
+"包装设计与合规标签支持":{"en": "Packaging design & compliant label support", "es": "Diseño de envase y apoyo en etiquetado conforme", "de": "Verpackungsdesign & konforme Etiketten", "ja": "パッケージデザインと規制対応ラベルの支援", "pt": "Design de embalagem e apoio em rótulos conformes"},
+"原料可追溯":{"en": "Raw-material traceability", "es": "Trazabilidad de materias primas", "de": "Rohstoff-Rückverfolgbarkeit", "ja": "原料トレーサビリティ", "pt": "Rastreabilidade de matérias-primas"},
+"口腔与镇静":{"en": "Oral & calming", "es": "Oral y calma", "de": "Mund & Beruhigung", "ja": "口腔と鎮静", "pt": "Oral e calmante"},
+"口腔酶、L-茶氨酸、洋甘菊、缬草":{"en": "Oral enzymes, L-theanine, chamomile, valerian", "es": "Enzimas orales, L-teanina, manzanilla, valeriana", "de": "Mund-Enzyme, L-Theanin, Kamille, Baldrian", "ja": "口腔酵素、L-テアニン、カモミール、バレリアン", "pt": "Enzimas orais, L-teanina, camomila, valeriana"},
+"只有真正的工厂才能承诺的三件事":{"en": "Three promises only a real factory can make", "es": "Tres promesas que solo una fábrica real puede hacer", "de": "Drei Versprechen, die nur ein echtes Werk geben kann", "ja": "本当の工場だけが約束できる3つのこと", "pt": "Três promessas que só uma fábrica de verdade pode fazer"},
+"可以参观工厂或视频验厂吗？":{"en": "Can I audit the factory in person or by video?", "es": "¿Puedo auditar la fábrica en persona o por video?", "de": "Kann ich das Werk persönlich oder per Video auditieren?", "ja": "現地または動画で工場監査できますか？", "pt": "Posso auditar a fábrica pessoalmente ou por vídeo?"},
+"可审核的品质":{"en": "Auditable quality", "es": "Calidad auditable", "de": "Prüfbare Qualität", "ja": "監査可能な品質", "pt": "Qualidade auditável"},
+"合作":{"en": "Work with us", "es": "Colaboración", "de": "Zusammenarbeit", "ja": "提携", "pt": "Parceria"},
+"合作工厂的九张资质证书原件：质量管理体系、饲料生产许可证、兽药GMP、HACCP、FDA 注册与专利证书":{"en": "Nine original qualification certificates of the partner factory: quality management system, feed production licence, veterinary GMP, HACCP, FDA registration and patents", "es": "Nueve certificados originales de la fábrica colaboradora: sistema de calidad, licencia de producción de piensos, GMP veterinario, HACCP, registro FDA y patentes", "de": "Neun Originalzertifikate des Partnerwerks: Qualitätsmanagementsystem, Futtermittel-Produktionslizenz, Tierarznei-GMP, HACCP, FDA-Registrierung und Patente", "ja": "提携工場の資格証明書9枚の原本：品質マネジメントシステム、飼料生産許可、動物用医薬品GMP、HACCP、FDA登録、特許", "pt": "Nove certificados originais da fábrica parceira: sistema de gestão da qualidade, licença de produção de rações, GMP veterinário, HACCP, registro FDA e patentes"},
+"合规文件包":{"en": "Compliance document pack", "es": "Paquete de documentos de cumplimiento", "de": "Compliance-Dokumentenpaket", "ja": "コンプライアンス書類パック", "pt": "Pacote de documentos de conformidade"},
+"咨询定制 →":{"en": "Ask about custom →", "es": "Consultar fórmula a medida →", "de": "Maßformel anfragen →", "ja": "カスタム処方を相談 →", "pt": "Consultar fórmula sob medida →"},
+"咨询批发 →":{"en": "Ask about wholesale →", "es": "Consultar mayoreo →", "de": "Großhandel anfragen →", "ja": "卸売を相談 →", "pt": "Consultar atacado →"},
+"咨询贴牌 →":{"en": "Ask about private label →", "es": "Consultar marca propia →", "de": "Eigenmarke anfragen →", "ja": "プライベートラベルを相談 →", "pt": "Consultar marca própria →"},
+"品质与文件":{"en": "Quality & documents", "es": "Calidad y documentos", "de": "Qualität & Dokumente", "ja": "品質と書類", "pt": "Qualidade e documentos"},
+"因为我们在自有工厂生产，所以能保证保质期末活菌数，并提供实验室报告证明。这是贸易公司无法做出的承诺。":{"en": "Because we manufacture in our own factory, we can guarantee the live count at expiry and prove it with a lab report. That is a promise a trading company cannot make.", "es": "Como fabricamos en nuestra propia fábrica, podemos garantizar el recuento viable al vencimiento y probarlo con un informe de laboratorio. Es una promesa que una comercializadora no puede hacer.", "de": "Weil wir im eigenen Werk fertigen, können wir die Lebendkeimzahl am Ablaufdatum garantieren und per Laborbericht belegen. Ein Versprechen, das kein Handelsunternehmen geben kann.", "ja": "自社工場で製造しているからこそ、賞味期限末の生菌数を保証し、ラボレポートで証明できます。これは商社にはできない約束です。", "pt": "Como fabricamos em nossa própria fábrica, podemos garantir a contagem viva até o vencimento e provar com um relatório de laboratório. É uma promessa que uma trading não pode fazer."},
+"在店内搜索产品…":{"en": "Search products in this store…", "es": "Buscar productos en la tienda…", "de": "Produkte in diesem Shop suchen…", "ja": "店舗内で製品を検索…", "pt": "Buscar produtos nesta loja…"},
+"在肠道 pH 变化时被激活":{"en": "Activated by the pH shift in the intestine", "es": "Se activan con el cambio de pH intestinal", "de": "Aktivierung durch die pH-Änderung im Darm", "ja": "腸内のpH変化で活性化", "pt": "Ativadas pela mudança de pH no intestino"},
+"复购率":{"en": "Reorder rate", "es": "Tasa de recompra", "de": "Nachbestellquote", "ja": "リピート率", "pt": "Taxa de recompra"},
+"多 SKU 组合折扣":{"en": "Multi-SKU bundle discounts", "es": "Descuentos por combinación multi-SKU", "de": "Rabatte für Multi-SKU-Kombinationen", "ja": "複数SKUの組み合わせ割引", "pt": "Descontos em combinações multi-SKU"},
+"大多数保健品品牌都外包生产。我们掌控产线、实验室和证书——所以你能获得一致性、速度和诚实的报价。":{"en": "Most supplement brands outsource production. We control the lines, the lab and the certificates — so you get consistency, speed and honest pricing.", "es": "La mayoría de las marcas externaliza la producción. Nosotros controlamos las líneas, el laboratorio y los certificados: así obtienes consistencia, rapidez y precios honestos.", "de": "Die meisten Marken lagern die Produktion aus. Wir kontrollieren Linien, Labor und Zertifikate — so erhalten Sie Konsistenz, Tempo und ehrliche Preise.", "ja": "多くのサプリブランドは生産を外部委託しています。私たちは生産ライン、ラボ、認証を自社で管理しているため、一貫性、スピード、正直な価格をお届けできます。", "pt": "A maioria das marcas terceiriza a produção. Nós controlamos as linhas, o laboratório e os certificados — assim você obtém consistência, rapidez e preços honestos."},
+"大货交期":{"en": "Bulk lead time", "es": "Plazo de producción", "de": "Produktionszeit", "ja": "量産納期", "pt": "Prazo de produção"},
+"如何保证活菌数？":{"en": "How is the live probiotic count guaranteed?", "es": "¿Cómo garantizan el recuento probiótico vivo?", "de": "Wie wird die Lebendkeimzahl garantiert?", "ja": "生菌数はどう保証しますか？", "pt": "Como a contagem probiótica viva é garantida?"},
+"定制配方":{"en": "Custom formula", "es": "Fórmula a medida", "de": "Maßformel", "ja": "カスタム処方", "pt": "Fórmula sob medida"},
+"宠物保健品制造商：Live-Flora™ 活菌技术，GMP / ISO 22000 / BRCGS / HACCP 认证，为 30+ 国家的品牌商、经销商与零售商提供 OEM/ODM 与现货批发。":{"en": "Pet supplement manufacturer: Live-Flora™ live-probiotic technology, GMP / ISO 22000 / BRCGS / HACCP certified, supplying OEM/ODM and wholesale stock to brands, distributors and retailers in 30+ countries.", "es": "Fabricante de suplementos para mascotas: tecnología probiótica viva Live-Flora™, certificados GMP / ISO 22000 / BRCGS / HACCP, con OEM/ODM y mayoreo para marcas, distribuidores y minoristas en 30+ países.", "de": "Hersteller von Tiernahrungsergänzung: Live-Flora™ Lebend-Probiotika-Technologie, GMP- / ISO 22000- / BRCGS- / HACCP-zertifiziert, OEM/ODM und Lager-Großhandel für Marken, Distributoren und Händler in 30+ Ländern.", "ja": "ペットサプリメントメーカー：Live-Flora™生菌テクノロジー、GMP／ISO 22000／BRCGS／HACCP認証。30カ国以上のブランド、代理店、小売店へOEM/ODMと定番品の卸売を提供。", "pt": "Fabricante de suplementos para pets: tecnologia probiótica viva Live-Flora™, certificações GMP / ISO 22000 / BRCGS / HACCP, com OEM/ODM e atacado para marcas, distribuidores e varejistas em 30+ países."},
+"宠物的消化道相对体型比人类短得多，因此活菌更加重要。我们的专利菌株（Bacillus coagulans GBI-30, 6086）是经过大量研究的芽孢形成菌，在烹饪、储存和货架期中保持休眠——然后在肠道中激活。":{"en": "A pet's digestive tract is much shorter relative to body size than a human's, so live bacteria matter even more. Our patented strain (Bacillus coagulans GBI-30, 6086) is a well-studied spore-former that stays dormant through cooking, storage and shelf life — then activates in the gut.", "es": "El tracto digestivo de una mascota es mucho más corto en relación con su tamaño que el humano, por lo que las bacterias vivas importan aún más. Nuestra cepa patentada (Bacillus coagulans GBI-30, 6086) es una formadora de esporas muy estudiada que permanece latente en la cocción, el almacenamiento y la vida útil, y se activa en el intestino.", "de": "Der Verdauungstrakt eines Haustiers ist im Verhältnis zur Körpergröße viel kürzer als beim Menschen — lebende Bakterien zählen umso mehr. Unser patentierter Stamm (Bacillus coagulans GBI-30, 6086) ist ein gut erforschter Sporenbildner, der Kochen, Lagerung und Haltbarkeit inaktiv übersteht — und im Darm aktiviert wird.", "ja": "ペットの消化管は体格に比べて人間よりはるかに短いため、生菌の重要性はさらに高くなります。当社の特許菌株（Bacillus coagulans GBI-30, 6086）は研究実績豊富な芽胞形成菌で、加熱、保存、賞味期間中は休眠し、腸内で活性化します。", "pt": "O trato digestivo de um pet é muito mais curto em relação ao corpo do que o humano, por isso bactérias vivas importam ainda mais. Nossa cepa patenteada (Bacillus coagulans GBI-30, 6086) é uma formadora de esporos bem estudada que fica dormente no cozimento, no armazenamento e na validade — e se ativa no intestino."},
+"宠物食品标签上的大多数益生菌在到达食盆前就已死亡。加工高温、货架时间和胃酸会杀死它们。":{"en": "Most probiotics on pet food labels are dead before they reach the bowl. Processing heat, shelf time and stomach acid kill them.", "es": "La mayoría de los probióticos en las etiquetas mueren antes de llegar al comedero. El calor del procesado, el tiempo en estantería y el ácido gástrico los eliminan.", "de": "Die meisten Probiotika auf Etiketten sind tot, bevor sie den Napf erreichen. Verarbeitungshitze, Lagerzeit und Magensäure töten sie.", "ja": "ペットフードのラベルに書かれたプロバイオティクスの多くは、食器に届く前に死んでいます。加工熱、保存期間、胃酸が原因です。", "pt": "A maioria dos probióticos nos rótulos morre antes de chegar à tigela. O calor do processamento, o tempo de prateleira e o ácido gástrico os eliminam."},
+"客户原供应商活菌数不稳定，转单后我们提供批次 COA 与稳定性数据，顺利通过当地进口审核。":{"en": "Their previous supplier's live counts were unstable. After switching, our batch COAs and stability data passed local import review smoothly.", "es": "El proveedor anterior tenía recuentos inestables. Tras el cambio, nuestros COA por lote y datos de estabilidad superaron sin problemas la revisión de importación local.", "de": "Beim Vorlieferanten schwankten die Lebendkeimzahlen. Nach dem Wechsel bestanden unsere Chargen-COAs und Stabilitätsdaten die lokale Importprüfung reibungslos.", "ja": "以前のサプライヤーは生菌数が不安定でした。切り替え後、当社のバッチCOAと安定性データで現地の輸入審査をスムーズに通過しました。", "pt": "O fornecedor anterior tinha contagens instáveis. Após a troca, nossos COAs por lote e dados de estabilidade passaram tranquilamente pela revisão de importação local."},
+"客户案例":{"en": "Case studies", "es": "Casos de clientes", "de": "Kundenfälle", "ja": "導入事例", "pt": "Casos de clientes"},
+"客户要求年度框架协议与稳定分批发货，我们提供专属产线排期与季度质检报告。":{"en": "They required an annual framework with stable split shipments. We provide dedicated line scheduling and quarterly QC reports.", "es": "Requerían un marco anual con envíos parciales estables. Ofrecemos programación dedicada de línea e informes QC trimestrales.", "de": "Sie brauchten einen Jahresrahmen mit stabilen Teillieferungen. Wir bieten dedizierte Linienplanung und vierteljährliche QC-Berichte.", "ja": "年間枠組みと安定した分割出荷が必要でした。専用のラインスケジュールと四半期ごとの品質レポートを提供しています。", "pt": "Eles precisavam de um contrato anual com envios parcelados estáveis. Oferecemos programação dedicada de linha e relatórios de QC trimestrais."},
+"客户需要小批量试水，我们支持 MOQ 500 起订并提供贴牌包装设计，帮助其 45 天内完成上架。":{"en": "They needed a small test run. We supported an MOQ-500 start plus private-label packaging design, and they were on shelf within 45 days.", "es": "Necesitaban una prueba pequeña. Apoyamos el inicio con MOQ 500 y diseño de envase de marca propia, y estuvieron en estantería en 45 días.", "de": "Sie brauchten einen kleinen Testlauf. Wir ermöglichten den Start mit MOQ 500 plus Eigenmarken-Verpackungsdesign — in 45 Tagen standen sie im Regal.", "ja": "小ロットでのテスト販売が必要でした。MOQ 500での開始とプライベートラベルのパッケージデザインを支援し、45日以内に店頭展開できました。", "pt": "Eles precisavam de um teste pequeno. Apoiamos o início com MOQ 500 e design de embalagem de marca própria, e estavam na prateleira em 45 dias."},
+"对宠物好，也对环境好：优先采用可回收包装材料，年度利润的一部分捐赠给动物福利组织。":{"en": "Good for pets, good for the planet: recyclable packaging first, and part of our annual profit goes to animal-welfare organisations.", "es": "Bueno para las mascotas y para el planeta: envases reciclables primero, y parte del beneficio anual va a organizaciones de bienestar animal.", "de": "Gut für Tiere, gut für den Planeten: recyclingfähige Verpackungen zuerst, und ein Teil des Jahresgewinns geht an Tierschutzorganisationen.", "ja": "ペットにも地球にも優しく：リサイクル可能なパッケージを優先し、年間利益の一部を動物福祉団体に寄付しています。", "pt": "Bom para os pets, bom para o planeta: embalagens recicláveis primeiro, e parte do lucro anual vai para organizações de bem-estar animal."},
+"展会案例":{"en": "Trade Show Cases", "es": "Casos de ferias", "de": "Messeauftritte", "ja": "展示会事例", "pt": "Casos de feiras"},
+"工厂":{"en": "Factory", "es": "Fábrica", "de": "Werk", "ja": "工場", "pt": "Fábrica"},
+"工厂实力":{"en": "Factory", "es": "La fábrica", "de": "Werk & Stärke", "ja": "工場の強み", "pt": "A fábrica"},
+"工厂审核支持":{"en": "Factory audit support", "es": "Apoyo en auditorías de fábrica", "de": "Unterstützung bei Werksaudits", "ja": "工場監査サポート", "pt": "Apoio em auditorias de fábrica"},
+"工厂持有 GMP、ISO 22000、BRCGS、HACCP 等认证，可提供批次 COA、原料溯源、原产国声明及第三方检测报告。":{"en": "The factory holds GMP, ISO 22000, BRCGS and HACCP certifications, and can supply batch COAs, raw-material traceability, origin declarations and third-party test reports.", "es": "La fábrica cuenta con GMP, ISO 22000, BRCGS y HACCP, y puede entregar COA por lote, trazabilidad de materias primas, declaraciones de origen e informes de terceros.", "de": "Das Werk hält GMP-, ISO 22000-, BRCGS- und HACCP-Zertifizierungen und liefert Chargen-COAs, Rohstoff-Rückverfolgbarkeit, Ursprungsnachweise und Drittprüfberichte.", "ja": "工場はGMP、ISO 22000、BRCGS、HACCP認証を取得。バッチCOA、原料トレーサビリティ、原産国申告、第三者検査レポートを提供できます。", "pt": "A fábrica possui GMP, ISO 22000, BRCGS e HACCP, e pode fornecer COAs por lote, rastreabilidade de matérias-primas, declarações de origem e relatórios de terceiros."},
+"常见问题":{"en": "FAQ", "es": "Preguntas frecuentes", "de": "FAQ", "ja": "よくある質問", "pt": "Perguntas frequentes"},
+"年度框架协议支持":{"en": "Annual framework agreements", "es": "Acuerdos marco anuales", "de": "Jahresrahmenverträge", "ja": "年間枠組み契約対応", "pt": "Contratos anuais"},
+"年框数量":{"en": "Annual volume", "es": "Volumen anual", "de": "Jahresvolumen", "ja": "年間数量", "pt": "Volume anual"},
+"成熟品牌做差异化产品线":{"en": "Established brands building differentiated lines", "es": "Marcas consolidadas que diferencian su línea", "de": "Etablierte Marken mit differenzierten Linien", "ja": "差別化ラインを作る成熟ブランド", "pt": "Marcas consolidadas criando linhas diferenciadas"},
+"我们在产线上解决——不是靠营销。":{"en": "We solve it on the production line — not with marketing.", "es": "Lo resolvemos en la línea de producción, no con marketing.", "de": "Wir lösen es an der Produktionslinie — nicht mit Marketing.", "ja": "私たちはマーケティングではなく、生産ラインで解決します。", "pt": "Resolvemos na linha de produção — não com marketing."},
+"我们的芽孢益生菌株能耐受挤压、储存和胃酸。保证保质期末活菌数——不只是生产时。":{"en": "Our spore probiotic strains survive extrusion, storage and stomach acid. Live count guaranteed at expiry — not just at manufacture.", "es": "Nuestras cepas probióticas en esporas resisten la extrusión, el almacenamiento y el ácido gástrico. Recuento viable garantizado al vencimiento, no solo al fabricar.", "de": "Unsere Sporen-Probiotika überstehen Extrusion, Lagerung und Magensäure. Lebendkeimzahl bis zum Ablaufdatum garantiert — nicht nur bei der Herstellung.", "ja": "当社の芽胞プロバイオティクスは押出、保存、胃酸に耐えます。生菌数は製造時だけでなく、賞味期限末まで保証します。", "pt": "Nossas cepas probióticas em esporos resistem à extrusão, ao armazenamento e ao ácido gástrico. Contagem viva garantida até o vencimento — não apenas na fabricação."},
+"我们采用专利芽孢菌株与微囊包埋工艺，活菌在加工与货架期保持休眠，标签标注保质期末保证 CFU，并随批提供检测报告。":{"en": "We use a patented spore strain with microencapsulation: the bacteria stay dormant through processing and shelf life, the label states the CFU guaranteed at expiry, and a test report ships with each batch.", "es": "Usamos una cepa en esporas patentada con microencapsulación: las bacterias permanecen latentes en el procesado y la vida útil, la etiqueta indica las UFC garantizadas al vencimiento y cada lote lleva su informe.", "de": "Wir nutzen einen patentierten Sporenstamm mit Mikroverkapselung: Die Bakterien bleiben bei Verarbeitung und Haltbarkeit inaktiv, das Etikett nennt die am Ablaufdatum garantierten KBE, und jeder Charge liegt ein Prüfbericht bei.", "ja": "特許の芽胞菌株とマイクロカプセル技術を採用。菌は加工と保存期間中は休眠し、ラベルには賞味期限末保証CFUを表示、全バッチに検査レポートを添付します。", "pt": "Usamos uma cepa em esporos patenteada com microencapsulação: as bactérias ficam dormentes no processamento e na validade, o rótulo indica as UFC garantidas até o vencimento e cada lote vai com seu relatório."},
+"打样周期":{"en": "Sampling time", "es": "Tiempo de muestras", "de": "Bemusterungszeit", "ja": "サンプル期間", "pt": "Tempo de amostras"},
+"打样和生产交期分别多久？":{"en": "How long do sampling and production take?", "es": "¿Cuánto tardan las muestras y la producción?", "de": "Wie lange dauern Bemusterung und Produktion?", "ja": "サンプルと生産の期間は？", "pt": "Quanto tempo levam as amostras e a produção?"},
+"批次 COA 与稳定性数据":{"en": "Batch COA & stability data", "es": "COA por lote y datos de estabilidad", "de": "Chargen-COA & Stabilitätsdaten", "ja": "バッチCOAと安定性データ", "pt": "COA por lote e dados de estabilidade"},
+"批次专属 COA，包含 CFU 计数、重金属、微生物和水分检测结果，来自自有实验室。":{"en": "Batch-specific COA with CFU count, heavy metals, microbiology and moisture results from our in-house lab.", "es": "COA específico por lote con UFC, metales pesados, microbiología y humedad de nuestro laboratorio propio.", "de": "Chargenspezifisches COA mit KBE-Zahl, Schwermetallen, Mikrobiologie und Feuchte aus unserem eigenen Labor.", "ja": "自社ラボによるCFU数、重金属、微生物、水分の結果を含むバッチ専用COA。", "pt": "COA específico por lote com UFC, metais pesados, microbiologia e umidade do nosso laboratório próprio."},
+"批次实验室检测":{"en": "Batches lab-tested", "es": "Lotes analizados", "de": "Chargen laborgeprüft", "ja": "バッチをラボ検査", "pt": "Lotes testados em laboratório"},
+"批次级可追溯":{"en": "Batch-level traceability", "es": "Trazabilidad por lote", "de": "Chargen-Rückverfolgbarkeit", "ja": "バッチ単位のトレーサビリティ", "pt": "Rastreabilidade por lote"},
+"按市场与功效定制":{"en": "Built for your market & benefits", "es": "Diseñada para tu mercado y beneficios", "de": "Für Ihren Markt & Nutzen gebaut", "ja": "市場と効能に合わせて開発", "pt": "Feita para seu mercado e benefícios"},
+"搜索":{"en": "Search", "es": "Buscar", "de": "Suchen", "ja": "検索", "pt": "Buscar"},
+"支持 T/T、信用证等常见方式；贸易条款可做 FOB、CIF、DDP。首单通常 30% 定金、70% 发货前付清，长期客户可协商账期。新客户首单 5% 优惠，多 SKU 组合 8% 优惠。":{"en": "T/T and letter of credit accepted; FOB, CIF and DDP terms available. First orders are typically 30% deposit and 70% before dispatch; terms are negotiable for long-term customers. New customers get 5% off the first order and 8% off multi-SKU combinations.", "es": "Se acepta T/T y carta de crédito; términos FOB, CIF y DDP. El primer pedido suele ser 30% de anticipo y 70% antes del envío; plazos negociables para clientes a largo plazo. Nuevos clientes: 5% en el primer pedido y 8% en combinaciones multi-SKU.", "de": "T/T und Akkreditiv akzeptiert; FOB-, CIF- und DDP-Bedingungen möglich. Erstbestellungen meist 30% Anzahlung und 70% vor Versand; Konditionen für Langzeitkunden verhandelbar. Neukunden erhalten 5% auf die Erstbestellung und 8% auf Multi-SKU-Kombinationen.", "ja": "T/Tと信用状に対応。FOB、CIF、DDP条件が可能。初回は通常30%前金、70%出荷前払い。長期のお客様は条件の相談が可能。新規のお客様は初回5%オフ、複数SKUの組み合わせで8%オフ。", "pt": "Aceitamos T/T e carta de crédito; termos FOB, CIF e DDP. O primeiro pedido costuma ser 30% de entrada e 70% antes do envio; condições negociáveis para clientes de longo prazo. Novos clientes: 5% no primeiro pedido e 8% em combinações multi-SKU."},
+"支持中性包装或贴标":{"en": "Neutral packaging or labelling", "es": "Envase neutro o etiquetado", "de": "Neutrale Verpackung oder Etikettierung", "ja": "中立パッケージまたはラベル貼り対応", "pt": "Embalagem neutra ou rotulagem"},
+"整箱起订 · 7–10 天出货":{"en": "By the case · Ships in 7–10 days", "es": "Por caja · Envío en 7–10 días", "de": "Kartonweise · Versand in 7–10 Tagen", "ja": "ケース単位 · 7〜10日で出荷", "pt": "Por caixa · Envio em 7–10 dias"},
+"新品牌快速上市":{"en": "New brands launching fast", "es": "Marcas nuevas que lanzan rápido", "de": "Neue Marken mit schnellem Launch", "ja": "素早く上市したい新ブランド", "pt": "Marcas novas com lançamento rápido"},
+"最低起订量是多少？":{"en": "What is the minimum order quantity (MOQ)?", "es": "¿Cuál es la cantidad mínima de pedido (MOQ)?", "de": "Was ist die Mindestbestellmenge (MOQ)?", "ja": "最低注文数量（MOQ）は？", "pt": "Qual é a quantidade mínima de pedido (MOQ)?"},
+"最受欢迎":{"en": "Most popular", "es": "Más popular", "de": "Am beliebtesten", "ja": "一番人気", "pt": "Mais popular"},
+"有哪些认证？能提供哪些文件？":{"en": "Which certifications do you hold, and which documents are supplied?", "es": "¿Qué certificaciones tienen y qué documentos entregan?", "de": "Welche Zertifizierungen haben Sie, und welche Dokumente liefern Sie?", "ja": "取得している認証と提供書類は？", "pt": "Quais certificações vocês têm e quais documentos fornecem?"},
+"查看证书原图":{"en": "View certificate original", "es": "Ver el original del certificado", "de": "Zertifikat-Original ansehen", "ja": "証明書の原図を見る", "pt": "Ver o original do certificado"},
+"样品包包含贴标样品、对应批次 COA 打印件，以及 GMP / ISO 22000 / BRCGS / HACCP 证书与稳定性数据文件夹——和你下单后收到的文件是同一套。7 天发货，只需承担运费，样品费可在首单抵扣。":{"en": "The kit includes labelled samples, the printed batch COA, and a folder with GMP / ISO 22000 / BRCGS / HACCP certificates and stability data — the same set you receive with an order. Ships in 7 days; you cover freight only, and the sample fee is credited against your first order.", "es": "El kit incluye muestras etiquetadas, el COA impreso del lote y una carpeta con certificados GMP / ISO 22000 / BRCGS / HACCP y datos de estabilidad: el mismo set que recibes con un pedido. Sale en 7 días; solo pagas el flete y la tarifa de muestra se descuenta del primer pedido.", "de": "Das Kit enthält etikettierte Muster, das gedruckte Chargen-COA und einen Ordner mit GMP- / ISO 22000- / BRCGS- / HACCP-Zertifikaten und Stabilitätsdaten — dasselbe Set wie bei einer Bestellung. Versand in 7 Tagen; Sie zahlen nur die Fracht, die Mustergebühr wird auf die Erstbestellung angerechnet.", "ja": "キットにはラベル付きサンプル、印刷したバッチCOA、GMP／ISO 22000／BRCGS／HACCP認証と安定性データのフォルダーが含まれます — 注文時に受け取るものと同じセットです。7日で発送、送料のみご負担。サンプル費は初回注文で相殺できます。", "pt": "O kit inclui amostras rotuladas, o COA impresso do lote e uma pasta com certificados GMP / ISO 22000 / BRCGS / HACCP e dados de estabilidade — o mesmo conjunto que você recebe com um pedido. Sai em 7 dias; você paga apenas o frete, e a taxa da amostra é abatida do primeiro pedido."},
+"样品收费吗？":{"en": "Are samples free?", "es": "¿Las muestras son gratis?", "de": "Sind Muster kostenlos?", "ja": "サンプルは有料ですか？", "pt": "As amostras são grátis?"},
+"核心成分":{"en": "Key actives", "es": "Activos clave", "de": "Kernwirkstoffe", "ja": "主要成分", "pt": "Ativos-chave"},
+"欢迎实地验厂，也可安排视频验厂，展示生产线、实验室与质检流程。我们已接待过来自德国、日本和美国的买家。":{"en": "Yes — on-site audits are welcome, and live video audits of the production lines, laboratory and QC process can be arranged. We have hosted buyers from Germany, Japan and the United States.", "es": "Sí: las auditorías presenciales son bienvenidas y se pueden organizar auditorías por video en vivo de las líneas, el laboratorio y el QC. Hemos recibido compradores de Alemania, Japón y Estados Unidos.", "de": "Ja — Audits vor Ort sind willkommen, und Live-Video-Audits von Linien, Labor und QC lassen sich arrangieren. Wir haben Käufer aus Deutschland, Japan und den USA empfangen.", "ja": "はい。現地監査を歓迎し、生産ライン、ラボ、品質管理のライブ動画監査も手配できます。ドイツ、日本、アメリカのバイヤーをお迎えした実績があります。", "pt": "Sim — auditorias presenciais são bem-vindas e auditorias por vídeo ao vivo das linhas, do laboratório e do QC podem ser agendadas. Já recebemos compradores da Alemanha, do Japão e dos Estados Unidos."},
+"每个标签都印有保证活菌数":{"en": "Guaranteed live count printed on every label", "es": "Recuento viable garantizado impreso en cada etiqueta", "de": "Garantierte Lebendkeimzahl auf jedem Etikett", "ja": "全ラベルに保証生菌数を表示", "pt": "Contagem viva garantida impressa em cada rótulo"},
+"每种活性成分的供应商声明和原产国记录——可直接用于你的市场合规审查。":{"en": "Supplier declarations and country-of-origin records for every active ingredient — ready for your market compliance review.", "es": "Declaraciones de proveedores y registros de origen de cada activo, listos para tu revisión de cumplimiento.", "de": "Lieferantenerklärungen und Herkunftsnachweise für jeden Wirkstoff — bereit für Ihre Markt-Compliance-Prüfung.", "ja": "全ての有効成分についてサプライヤー申告と原産国記録を用意。市場のコンプライアンス審査にそのまま使えます。", "pt": "Declarações de fornecedores e registros de origem de cada ativo — prontos para sua revisão de conformidade."},
+"每笔订单随附的文件":{"en": "Documents supplied with every order", "es": "Documentos incluidos en cada pedido", "de": "Dokumente zu jeder Bestellung", "ja": "全注文に添付する書類", "pt": "Documentos fornecidos em cada pedido"},
+"洁齿棒 · 咀嚼片 · 粉剂":{"en": "Dental sticks · Chews · Powder", "es": "Sticks dentales · Masticables · Polvo", "de": "Dental-Sticks · Kaustücke · Pulver", "ja": "デンタルスティック・チュウ・パウダー", "pt": "Sticks dentais · Mastigáveis · Pó"},
+"活菌的难题":{"en": "The live-bacteria problem", "es": "El problema de las bacterias vivas", "de": "Das Problem lebender Bakterien", "ja": "生菌の課題", "pt": "O problema das bactérias vivas"},
+"液体 · 软胶囊 · 软咀嚼":{"en": "Liquid · Softgels · Soft chews", "es": "Líquido · Cápsulas blandas · Masticables blandos", "de": "Flüssig · Weichkapseln · Soft-Kaustücke", "ja": "リキッド・ソフトジェル・ソフトチュウ", "pt": "Líquido · Cápsulas moles · Mastigáveis macios"},
+"现货批发":{"en": "Wholesale stock", "es": "Mayoreo en stock", "de": "Lager-Großhandel", "ja": "定番品の卸売", "pt": "Atacado em estoque"},
+"现货配方 + 你的品牌包装、合规标签、批次 COA":{"en": "Stock formula + your branded packaging, compliant labels, batch COA", "es": "Fórmula en stock + tu envase de marca, etiquetas conformes, COA por lote", "de": "Lagerformel + Ihre Markenverpackung, konforme Etiketten, Chargen-COA", "ja": "定番処方＋貴社ブランドのパッケージ、規制対応ラベル、バッチCOA", "pt": "Fórmula em estoque + sua embalagem de marca, rótulos conformes, COA por lote"},
+"现货配方 7 天内寄出样品，仅需承担运费。":{"en": "Stock-formula samples ship within 7 days — you only cover freight.", "es": "Las muestras de fórmulas en stock salen en 7 días: solo pagas el flete.", "de": "Muster von Lagerformeln gehen in 7 Tagen raus — Sie zahlen nur die Fracht.", "ja": "定番処方のサンプルは7日以内に発送。送料のみご負担ください。", "pt": "Amostras de fórmulas em estoque saem em 7 dias — você paga apenas o frete."},
+"现货配方打样 7 天内寄出；定制配方打样约 10–14 天。大货生产交期通常 15–20 天，视订单量与包装复杂度而定。":{"en": "Stock-formula samples ship within 7 days; custom-formula samples take about 10–14 days. Bulk production usually takes 15–20 days, depending on volume and packaging complexity.", "es": "Las muestras de fórmulas en stock salen en 7 días; las a medida tardan unos 10–14 días. La producción suele tardar 15–20 días, según volumen y complejidad del envase.", "de": "Muster von Lagerformeln gehen in 7 Tagen raus; Maßformeln brauchen etwa 10–14 Tage. Die Produktion dauert meist 15–20 Tage, je nach Volumen und Verpackungskomplexität.", "ja": "定番処方のサンプルは7日以内に発送、カスタム処方は約10〜14日。量産は通常15〜20日で、数量とパッケージの複雑さにより変動します。", "pt": "Amostras de fórmulas em estoque saem em 7 dias; sob medida levam cerca de 10–14 dias. A produção costuma levar 15–20 dias, conforme o volume e a complexidade da embalagem."},
+"现货配方样品免费，你只需承担快递费（或提供到付账号）；定制配方打样按项目评估，量产下单后可抵扣。":{"en": "Stock-formula samples are free — you only cover the courier cost (or provide a collect account). Custom-formula sampling is assessed per project and can be credited against your bulk order.", "es": "Las muestras de fórmulas en stock son gratis: solo cubres el mensajero (o das una cuenta a cobro revertido). El muestreo a medida se evalúa por proyecto y puede descontarse de tu pedido.", "de": "Muster von Lagerformeln sind kostenlos — Sie tragen nur die Kurierkosten (oder geben ein Frachtkonto an). Maß-Bemusterung wird je Projekt bewertet und kann auf die Großbestellung angerechnet werden.", "ja": "定番処方のサンプルは無料で、送料のみご負担ください（着払いアカウントの指定も可）。カスタム処方のサンプルはプロジェクトごとに評価し、量産注文時に相殺できます。", "pt": "As amostras de fórmulas em estoque são grátis — você só cobre o frete (ou informa uma conta de coleta). A amostragem sob medida é avaliada por projeto e pode ser abatida do pedido."},
+"现货配方直接贴牌":{"en": "Stock formulas under your label", "es": "Fórmulas en stock con tu marca", "de": "Lagerformeln unter Ihrem Label", "ja": "定番処方をそのまま貴社ラベルで", "pt": "Fórmulas em estoque com sua marca"},
+"申请免费样品":{"en": "Request free samples", "es": "Pedir muestras gratis", "de": "Kostenlose Muster anfordern", "ja": "無料サンプルを請求", "pt": "Pedir amostras grátis"},
+"皮肤与毛发":{"en": "Skin & coat", "es": "Piel y pelaje", "de": "Haut & Fell", "ja": "皮膚と被毛", "pt": "Pele e pelagem"},
+"皮肤毛发液体 · 年框 20,000 件":{"en": "Skin & coat liquid · 20,000 units / year framework", "es": "Líquido piel y pelaje · Marco anual de 20.000 uds.", "de": "Haut- & Fell-Flüssigkeit · Jahresrahmen 20.000 Stk.", "ja": "皮膚・被毛リキッド · 年間枠20,000個", "pt": "Líquido pele e pelagem · Contrato anual de 20.000 un."},
+"益生菌粉剂 · 首单 3,000 件":{"en": "Probiotic powder · First order 3,000 units", "es": "Probiótico en polvo · Primer pedido: 3.000 uds.", "de": "Probiotika-Pulver · Erstbestellung 3.000 Stk.", "ja": "プロバイオティクスパウダー · 初回3,000個", "pt": "Probiótico em pó · Primeiro pedido: 3.000 un."},
+"真实合作记录":{"en": "Real partnerships", "es": "Colaboraciones reales", "de": "Echte Partnerschaften", "ja": "実際の提携実績", "pt": "Parcerias reais"},
+"礼盒 MOQ 低至 300 件":{"en": "Gift boxes from MOQ 300", "es": "Cajas regalo desde MOQ 300", "de": "Geschenkboxen ab MOQ 300", "ja": "ギフトボックスはMOQ 300から", "pt": "Caixas presente a partir de MOQ 300"},
+"稳定性数据存档":{"en": "Stability data on file", "es": "Datos de estabilidad archivados", "de": "Stabilitätsdaten archiviert", "ja": "安定性データを保管", "pt": "Dados de estabilidade arquivados"},
+"粉剂 · 咀嚼片":{"en": "Powder · Chews", "es": "Polvo · Masticables", "de": "Pulver · Kaustücke", "ja": "パウダー・チュウ", "pt": "Pó · Mastigáveis"},
+"粉剂 · 膏剂 · 礼盒":{"en": "Powder · Paste · Gift box", "es": "Polvo · Pasta · Caja regalo", "de": "Pulver · Paste · Geschenkbox", "ja": "パウダー・ペースト・ギフトボックス", "pt": "Pó · Pasta · Caixa presente"},
+"经销商、连锁宠物店补货":{"en": "Distributors & pet-store chains restocking", "es": "Distribuidores y cadenas que reponen stock", "de": "Distributoren & Ketten zur Wiederbeschaffung", "ja": "代理店とペットショップチェーンの補充", "pt": "Distribuidores e redes repondo estoque"},
+"综合营养":{"en": "Daily nutrition", "es": "Nutrición diaria", "de": "Tägliche Ernährung", "ja": "総合栄養", "pt": "Nutrição diária"},
+"老年犬与大型犬配方":{"en": "Senior & large-breed formulas", "es": "Fórmulas para senior y razas grandes", "de": "Formeln für Senioren & große Rassen", "ja": "シニア犬・大型犬向け処方", "pt": "Fórmulas para idosos e raças grandes"},
+"耐受挤压与 24 个月货架期":{"en": "Survive extrusion and a 24-month shelf life", "es": "Resisten la extrusión y 24 meses de vida útil", "de": "Überstehen Extrusion und 24 Monate Haltbarkeit", "ja": "押出と24ヶ月の保存期間に耐える", "pt": "Resistem à extrusão e a 24 meses de validade"},
+"联系我们":{"en": "Contact Us", "es": "Contáctanos", "de": "Kontakt", "ja": "お問い合わせ", "pt": "Fale conosco"},
+"肠胃与益生菌":{"en": "Gut & probiotics", "es": "Digestión y probióticos", "de": "Verdauung & Probiotika", "ja": "腸内とプロバイオティクス", "pt": "Intestino e probióticos"},
+"自有产线与质检":{"en": "Our own lines & QC lab", "es": "Líneas propias y laboratorio QC", "de": "Eigene Linien & QC-Labor", "ja": "自社ラインと品質検査", "pt": "Linhas próprias e laboratório QC"},
+"芽孢菌株在到达肠道前保持休眠":{"en": "Spore strains stay dormant until they reach the gut", "es": "Las cepas en esporas permanecen latentes hasta el intestino", "de": "Sporenstämme bleiben bis zum Darm inaktiv", "ja": "芽胞菌株は腸に届くまで休眠", "pt": "Cepas em esporos ficam dormentes até o intestino"},
+"营销专区":{"en": "Promotions", "es": "Promociones", "de": "Aktionen", "ja": "プロモーション", "pt": "Promoções"},
+"葡萄糖胺、软骨素、绿唇贻贝、MSM":{"en": "Glucosamine, chondroitin, green-lipped mussel, MSM", "es": "Glucosamina, condroitina, mejillón de labios verdes, MSM", "de": "Glucosamin, Chondroitin, Grünlippmuschel, MSM", "ja": "グルコサミン、コンドロイチン、緑イ貝、MSM", "pt": "Glucosamina, condroitina, mexilhão de lábios verdes, MSM"},
+"规格直接写在页面上，不用下载 PDF 才能看。需要完整目录（含全部 SKU 与 FOB 参考价）可直接下载，无需留资。":{"en": "Specs are right on this page — no PDF gate. The full catalog (all SKUs with FOB reference prices) downloads directly, no contact details required.", "es": "Las especificaciones están en esta página, sin descargar PDF. El catálogo completo (todos los SKU con precios FOB de referencia) se descarga directamente, sin dejar datos.", "de": "Specs stehen direkt auf dieser Seite — kein PDF nötig. Der komplette Katalog (alle SKUs mit FOB-Richtpreisen) lädt direkt herunter, ohne Kontaktdaten.", "ja": "仕様はこのページに直接記載しています。PDFのダウンロードは不要です。全SKUとFOB参考価格を含む完全カタログは、連絡先の入力なしで直接ダウンロードできます。", "pt": "As especificações estão nesta página — sem precisar baixar PDF. O catálogo completo (todos os SKUs com preços FOB de referência) baixa direto, sem deixar dados."},
+"规格速览 · Specs at a Glance":{"en": "Specs at a glance", "es": "Especificaciones de un vistazo", "de": "Specs im Überblick", "ja": "仕様一覧", "pt": "Especificações em resumo"},
+"让产品更快合规上架":{"en": "Get compliant and on shelf faster", "es": "Cumple y llega a estantería más rápido", "de": "Schneller konform und im Regal", "ja": "より早く規制対応して店頭へ", "pt": "Fique conforme e chegue à prateleira mais rápido"},
+"证书原件实拍":{"en": "Photographed originals", "es": "Originales fotografiados", "de": "Fotografierte Originale", "ja": "原本の実写", "pt": "Originais fotografados"},
+"质检与认证":{"en": "Quality & Certifications", "es": "Calidad y certificaciones", "de": "Qualität & Zertifikate", "ja": "品質と認証", "pt": "Qualidade e certificações"},
+"质量体系、生产许可、产品注册与专利证书的原件实拍——合作工厂的资质在这里一次看全，对应批次的 COA 与检测报告随订单提供。":{"en": "Photographs of the original quality-system, production-licence, product-registration and patent certificates — the partner factory's qualifications in one place. Batch COAs and test reports ship with every order.", "es": "Fotografías de los certificados originales de sistema de calidad, licencia de producción, registro de producto y patentes: las credenciales de la fábrica colaboradora en un solo lugar. Los COA y informes de cada lote se entregan con el pedido.", "de": "Fotos der Original-Zertifikate zu Qualitätssystem, Produktionslizenz, Produktregistrierung und Patenten — die Qualifikationen des Partnerwerks auf einen Blick. Chargen-COAs und Prüfberichte liegen jeder Bestellung bei.", "ja": "品質システム、生産許可、製品登録、特許の各証明書の原本を撮影したものです。提携工場の資格をまとめて確認でき、該当バッチのCOAと検査レポートはご注文に添付します。", "pt": "Fotos dos certificados originais de sistema de qualidade, licença de produção, registro de produto e patentes — as qualificações da fábrica parceira em um só lugar. COAs e relatórios de cada lote acompanham o pedido."},
+"贴牌 500 件起。现货配方 7–10 天出货；定制配方 7 天打样。没有贸易商加价。":{"en": "Private label from 500 units. Stock formulas ship in 7–10 days; custom formulas sampled in 7 days. No trader mark-ups.", "es": "Marca propia desde 500 unidades. Fórmulas en stock en 7–10 días; fórmulas a medida con muestras en 7 días. Sin recargos de intermediarios.", "de": "Eigenmarke ab 500 Stück. Lagerformeln in 7–10 Tagen versandbereit; Maßformeln in 7 Tagen bemustert. Keine Händleraufschläge.", "ja": "プライベートラベルは500個から。定番処方は7〜10日で出荷、カスタム処方は7日でサンプル。商社の中間マージンはありません。", "pt": "Marca própria a partir de 500 unidades. Fórmulas em estoque saem em 7–10 dias; fórmulas sob medida com amostras em 7 dias. Sem margem de intermediários."},
+"贴牌包装设计建议与标签合规校对。":{"en": "Private-label packaging design advice and label compliance proofreading.", "es": "Asesoría de diseño de envase de marca propia y revisión de conformidad de etiquetas.", "de": "Designberatung für Eigenmarken-Verpackungen und Compliance-Korrektur der Etiketten.", "ja": "プライベートラベルのパッケージデザイン助言とラベルの規制チェック。", "pt": "Assessoria de design de embalagem de marca própria e revisão de conformidade de rótulos."},
+"贴牌现货配方 MOQ 500 件；现货批发按整箱起订；定制配方 MOQ 5,000 件。具体可按 SKU 与剂型协商。":{"en": "500 units per SKU for stock-formula private label; wholesale stock by the case; custom formulas from 5,000 units. Exact MOQs can be adjusted by SKU and dosage form.", "es": "500 unidades por SKU para marca propia con fórmula en stock; mayoreo por caja; fórmulas a medida desde 5.000 unidades. El MOQ exacto se ajusta por SKU y forma.", "de": "500 Stück pro SKU für Eigenmarken mit Lagerformel; Lager-Großhandel kartonweise; Maßformeln ab 5.000 Stück. Die genaue MOQ ist je SKU und Darreichungsform verhandelbar.", "ja": "定番処方のプライベートラベルはSKUあたり500個、定番品の卸売はケース単位、カスタム処方は5,000個から。正確なMOQはSKUと剤形により調整できます。", "pt": "500 unidades por SKU para marca própria com fórmula em estoque; atacado por caixa; fórmulas sob medida a partir de 5.000 unidades. O MOQ exato pode ser ajustado por SKU e forma."},
+"资质原件":{"en": "Original documents", "es": "Documentos originales", "de": "Originaldokumente", "ja": "原本書類", "pt": "Documentos originais"},
+"资质证书":{"en": "Certificates", "es": "Certificados", "de": "Zertifikate", "ja": "認証書", "pt": "Certificados"},
+"起订量":{"en": "Starting MOQ", "es": "MOQ inicial", "de": "Start-MOQ", "ja": "開始MOQ", "pt": "MOQ inicial"},
+"软咀嚼 · 咀嚼片":{"en": "Soft chews · Chews", "es": "Masticables blandos · Masticables", "de": "Soft-Kaustücke · Kaustücke", "ja": "ソフトチュウ・チュウ", "pt": "Mastigáveis macios · Mastigáveis"},
+"适合谁":{"en": "Best for", "es": "Ideal para", "de": "Geeignet für", "ja": "こんな方に", "pt": "Ideal para"},
+"选择合作方式":{"en": "Ways to work with us", "es": "Formas de colaborar", "de": "Wege der Zusammenarbeit", "ja": "提携方法の選択", "pt": "Formas de trabalhar conosco"},
+"随单增值服务":{"en": "Value-added services included", "es": "Servicios de valor añadido incluidos", "de": "Inklusive Mehrwert-Services", "ja": "付随する付加価値サービス", "pt": "Serviços de valor agregado incluídos"},
+"首单免费":{"en": "Free on first order", "es": "Gratis en el primer pedido", "de": "Bei Erstbestellung kostenlos", "ja": "初回注文は無料", "pt": "Grátis no primeiro pedido"},
+"首页":{"en": "Home", "es": "Inicio", "de": "Startseite", "ja": "ホーム", "pt": "Início"},
 /* factory video slot (60-90 sec, YouTube embed placeholder) */
 "工厂视频位 · 60–90 秒":{en:"Factory video · 60–90 sec",es:"Video de fábrica · 60–90 s",de:"Werksvideo · 60–90 Sek.",ja:"工場動画 · 60〜90秒",pt:"Vídeo da fábrica · 60–90 s"},
 "工厂视频（60–90 秒）":{en:"Factory video (60–90 sec)",es:"Video de la fábrica (60–90 s)",de:"Werksvideo (60–90 Sek.)",ja:"工場動画（60〜90秒）",pt:"Vídeo da fábrica (60–90 s)"},

@@ -166,6 +166,19 @@ footer.site a{text-decoration:none}footer.site a:hover{text-decoration:underline
 @media (max-width:820px){.pd,.gallery,.contact-grid{grid-template-columns:1fr}.grid3,.steps,.qc-grid{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}.rel-grid{grid-template-columns:1fr 1fr}.cert-grid{grid-template-columns:repeat(2,1fr)}.field-row{grid-template-columns:1fr}.co-actions{margin-left:0}.cta-band .btn,.qstrip a{margin-left:0}}
 @media (max-width:430px){.rel-grid{grid-template-columns:1fr}.co-name{font-size:1.35rem}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+.store-search{margin-left:auto;display:flex;align-items:center;gap:8px;padding:7px 0}
+.store-search input{border:1.5px solid var(--card-line);border-radius:999px;padding:8px 16px;background:var(--paper);color:var(--ink);width:230px;max-width:56vw}
+.store-search input:focus-visible{outline:2px solid var(--green);outline-offset:1px}
+.store-search button{background:var(--green);color:#fff;border:0;border-radius:999px;padding:8px 18px;font-weight:700;cursor:pointer}
+.store-search button:hover{background:var(--green-deep)}
+footer.site address{font-style:normal;font-size:.9rem;margin-top:12px;line-height:1.75}
+footer.site address a{font-weight:700}
+.cert-stage{margin:22px 0 0}
+.cert-stage img{width:100%;height:auto;border-radius:14px;border:1px solid var(--line)}
+.cert-stage figcaption{font-size:.88rem;color:var(--ink-soft);margin-top:9px}
+.cert-stage figcaption b{display:block;color:var(--ink);font-size:.95rem;margin-bottom:2px}
+@media (max-width:820px){.store-search{margin-left:0;width:100%}.store-search input{flex:1;width:auto;max-width:none}}
 </style>
 </head>
 <body>
@@ -190,7 +203,19 @@ footer.site a{text-decoration:none}footer.site a:hover{text-decoration:underline
     <a class="btn btn-ghost" href="https://wa.me/14808185845?text=%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF%20pet-zzdsa%E3%80%81%E3%83%97%E3%83%A9%E3%82%A4%E3%83%99%E3%83%BC%E3%83%88%E3%83%A9%E3%83%99%E3%83%AB%E3%81%AE%E3%83%9A%E3%83%83%E3%83%88%E3%82%B5%E3%83%97%E3%83%AA%E3%83%A1%E3%83%B3%E3%83%88%EF%BC%88MOQ%20500%EF%BC%89%E3%81%AE%E8%A6%8B%E7%A9%8D%E3%82%82%E3%82%8A%E3%82%92%E3%81%8A%E9%A1%98%E3%81%84%E3%81%97%E3%81%BE%E3%81%99%E3%80%82" target="_blank" rel="noopener">今すぐチャット</a>
   </div>
 </div></div>
-<div class="storenav"><div class="wrap"><nav aria-label="Store navigation"><a href="../">ホーム</a><a href="../#products">製品</a><a href="../factory/" aria-current="page">工場</a><a href="../quality/">品質と認証</a><a href="../contact/">お問い合わせ</a></nav></div></div>
+<div class="storenav"><div class="wrap"><nav aria-label="Store navigation"><a href="../">ホーム</a><a href="../#types">製品タイプ</a><a href="../#products">製品</a><a href="../#dosage">剤形カスタマイズ</a><a href="../#profile">会社概要</a><a href="../factory/">工場</a><a href="../quality/">品質と認証</a><a href="../contact/">お問い合わせ</a><a href="../#shows">展示会事例</a><a href="../#oem">プロモーション</a></nav><form class="store-search" id="storeSearch" role="search" data-home="../"><input type="search" id="searchInput" list="prodList" placeholder="店舗内で製品を検索…" aria-label="店舗内検索" /><datalist id="prodList"><option value="Live-Flora™ プロバイオティクスパウダー"></option><option value="ポストバイオティクス スージングジェル"></option><option value="ヘアボールコントロールペースト"></option><option value="関節ケア ソフトチュウ"></option><option value="天然フィッシュオイル ソフトジェル"></option><option value="スキン＆コート スプレー"></option><option value="デンタルスティック（犬用）"></option><option value="カーミングチュウ"></option><option value="デイリー総合ビタミンパウダー"></option><option value="クランベリー泌尿器ケアチュウ"></option><option value="ヤギミルクパウダー"></option><option value="デュオ ウェルネス ギフトボックス"></option></datalist><button type="submit">検索</button></form></div></div>
+<script>
+"use strict";
+var SEARCH_PRODUCTS = [{"u": "../products/probiotic/", "n": ["Live-Flora™ 益生菌粉", "Live-Flora™ プロバイオティクスパウダー", "Live-Flora™ Probiotic Powder", "Probiotic Complete Powder"]}, {"u": "../products/postbiotic-gel/", "n": ["ポストバイオティクス スージングジェル", "Postbiotics Gel 15ml", "Postbiotics Soothing Gel", "后生元调理凝胶"]}, {"u": "../products/hairball/", "n": ["ヘアボールコントロールペースト", "化毛营养膏", "Hairball Control Paste"]}, {"u": "../products/joint-chews/", "n": ["关节养护软咀嚼", "関節ケア ソフトチュウ", "Hip & Joint Soft Chews"]}, {"u": "../products/fish-oil/", "n": ["Wild Fish Oil Softgels", "天然フィッシュオイル ソフトジェル", "野生深海鱼油软胶囊"]}, {"u": "../products/skin-spray/", "n": ["スキン＆コート スプレー", "Skin & Coat Spray 200ml", "Skin & Coat Spray", "皮毛护理喷雾"]}, {"u": "../products/dental/", "n": ["洁齿磨牙棒", "デンタルスティック（犬用）", "Dental Sticks for Dogs"]}, {"u": "../products/calm-chews/", "n": ["カーミングチュウ", "舒缓咀嚼片", "Calming Chews"]}, {"u": "../products/multi-powder/", "n": ["Daily Multivitamin Powder", "デイリー総合ビタミンパウダー", "每日综合维生素粉"]}, {"u": "../products/urinary/", "n": ["クランベリー泌尿器ケアチュウ", "Cranberry Urinary Chews", "蔓越莓泌尿咀嚼片"]}, {"u": "../products/milk/", "n": ["幼宠羊奶粉", "ヤギミルクパウダー", "Goat Milk Powder"]}, {"u": "../products/duo-bundle/", "n": ["デュオ ウェルネス ギフトボックス", "Duo Wellness Gift Box", "犬猫健康组合礼盒"]}];
+document.getElementById("storeSearch").addEventListener("submit", function(e){
+  e.preventDefault();
+  var q = document.getElementById("searchInput").value.trim().toLowerCase();
+  if (q){ for (var i=0;i<SEARCH_PRODUCTS.length;i++){ var ns = SEARCH_PRODUCTS[i].n;
+    for (var j=0;j<ns.length;j++){ var n = ns[j].toLowerCase();
+      if (n === q || n.indexOf(q) >= 0 || q.indexOf(n) >= 0){ window.location.href = SEARCH_PRODUCTS[i].u; return; } } } }
+  window.location.href = "../#products";
+});
+</script>
 <script>
 "use strict";
 var MARKET_DIRS = {us:"", de:"de/", es:"es/", ja:"ja/", pt:"pt/", zh:"zh/"};
@@ -220,6 +245,14 @@ document.getElementById("marketSelect").addEventListener("change", function(){
     <div class="pillrow"><span>消化・プロバイオティクス</span><span>関節・可動性</span><span>皮膚・被毛</span><span>口腔・鎮静</span><span>総合栄養</span><span>泌尿器ケア</span></div>
   </section>
   <section class="block">
+    <div class="sec-head"><p class="kicker">ブランドより工場が優れる理由</p><h2>本当の工場だけが約束できる3つのこと</h2><p>多くのサプリブランドは生産を外部委託しています。私たちは生産ライン、ラボ、認証を自社で管理しているため、一貫性、スピード、正直な価格をお届けできます。</p></div>
+    <div class="grid3">
+      <div class="mini"><h3>特許の生菌テクノロジー</h3><p style="margin:0;color:var(--ink-soft);font-size:.93rem">当社の芽胞プロバイオティクスは押出、保存、胃酸に耐えます。生菌数は製造時だけでなく、賞味期限末まで保証します。</p><p style="margin:10px 0 0"><b>Live-Flora™</b></p></div>
+      <div class="mini"><h3>自社ラインと品質検査</h3><p style="margin:0;color:var(--ink-soft);font-size:.93rem">原料の入荷から完成品の出荷まで、全バッチを自社ラボで検査します。全注文に完全なトレーサビリティ書類を添付します。</p><p style="margin:10px 0 0"><b>バッチ単位のトレーサビリティ</b></p></div>
+      <div class="mini"><h3>低MOQ・迅速な納品</h3><p style="margin:0;color:var(--ink-soft);font-size:.93rem">プライベートラベルは500個から。定番処方は7〜10日で出荷、カスタム処方は7日でサンプル。商社の中間マージンはありません。</p><p style="margin:10px 0 0"><b>MOQ 500</b></p></div>
+    </div>
+  </section>
+  <section class="block">
     <div class="sec-head"><h2>自社ブランド仕様に：形状・パッケージ・フレーバー</h2><p>組み合わせを決め、サンプルで嗜好性とパッケージ稿を確認してから量産へ。カスタム処方はプロジェクトごとに見積もります。</p></div>
     <div class="grid3">
       <div class="mini"><h3>剤形</h3><div class="chips"><span>ソフトチュウ</span><span>錠剤</span><span>パウダー</span><span>カプセル</span><span>リキッド</span><span>栄養ペースト</span><span>デンタルスティック</span></div></div>
@@ -246,22 +279,29 @@ document.getElementById("marketSelect").addEventListener("change", function(){
   <div class="foot-grid">
     <div>
       <img class="foot-logo" src="../../assets/logo/logo-full.png" alt="pet-zzdsa" />
-      <p style="margin:0;font-size:.9rem">ペットサプリメントOEM/ODMメーカー：Live-Flora™生菌技術、HACCP認証・米国FDA登録、30カ国以上のブランド・販売店・小売店へ供給。</p>
+      <h4>pet-zzdsa · ペットサプリメント工場</h4>
+      <p style="margin:0;font-size:.9rem">ペットサプリメントメーカー：Live-Flora™生菌テクノロジー、GMP／ISO 22000／BRCGS／HACCP認証。30カ国以上のブランド、代理店、小売店へOEM/ODMと定番品の卸売を提供。</p>
+      <address>中国・鄭州<br/>メール：<a href="mailto:pet@zzdsa.com">pet@zzdsa.com</a><br/>電話 / WhatsApp：<a href="tel:+14808185845">+1 480 818 5845</a></address>
     </div>
-    <div><h4>製品ライン</h4><ul><li><a href="../products/probiotic/">Live-Flora™ プロバイオティクスパウダー</a></li><li><a href="../products/postbiotic-gel/">ポストバイオティクス スージングジェル</a></li><li><a href="../products/hairball/">ヘアボールコントロールペースト</a></li><li><a href="../products/joint-chews/">関節ケア ソフトチュウ</a></li><li><a href="../products/fish-oil/">天然フィッシュオイル ソフトジェル</a></li></ul></div>
-    <div><h4>会社情報</h4><ul>
-      <li><a href="../factory/">工場</a></li>
-      <li><a href="../quality/">品質と認証</a></li>
-      <li><a href="../contact/">お問い合わせ</a></li>
-      <li><a href="../">ホーム</a></li>
+    <div><h4>製品ライン</h4><ul><li><a href="../#products">腸内とプロバイオティクス</a></li><li><a href="../#products">関節と運動性</a></li><li><a href="../#products">皮膚と被毛</a></li><li><a href="../#products">口腔と鎮静</a></li><li><a href="../#products">総合栄養</a></li></ul></div>
+    <div><h4>提携</h4><ul>
+      <li><a href="../#modes">OEM／プライベートラベル</a></li>
+      <li><a href="../#modes">定番品の卸売</a></li>
+      <li><a href="../#modes">カスタム処方</a></li>
+      <li><a href="../contact/">無料サンプルを請求</a></li>
+      <li><a href="../#faq">よくある質問</a></li>
     </ul></div>
-    <div><h4>お問い合わせ</h4><ul>
-      <li><a href="mailto:pet@zzdsa.com">pet@zzdsa.com</a></li>
-      <li><a href="tel:+14808185845">+1 480 818 5845</a></li>
-      <li>中国・河南省鄭州</li>
+    <div><h4>工場</h4><ul>
+      <li><a href="../factory/">工場の強み</a></li>
+      <li><a href="../quality/">品質と書類</a></li>
+      <li><a href="../quality/">認証書</a></li>
+      <li><a href="../#cases">導入事例</a></li>
+      <li><a href="../#shows">2027年展示会予定</a></li>
+      <li><a href="../../assets/catalog-2026.html">カタログをダウンロード（2026）</a></li>
+      <li><a href="https://pet.zzdsa.com/" target="_blank" rel="noopener">pet.zzdsa.com</a></li>
     </ul></div>
   </div>
-  <div class="foot-base"><span>© 2026 pet-zzdsa. All rights reserved.</span><span>pet.zzdsa.com</span></div>
+  <div class="foot-base"><span>© 2026 pet-zzdsa. 著作権は当社に帰属します。</span><span>ペットにも地球にも優しく：リサイクル可能なパッケージを優先し、年間利益の一部を動物福祉団体に寄付しています。</span></div>
 </div></footer>
 </body>
 </html>
