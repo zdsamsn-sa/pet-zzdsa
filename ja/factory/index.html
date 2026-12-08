@@ -2,6 +2,23 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8" />
+<script>
+/* Image fallback: if an assets/ image fails to load (e.g. this page was
+   deployed without its assets folder), retry the same file from the GitHub
+   CDN mirror, which hosts byte-identical copies of every image. */
+(function () {
+  var CDN = "https://cdn.jsdelivr.net/gh/zdsamsn-sa/pet-zzdsa@main/";
+  document.addEventListener("error", function (e) {
+    var t = e.target;
+    if (!t || t.tagName !== "IMG" || t.dataset.cdnTried) return;
+    var src = t.getAttribute("src") || "";
+    var i = src.indexOf("assets/");
+    if (i < 0) return;
+    t.dataset.cdnTried = "1";
+    t.src = CDN + src.slice(i);
+  }, true);
+})();
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
 <title>工場について | pet-zzdsa — プライベートラベル OEM・MOQ 500</title>
@@ -20,7 +37,7 @@
 <meta property="og:title" content="工場について | pet-zzdsa — プライベートラベル OEM・MOQ 500" />
 <meta property="og:description" content="中国・河南省鄭州のペットサプリメントOEM/ODMメーカーです。15年以上の製造経験を持ち、30カ国以上へ輸出しています。犬猫向けにプロバイオティクス、関節、皮膚・被毛、口腔、総合栄養の製品を、プライベートラベル・現行処方・完全カスタム処方で製造します。" />
 <meta property="og:url" content="https://pet.zzdsa.com/ja/factory/" />
-<meta property="og:image" content="https://pet.zzdsa.com/assets/logo/logo-full.png" />
+<meta property="og:image" content="https://cdn.jsdelivr.net/gh/zdsamsn-sa/pet-zzdsa@main/assets/logo/logo-full.png" />
 <meta name="twitter:card" content="summary_large_image" />
 <link rel="icon" type="image/png" href="../../assets/logo/logo-favicon.png" />
 <style>

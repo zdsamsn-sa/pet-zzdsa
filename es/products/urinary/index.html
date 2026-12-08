@@ -2,6 +2,23 @@
 <html lang="es">
 <head>
 <meta charset="utf-8" />
+<script>
+/* Image fallback: if an assets/ image fails to load (e.g. this page was
+   deployed without its assets folder), retry the same file from the GitHub
+   CDN mirror, which hosts byte-identical copies of every image. */
+(function () {
+  var CDN = "https://cdn.jsdelivr.net/gh/zdsamsn-sa/pet-zzdsa@main/";
+  document.addEventListener("error", function (e) {
+    var t = e.target;
+    if (!t || t.tagName !== "IMG" || t.dataset.cdnTried) return;
+    var src = t.getAttribute("src") || "";
+    var i = src.indexOf("assets/");
+    if (i < 0) return;
+    t.dataset.cdnTried = "1";
+    t.src = CDN + src.slice(i);
+  }, true);
+})();
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
 <title>Masticables urinarios de arándano | pet-zzdsa — OEM marca propia, MOQ 500</title>
@@ -20,7 +37,7 @@
 <meta property="og:title" content="Masticables urinarios de arándano | pet-zzdsa — OEM marca propia, MOQ 500" />
 <meta property="og:description" content="Extracto de arándano y D-manosa apoyan la salud urinaria de perros y gatos: una categoría en rápido crecimiento en Norteamérica." />
 <meta property="og:url" content="https://pet.zzdsa.com/es/products/urinary/" />
-<meta property="og:image" content="https://pet.zzdsa.com/assets/logo/logo-full.png" />
+<meta property="og:image" content="https://cdn.jsdelivr.net/gh/zdsamsn-sa/pet-zzdsa@main/assets/logo/logo-full.png" />
 <meta name="twitter:card" content="summary_large_image" />
 <link rel="icon" type="image/png" href="../../../assets/logo/logo-favicon.png" />
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Product", "name": "Masticables urinarios de arándano", "description": "Extracto de arándano y D-manosa apoyan la salud urinaria de perros y gatos: una categoría en rápido crecimiento en Norteamérica.", "category": "Cuidado urinario", "image": "https://pet.zzdsa.com/assets/images/prod-urinary.webp", "brand": {"@type": "Organization", "name": "pet-zzdsa", "url": "https://pet.zzdsa.com/es/"}, "url": "https://pet.zzdsa.com/es/products/urinary/"}</script>

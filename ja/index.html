@@ -2,6 +2,23 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8" />
+<script>
+/* Image fallback: if an assets/ image fails to load (e.g. this page was
+   deployed without its assets folder), retry the same file from the GitHub
+   CDN mirror, which hosts byte-identical copies of every image. */
+(function () {
+  var CDN = "https://cdn.jsdelivr.net/gh/zdsamsn-sa/pet-zzdsa@main/";
+  document.addEventListener("error", function (e) {
+    var t = e.target;
+    if (!t || t.tagName !== "IMG" || t.dataset.cdnTried) return;
+    var src = t.getAttribute("src") || "";
+    var i = src.indexOf("assets/");
+    if (i < 0) return;
+    t.dataset.cdnTried = "1";
+    t.src = CDN + src.slice(i);
+  }, true);
+})();
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
 <link rel="icon" type="image/png" href="../assets/logo/logo-favicon.png" />
@@ -24,7 +41,7 @@
 <meta property="og:title" content="pet-zzdsa — Pet Supplement OEM Manufacturer | Private Label MOQ 500" />
 <meta property="og:description" content="Pet probiotic OEM manufacturer with Live-Flora™ Bacillus coagulans GBI-30, 6086: 50 billion CFU guaranteed at expiry. MOQ 500, samples in 7 days, HACCP certified, U.S. FDA registered, shipping to 30+ countries." />
 <meta property="og:url" content="https://pet.zzdsa.com/ja/" />
-<meta property="og:image" content="https://pet.zzdsa.com/assets/logo/logo-full.png" />
+<meta property="og:image" content="https://cdn.jsdelivr.net/gh/zdsamsn-sa/pet-zzdsa@main/assets/logo/logo-full.png" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="pet-zzdsa — Pet Supplement OEM Manufacturer | MOQ 500" />
 <meta name="twitter:description" content="Private label pet supplements from the factory: Live-Flora™ probiotics, joint, skin & coat, oral and daily nutrition. MOQ 500, samples in 7 days." />
@@ -38,7 +55,7 @@
       "name": "pet-zzdsa",
       "alternateName": ["泽达宠物", "pet.zzdsa.com"],
       "url": "https://pet.zzdsa.com/",
-      "logo": "https://pet.zzdsa.com/assets/logo/logo-full.png",
+      "logo": "https://cdn.jsdelivr.net/gh/zdsamsn-sa/pet-zzdsa@main/assets/logo/logo-full.png",
       "description": "Pet health supplement OEM/ODM manufacturer in Zhengzhou, Henan, China. Private label pet supplements with MOQ 500 units per SKU and samples in 7 days. Live-Flora(TM) probiotics use Bacillus coagulans GBI-30, 6086 with microencapsulation, guaranteed at 50 billion CFU at the end of the 24-month shelf life. HACCP certified and registered with the U.S. FDA; 15+ years of manufacturing; exporting to 30+ countries.",
       "email": "pet@zzdsa.com",
       "telephone": "+1-480-818-5845",
