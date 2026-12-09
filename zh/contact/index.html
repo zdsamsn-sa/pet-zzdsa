@@ -278,8 +278,22 @@ document.getElementById("inqForm").addEventListener("submit", function(e){
     "\u9884\u4f30\u6570\u91cf" + ": " + (document.getElementById("fQty").value.trim() || "-"),
     "\u91c7\u8d2d\u8981\u6c42\uff08\u5242\u578b\u3001\u5305\u88c5\u3001\u76ee\u6807\u5e02\u573a\u7b49\uff09" + ": " + (document.getElementById("fMsg").value.trim() || "-")
   ];
-  var href = "mailto:pet@zzdsa.com?subject=" + encodeURIComponent("\u83b7\u53d6\u5de5\u5382\u62a5\u4ef7" + " — " + name) + "&body=" + encodeURIComponent(lines.join("\n"));
-  ok.innerHTML = "\u8be2\u76d8\u5df2\u751f\u6210 \u2713 \u5185\u5bb9\u5df2\u6309\u4f60\u7684\u586b\u5199\u6574\u7406\u597d\u3002\u70b9\u4e0b\u9762\u6309\u94ae\u7528\u4f60\u7684\u90ae\u7bb1\u53d1\u9001\uff0c\u5de5\u5382 1 \u4e2a\u5de5\u4f5c\u65e5\u5185\u56de\u590d\u3002" + '<br/><br/><a href="' + href + '">' + "\u6253\u5f00\u90ae\u4ef6\u5e76\u53d1\u9001\u8be2\u76d8 \u2192" + "</a>";
+  var subject = "\u83b7\u53d6\u5de5\u5382\u62a5\u4ef7" + " — " + name;
+  var bodyText = lines.join("\n");
+  var href = "mailto:pet@zzdsa.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(bodyText);
+  /* WhatsApp opens synchronously inside the submit gesture, before any async work,
+     so popup blockers let it through. The text is the full inquiry, pre-filled. */
+  try { window.open("https://wa.me/14808185845?text=" + encodeURIComponent(subject + "\n" + bodyText), "_blank"); } catch(err){}
+  ok.innerHTML = "正在发送询盘…";
+  var payload = { _subject: subject, _template: "table", _captcha: "false", _replyto: email };
+  lines.forEach(function(line){ var i = line.indexOf(": "); if (i > 0) payload[line.slice(0, i)] = line.slice(i + 2); });
+  var done = false;
+  function sent(){ if (done) return; done = true; clearTimeout(timer); ok.innerHTML = "询盘已发送 ✓ 询盘已直接发到工厂邮箱，WhatsApp 也已打开并预填了同样的内容，在那边点一下发送即可。工厂 1 个工作日内回复。"; }
+  function fail(){ if (done) return; done = true; clearTimeout(timer); ok.innerHTML = "<b>自动发送没成功。</b> 正在打开你的邮箱 App，询盘已预填好，点发送即可；也可以点下面的按钮。WhatsApp 也已打开并预填了询盘内容。" + '<br/><br/><a href="' + href + '">' + "\u6253\u5f00\u90ae\u4ef6\u5e76\u53d1\u9001\u8be2\u76d8 \u2192" + "</a>"; try { window.location.href = href; } catch(err){} }
+  var timer = setTimeout(function(){ fail(); }, 15000);
+  try {
+    fetch("https://formsubmit.co/ajax/pet@zzdsa.com", { method: "POST", headers: { "Content-Type": "application/json", "Accept": "application/json" }, body: JSON.stringify(payload) }).then(function(res){ if (!res || !res.ok){ fail(); return; } res.json().then(function(data){ if (data && (data.success === false || data.success === "false")) fail(); else sent(); }, function(){ sent(); }); }, function(){ fail(); });
+  } catch(err){ fail(); }
 });
 </script>
 </main>

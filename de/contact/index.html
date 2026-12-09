@@ -278,8 +278,22 @@ document.getElementById("inqForm").addEventListener("submit", function(e){
     "Gesch\u00e4tzte Menge" + ": " + (document.getElementById("fQty").value.trim() || "-"),
     "Anforderungen (Form, Verpackung, Zielmarkt \u2026)" + ": " + (document.getElementById("fMsg").value.trim() || "-")
   ];
-  var href = "mailto:pet@zzdsa.com?subject=" + encodeURIComponent("Werksangebot anfordern" + " — " + name) + "&body=" + encodeURIComponent(lines.join("\n"));
-  ok.innerHTML = "Anfrage bereit \u2713 Alles ist aus Ihren Angaben zusammengestellt. Senden Sie sie \u00fcber die Schaltfl\u00e4che aus Ihrem Postfach; Antwort innerhalb von 1 Werktag." + '<br/><br/><a href="' + href + '">' + "E-Mail \u00f6ffnen & Anfrage senden \u2192" + "</a>";
+  var subject = "Werksangebot anfordern" + " — " + name;
+  var bodyText = lines.join("\n");
+  var href = "mailto:pet@zzdsa.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(bodyText);
+  /* WhatsApp opens synchronously inside the submit gesture, before any async work,
+     so popup blockers let it through. The text is the full inquiry, pre-filled. */
+  try { window.open("https://wa.me/14808185845?text=" + encodeURIComponent(subject + "\n" + bodyText), "_blank"); } catch(err){}
+  ok.innerHTML = "Ihre Anfrage wird gesendet…";
+  var payload = { _subject: subject, _template: "table", _captcha: "false", _replyto: email };
+  lines.forEach(function(line){ var i = line.indexOf(": "); if (i > 0) payload[line.slice(0, i)] = line.slice(i + 2); });
+  var done = false;
+  function sent(){ if (done) return; done = true; clearTimeout(timer); ok.innerHTML = "Anfrage gesendet ✓ Ihre Anfrage wurde direkt per E-Mail ans Werk gesendet, und WhatsApp hat sich mit demselben Text geöffnet — dort einfach auf Senden tippen. Antwort innerhalb von 1 Werktag."; }
+  function fail(){ if (done) return; done = true; clearTimeout(timer); ok.innerHTML = "<b>Der automatische Versand hat nicht geklappt.</b> Ihre E-Mail-App öffnet sich mit der fertigen Anfrage — oder nutzen Sie die Schaltfläche unten. WhatsApp hat sich ebenfalls mit Ihrer Anfrage geöffnet." + '<br/><br/><a href="' + href + '">' + "E-Mail \u00f6ffnen & Anfrage senden \u2192" + "</a>"; try { window.location.href = href; } catch(err){} }
+  var timer = setTimeout(function(){ fail(); }, 15000);
+  try {
+    fetch("https://formsubmit.co/ajax/pet@zzdsa.com", { method: "POST", headers: { "Content-Type": "application/json", "Accept": "application/json" }, body: JSON.stringify(payload) }).then(function(res){ if (!res || !res.ok){ fail(); return; } res.json().then(function(data){ if (data && (data.success === false || data.success === "false")) fail(); else sent(); }, function(){ sent(); }); }, function(){ fail(); });
+  } catch(err){ fail(); }
 });
 </script>
 </main>

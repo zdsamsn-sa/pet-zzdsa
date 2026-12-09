@@ -1435,7 +1435,12 @@ var UI_TR = {
           ja:"<b>見積もり準備完了 ✓</b><br/>入力内容をまとめました。下のボタンからご自身のメールで送信してください。工場から1営業日以内に返信します。<br/><br/>",
           pt:"<b>Consulta pronta ✓</b><br/>Tudo foi compilado a partir dos seus dados. Envie do seu próprio e-mail pelo botão; a fábrica responde em 1 dia útil.<br/><br/>"},
   formOkLink:{en:"Open email & send inquiry →",zh:"打开邮件并发送询盘 →",es:"Abrir correo y enviar consulta →",de:"E-Mail öffnen & Anfrage senden →",ja:"メールを開いて見積もりを送信 →",pt:"Abrir e-mail e enviar consulta →"},
-  formToast:{en:"Inquiry ready — send it from your mailbox.",zh:"询盘已生成，用邮箱发送即可",es:"Consulta lista: envíala desde tu correo.",de:"Anfrage bereit — senden Sie sie aus Ihrem Postfach.",ja:"見積もりの準備ができました。メールで送信してください。",pt:"Consulta pronta — envie do seu e-mail."}
+  formToast:{en:"Inquiry ready — send it from your mailbox.",zh:"询盘已生成，用邮箱发送即可",es:"Consulta lista: envíala desde tu correo.",de:"Anfrage bereit — senden Sie sie aus Ihrem Postfach.",ja:"見積もりの準備ができました。メールで送信してください。",pt:"Consulta pronta — envie do seu e-mail."},
+  formSending:{en:"Sending your inquiry…",zh:"正在发送询盘…",es:"Enviando tu consulta…",de:"Ihre Anfrage wird gesendet…",ja:"見積もりを送信しています…",pt:"Enviando sua consulta…"},
+  formSent:{en:"<b>Inquiry sent ✓</b><br/>Your inquiry has been emailed straight to the factory, and WhatsApp has opened with the same text — just press send there too. We reply within 1 business day.",zh:"<b>询盘已发送 ✓</b><br/>询盘已直接发到工厂邮箱，WhatsApp 也已打开并预填了同样的内容，在那边点一下发送即可。工厂 1 个工作日内回复。",es:"<b>Consulta enviada ✓</b><br/>Tu consulta se envió por correo directamente a la fábrica y WhatsApp se abrió con el mismo texto: solo pulsa enviar allí también. Respondemos en 1 día laborable.",de:"<b>Anfrage gesendet ✓</b><br/>Ihre Anfrage wurde direkt per E-Mail ans Werk gesendet, und WhatsApp hat sich mit demselben Text geöffnet — dort einfach auf Senden tippen. Antwort innerhalb von 1 Werktag.",ja:"<b>見積もりを送信しました ✓</b><br/>お問い合わせは工場へ直接メール送信されました。WhatsAppにも同じ内容が入力済みで開いていますので、そちらでも送信を押してください。1営業日以内に返信します。",pt:"<b>Consulta enviada ✓</b><br/>Sua consulta foi enviada por e-mail direto para a fábrica, e o WhatsApp abriu com o mesmo texto — é só tocar em enviar lá também. Respondemos em 1 dia útil."},
+  formSentToast:{en:"Inquiry sent ✓",zh:"询盘已发送 ✓",es:"Consulta enviada ✓",de:"Anfrage gesendet ✓",ja:"見積もりを送信しました ✓",pt:"Consulta enviada ✓"},
+  formFail:{en:"<b>We couldn't send it automatically.</b><br/>Your email app is opening with the inquiry ready to send — or use the button below. WhatsApp has also opened with your inquiry pre-filled.<br/><br/>",zh:"<b>自动发送没成功。</b><br/>正在打开你的邮箱 App，询盘已预填好，点发送即可；也可以点下面的按钮。WhatsApp 也已打开并预填了询盘内容。<br/><br/>",es:"<b>No pudimos enviarla automáticamente.</b><br/>Tu app de correo se está abriendo con la consulta lista para enviar, o usa el botón de abajo. WhatsApp también se abrió con tu consulta precargada.<br/><br/>",de:"<b>Der automatische Versand hat nicht geklappt.</b><br/>Ihre E-Mail-App öffnet sich mit der fertigen Anfrage — oder nutzen Sie die Schaltfläche unten. WhatsApp hat sich ebenfalls mit Ihrer Anfrage geöffnet.<br/><br/>",ja:"<b>自動送信できませんでした。</b><br/>メールアプリが開き、見積もり内容が入力されていますので、そのまま送信してください。下のボタンからも開けます。WhatsAppにも同じ内容が入力済みで開いています。<br/><br/>",pt:"<b>Não conseguimos enviar automaticamente.</b><br/>Seu app de e-mail está abrindo com a consulta pronta para enviar — ou use o botão abaixo. O WhatsApp também abriu com sua consulta preenchida.<br/><br/>"},
+  formFailToast:{en:"Auto-send failed — opening your email app instead.",zh:"自动发送失败，改用你的邮箱发送",es:"El envío automático falló: abriendo tu correo.",de:"Automatischer Versand fehlgeschlagen — E-Mail-App wird geöffnet.",ja:"自動送信に失敗しました。メールアプリを開きます。",pt:"O envio automático falhou — abrindo seu e-mail."}
 };
 /* Labels for the generated inquiry email — follow the UI language. */
 var MAIL_TR = {
@@ -1662,8 +1667,53 @@ document.querySelectorAll("[data-interest]").forEach(function(a){
   });
 });
 
-/* ---------- Inquiry form (mailto, no prices, no basket) ---------- */
+/* ---------- Inquiry form: FormSubmit email + WhatsApp, mailto fallback ---------- */
 var CONTACT_EMAIL = "pet@zzdsa.com";
+var FORMSUBMIT_URL = "https://formsubmit.co/ajax/pet@zzdsa.com";
+var WHATSAPP_URL = "https://wa.me/14808185845";
+function sendInquiry(subject, lines, email, ok, mailtoHref){
+  var lg = L();
+  var bodyText = lines.join("\n");
+  /* WhatsApp opens synchronously inside the submit gesture, before any async work,
+     so popup blockers let it through. The text is the full inquiry, pre-filled. */
+  try { window.open(WHATSAPP_URL + "?text=" + encodeURIComponent(subject + "\n" + bodyText), "_blank"); } catch(e){}
+  ok.style.display = "block";
+  ok.innerHTML = UI_TR.formSending[lg];
+  var payload = { _subject: subject, _template: "table", _captcha: "false", _replyto: email };
+  lines.forEach(function(line){
+    if (!line) return;
+    var a = line.indexOf("："), b = line.indexOf(": ");
+    var idx = -1, sep = 0;
+    if (a >= 0 && (b < 0 || a < b)){ idx = a; sep = 1; }
+    else if (b >= 0){ idx = b; sep = 2; }
+    if (idx > 0) payload[line.slice(0, idx)] = line.slice(idx + sep);
+  });
+  var done = false;
+  function sent(){
+    if (done) return; done = true; clearTimeout(timer);
+    ok.innerHTML = UI_TR.formSent[lg];
+    showToast(UI_TR.formSentToast[lg]);
+  }
+  function fail(){
+    if (done) return; done = true; clearTimeout(timer);
+    ok.innerHTML = UI_TR.formFail[lg] + '<a href="' + mailtoHref + '">' + UI_TR.formOkLink[lg] + '</a>';
+    showToast(UI_TR.formFailToast[lg]);
+    try { window.location.href = mailtoHref; } catch(e){}
+  }
+  var timer = setTimeout(function(){ fail(); }, 15000);
+  try {
+    fetch(FORMSUBMIT_URL, {
+      method: "POST",
+      headers: { "Content-Type": "application/json", "Accept": "application/json" },
+      body: JSON.stringify(payload)
+    }).then(function(res){
+      if (!res || !res.ok){ fail(); return; }
+      res.json().then(function(data){
+        if (data && (data.success === false || data.success === "false")) fail(); else sent();
+      }, function(){ sent(); });
+    }, function(){ fail(); });
+  } catch(e){ fail(); }
+}
 document.getElementById("inqForm").addEventListener("submit", function(e){
   e.preventDefault();
   var name = document.getElementById("fName").value.trim();
@@ -1690,11 +1740,9 @@ document.getElementById("inqForm").addEventListener("submit", function(e){
   if (market) lines.push(M.market[lg] + C + market);
   if (qty) lines.push(M.qty[lg] + C + qty);
   if (msg){ lines.push(""); lines.push(M.message[lg] + C + msg); }
-  var subject = encodeURIComponent(M.subject[lg] + " — " + typeTxt + " — " + name);
-  var href = "mailto:" + CONTACT_EMAIL + "?subject=" + subject + "&body=" + encodeURIComponent(lines.join("\n"));
-  ok.style.display = "block";
-  ok.innerHTML = UI_TR.formOk[L()] + '<a href="' + href + '">' + UI_TR.formOkLink[L()] + '</a>';
-  showToast(UI_TR.formToast[L()]);
+  var subject = M.subject[lg] + " — " + typeTxt + " — " + name;
+  var href = "mailto:" + CONTACT_EMAIL + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(lines.join("\n"));
+  sendInquiry(subject, lines, email, ok, href);
 });
 
 /* ---------- Toast ---------- */
@@ -1793,11 +1841,9 @@ if (midForm){
     if (product) lines.push(M.product[lg] + C + product);
     if (qty) lines.push(M.qty[lg] + C + qty);
     if (msg){ lines.push(""); lines.push(M.message[lg] + C + msg); }
-    var subject = encodeURIComponent(M.subject[lg] + " — " + name);
-    var href = "mailto:" + CONTACT_EMAIL + "?subject=" + subject + "&body=" + encodeURIComponent(lines.join("\n"));
-    ok.style.display = "block";
-    ok.innerHTML = UI_TR.formOk[L()] + '<a href="' + href + '">' + UI_TR.formOkLink[L()] + '</a>';
-    showToast(UI_TR.formToast[L()]);
+    var subject = M.subject[lg] + " — " + name;
+    var href = "mailto:" + CONTACT_EMAIL + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(lines.join("\n"));
+    sendInquiry(subject, lines, email, ok, href);
   });
 }
 

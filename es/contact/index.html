@@ -278,8 +278,22 @@ document.getElementById("inqForm").addEventListener("submit", function(e){
     "Cantidad estimada" + ": " + (document.getElementById("fQty").value.trim() || "-"),
     "Requisitos (formato, envase, mercado objetivo\u2026)" + ": " + (document.getElementById("fMsg").value.trim() || "-")
   ];
-  var href = "mailto:pet@zzdsa.com?subject=" + encodeURIComponent("Pide una cotizaci\u00f3n de f\u00e1brica" + " — " + name) + "&body=" + encodeURIComponent(lines.join("\n"));
-  ok.innerHTML = "Consulta lista \u2713 Todo est\u00e1 compilado desde tus datos. Env\u00eda desde tu propio correo con el bot\u00f3n; la f\u00e1brica responde en 1 d\u00eda laborable." + '<br/><br/><a href="' + href + '">' + "Abrir correo y enviar consulta \u2192" + "</a>";
+  var subject = "Pide una cotizaci\u00f3n de f\u00e1brica" + " — " + name;
+  var bodyText = lines.join("\n");
+  var href = "mailto:pet@zzdsa.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(bodyText);
+  /* WhatsApp opens synchronously inside the submit gesture, before any async work,
+     so popup blockers let it through. The text is the full inquiry, pre-filled. */
+  try { window.open("https://wa.me/14808185845?text=" + encodeURIComponent(subject + "\n" + bodyText), "_blank"); } catch(err){}
+  ok.innerHTML = "Enviando tu consulta…";
+  var payload = { _subject: subject, _template: "table", _captcha: "false", _replyto: email };
+  lines.forEach(function(line){ var i = line.indexOf(": "); if (i > 0) payload[line.slice(0, i)] = line.slice(i + 2); });
+  var done = false;
+  function sent(){ if (done) return; done = true; clearTimeout(timer); ok.innerHTML = "Consulta enviada ✓ Tu consulta se envió por correo directamente a la fábrica y WhatsApp se abrió con el mismo texto: solo pulsa enviar allí también. La fábrica responde en 1 día laborable."; }
+  function fail(){ if (done) return; done = true; clearTimeout(timer); ok.innerHTML = "<b>No pudimos enviarla automáticamente.</b> Tu app de correo se está abriendo con la consulta lista para enviar, o usa el botón de abajo. WhatsApp también se abrió con tu consulta precargada." + '<br/><br/><a href="' + href + '">' + "Abrir correo y enviar consulta \u2192" + "</a>"; try { window.location.href = href; } catch(err){} }
+  var timer = setTimeout(function(){ fail(); }, 15000);
+  try {
+    fetch("https://formsubmit.co/ajax/pet@zzdsa.com", { method: "POST", headers: { "Content-Type": "application/json", "Accept": "application/json" }, body: JSON.stringify(payload) }).then(function(res){ if (!res || !res.ok){ fail(); return; } res.json().then(function(data){ if (data && (data.success === false || data.success === "false")) fail(); else sent(); }, function(){ sent(); }); }, function(){ fail(); });
+  } catch(err){ fail(); }
 });
 </script>
 </main>

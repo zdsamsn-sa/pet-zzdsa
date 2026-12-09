@@ -278,8 +278,22 @@ document.getElementById("inqForm").addEventListener("submit", function(e){
     "Estimated quantity" + ": " + (document.getElementById("fQty").value.trim() || "-"),
     "Requirements (form, packaging, target market\u2026)" + ": " + (document.getElementById("fMsg").value.trim() || "-")
   ];
-  var href = "mailto:pet@zzdsa.com?subject=" + encodeURIComponent("Get a factory quote" + " — " + name) + "&body=" + encodeURIComponent(lines.join("\n"));
-  ok.innerHTML = "Inquiry ready \u2713 Everything is compiled from your entries. Use the button below to send it from your own mailbox; the factory replies within 1 business day." + '<br/><br/><a href="' + href + '">' + "Open email & send inquiry \u2192" + "</a>";
+  var subject = "Get a factory quote" + " — " + name;
+  var bodyText = lines.join("\n");
+  var href = "mailto:pet@zzdsa.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(bodyText);
+  /* WhatsApp opens synchronously inside the submit gesture, before any async work,
+     so popup blockers let it through. The text is the full inquiry, pre-filled. */
+  try { window.open("https://wa.me/14808185845?text=" + encodeURIComponent(subject + "\n" + bodyText), "_blank"); } catch(err){}
+  ok.innerHTML = "Sending your inquiry…";
+  var payload = { _subject: subject, _template: "table", _captcha: "false", _replyto: email };
+  lines.forEach(function(line){ var i = line.indexOf(": "); if (i > 0) payload[line.slice(0, i)] = line.slice(i + 2); });
+  var done = false;
+  function sent(){ if (done) return; done = true; clearTimeout(timer); ok.innerHTML = "Inquiry sent ✓ Your inquiry has been emailed straight to the factory, and WhatsApp has opened with the same text — just press send there too. The factory replies within 1 business day."; }
+  function fail(){ if (done) return; done = true; clearTimeout(timer); ok.innerHTML = "<b>We couldn't send it automatically.</b> Your email app is opening with the inquiry ready to send — or use the button below. WhatsApp has also opened with your inquiry pre-filled." + '<br/><br/><a href="' + href + '">' + "Open email & send inquiry \u2192" + "</a>"; try { window.location.href = href; } catch(err){} }
+  var timer = setTimeout(function(){ fail(); }, 15000);
+  try {
+    fetch("https://formsubmit.co/ajax/pet@zzdsa.com", { method: "POST", headers: { "Content-Type": "application/json", "Accept": "application/json" }, body: JSON.stringify(payload) }).then(function(res){ if (!res || !res.ok){ fail(); return; } res.json().then(function(data){ if (data && (data.success === false || data.success === "false")) fail(); else sent(); }, function(){ sent(); }); }, function(){ fail(); });
+  } catch(err){ fail(); }
 });
 </script>
 </main>
