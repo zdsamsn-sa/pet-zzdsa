@@ -281,19 +281,27 @@ document.getElementById("inqForm").addEventListener("submit", function(e){
   var subject = "Pide una cotizaci\u00f3n de f\u00e1brica" + " — " + name;
   var bodyText = lines.join("\n");
   var href = "mailto:pet@zzdsa.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(bodyText);
-  /* WhatsApp opens synchronously inside the submit gesture, before any async work,
-     so popup blockers let it through. The text is the full inquiry, pre-filled. */
-  try { window.open("https://wa.me/14808185845?text=" + encodeURIComponent(subject + "\n" + bodyText), "_blank"); } catch(err){}
   ok.innerHTML = "Enviando tu consulta…";
   var payload = { _subject: subject, _template: "table", _captcha: "false", _replyto: email };
   lines.forEach(function(line){ var i = line.indexOf(": "); if (i > 0) payload[line.slice(0, i)] = line.slice(i + 2); });
   var done = false;
   function sent(){ if (done) return; done = true; clearTimeout(timer); ok.innerHTML = "Consulta enviada ✓ Tu consulta se envió por correo directamente a la fábrica y WhatsApp se abrió con el mismo texto: solo pulsa enviar allí también. La fábrica responde en 1 día laborable."; }
   function fail(){ if (done) return; done = true; clearTimeout(timer); ok.innerHTML = "<b>No pudimos enviarla automáticamente.</b> Tu app de correo se está abriendo con la consulta lista para enviar, o usa el botón de abajo. WhatsApp también se abrió con tu consulta precargada." + '<br/><br/><a href="' + href + '">' + "Abrir correo y enviar consulta \u2192" + "</a>"; try { window.location.href = href; } catch(err){} }
-  var timer = setTimeout(function(){ fail(); }, 15000);
+  var timer = null;
+  function apiSent(){ if (done) return; done = true; clearTimeout(timer); ok.innerHTML = "Consulta enviada ✓ Tu consulta se envió directamente a la fábrica y llega a nuestro WhatsApp al instante, sin pasos extra. La fábrica responde en 1 día laborable."; try { fetch("https://formsubmit.co/ajax/pet@zzdsa.com", { method: "POST", headers: { "Content-Type": "application/json", "Accept": "application/json" }, body: JSON.stringify(payload) }).then(function(){}, function(){}); } catch(err){} }
+  function legacySend(){
+    try { window.open("https://wa.me/14808185845?text=" + encodeURIComponent(subject + "\n" + bodyText), "_blank"); } catch(err){}
+    timer = setTimeout(function(){ fail(); }, 15000);
+    try {
+      fetch("https://formsubmit.co/ajax/pet@zzdsa.com", { method: "POST", headers: { "Content-Type": "application/json", "Accept": "application/json" }, body: JSON.stringify(payload) }).then(function(res){ if (!res || !res.ok){ fail(); return; } res.json().then(function(data){ if (data && (data.success === false || data.success === "false")) fail(); else sent(); }, function(){ sent(); }); }, function(){ fail(); });
+    } catch(err){ fail(); }
+  }
+  var apiSettled = false;
+  function apiFallback(){ if (apiSettled) return; apiSettled = true; legacySend(); }
+  var apiGuard = setTimeout(apiFallback, 12000);
   try {
-    fetch("https://formsubmit.co/ajax/pet@zzdsa.com", { method: "POST", headers: { "Content-Type": "application/json", "Accept": "application/json" }, body: JSON.stringify(payload) }).then(function(res){ if (!res || !res.ok){ fail(); return; } res.json().then(function(data){ if (data && (data.success === false || data.success === "false")) fail(); else sent(); }, function(){ sent(); }); }, function(){ fail(); });
-  } catch(err){ fail(); }
+    fetch("/api/inquiry", { method: "POST", headers: { "Content-Type": "application/json", "Accept": "application/json" }, body: JSON.stringify({ name: name, email: email, company: "", type: document.getElementById("fType").value, product: document.getElementById("fProduct").value, quantity: document.getElementById("fQty").value.trim(), message: document.getElementById("fMsg").value.trim(), market: "" }) }).then(function(res){ if (!res){ clearTimeout(apiGuard); apiFallback(); return; } res.json().then(function(data){ clearTimeout(apiGuard); if (apiSettled) return; apiSettled = true; if (data && data.ok === true) apiSent(); else legacySend(); }, function(){ clearTimeout(apiGuard); apiFallback(); }); }, function(){ clearTimeout(apiGuard); apiFallback(); });
+  } catch(err){ clearTimeout(apiGuard); apiFallback(); }
 });
 </script>
 </main>
