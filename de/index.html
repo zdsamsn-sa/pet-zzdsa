@@ -560,6 +560,7 @@
 @media (max-width:1020px){.grid3{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:820px){.grid3,.qa-grid{grid-template-columns:1fr}}
 </style>
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
 </head>
 <body>
 
@@ -1668,11 +1669,27 @@ document.querySelectorAll("[data-interest]").forEach(function(a){
   });
 });
 
-/* ---------- Inquiry form: WhatsApp Cloud API first; fallback = FormSubmit email + WhatsApp pre-fill, then mailto ---------- */
+/* ---------- Inquiry form: WhatsApp Cloud API first; email via EmailJS (FormSubmit fallback); last resorts: WhatsApp pre-fill, then mailto ---------- */
 var CONTACT_EMAIL = "pet@zzdsa.com";
 var FORMSUBMIT_URL = "https://formsubmit.co/ajax/pet@zzdsa.com";
 var WHATSAPP_URL = "https://wa.me/14808185845";
 var INQUIRY_API_URL = "/api/inquiry";
+/* EmailJS is the email channel once real keys replace the placeholders below.
+   While any value is still a placeholder, emailjsConfigured() is false and the
+   email path stays exactly the previous FormSubmit flow — no error, no lost
+   inquiry. The recipient address lives only inside the EmailJS template;
+   nothing in this page names or passes a recipient. */
+var EMAILJS_CONFIG = {
+  publicKey: "YOUR_EMAILJS_PUBLIC_KEY",
+  serviceId: "YOUR_EMAILJS_SERVICE_ID",
+  templateId: "YOUR_EMAILJS_TEMPLATE_ID"
+};
+function emailjsConfigured(){
+  if (EMAILJS_CONFIG.publicKey === "YOUR_EMAILJS_PUBLIC_KEY") return false;
+  if (EMAILJS_CONFIG.serviceId === "YOUR_EMAILJS_SERVICE_ID") return false;
+  if (EMAILJS_CONFIG.templateId === "YOUR_EMAILJS_TEMPLATE_ID") return false;
+  return typeof window !== "undefined" && !!window.emailjs && typeof window.emailjs.send === "function";
+}
 function sendInquiry(subject, lines, email, ok, mailtoHref, apiData){
   var lg = L();
   var bodyText = lines.join("\n");
@@ -1700,7 +1717,7 @@ function sendInquiry(subject, lines, email, ok, mailtoHref, apiData){
     showToast(UI_TR.formFailToast[lg]);
     try { window.location.href = mailtoHref; } catch(e){}
   }
-  function postEmail(onOk, onFail){
+  function postFormSubmit(onOk, onFail){
     fetch(FORMSUBMIT_URL, {
       method: "POST",
       headers: { "Content-Type": "application/json", "Accept": "application/json" },
@@ -1712,17 +1729,51 @@ function sendInquiry(subject, lines, email, ok, mailtoHref, apiData){
       }, function(){ onOk(); });
     }, function(){ onFail(); });
   }
+  /* Email channel: EmailJS first when configured. templateParams carries the
+     inquiry fields only — never a recipient; the template itself decides
+     where the email goes. Any EmailJS failure (or a 10s stall) falls back to
+     the FormSubmit request above, and the caller's mailto fallback still
+     applies if both fail. */
+  function postEmail(onOk, onFail){
+    if (!emailjsConfigured()){ postFormSubmit(onOk, onFail); return; }
+    var d = apiData || {};
+    var params = {
+      from_name: d.name || "",
+      from_email: d.email || email || "",
+      inquiry_type: d.type || "",
+      market: d.market || "",
+      product: d.product || "",
+      quantity: d.quantity || "",
+      message: d.message || "",
+      time: new Date().toISOString()
+    };
+    var settled = false;
+    var guard = setTimeout(function(){
+      if (settled) return; settled = true;
+      postFormSubmit(onOk, onFail);
+    }, 10000);
+    try {
+      window.emailjs.send(EMAILJS_CONFIG.serviceId, EMAILJS_CONFIG.templateId, params, { publicKey: EMAILJS_CONFIG.publicKey }).then(function(){
+        if (settled) return; settled = true; clearTimeout(guard); onOk();
+      }, function(){
+        if (settled) return; settled = true; clearTimeout(guard); postFormSubmit(onOk, onFail);
+      });
+    } catch(e){
+      if (!settled){ settled = true; clearTimeout(guard); postFormSubmit(onOk, onFail); }
+    }
+  }
   /* API path succeeded: the inquiry is already on the factory's WhatsApp, no
-     wa.me window, nothing left for the visitor to press. The email path is
-     unchanged — FormSubmit still delivers a copy, best effort in background. */
+     wa.me window, nothing left for the visitor to press. The email copy still
+     goes out in the background, best effort (EmailJS, FormSubmit fallback). */
   function apiSent(){
     if (done) return; done = true;
     ok.innerHTML = UI_TR.formSentApi[lg];
     showToast(UI_TR.formSentToast[lg]);
     try { postEmail(function(){}, function(){}); } catch(e){}
   }
-  /* Legacy path, exactly as before: WhatsApp opens pre-filled, FormSubmit
-     sends the email, and mailto is the last resort. */
+  /* Legacy path, exactly as before: WhatsApp opens pre-filled, the email
+     goes out (EmailJS first when configured, FormSubmit otherwise or on
+     EmailJS failure), and mailto is the last resort. */
   function legacySend(){
     try { window.open(WHATSAPP_URL + "?text=" + encodeURIComponent(subject + "\n" + bodyText), "_blank"); } catch(e){}
     timer = setTimeout(function(){ fail(); }, 15000);
