@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>EmailJS diagnostic</title>
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+</head><body>
+<h1>EmailJS diagnostic (temporary page, will be removed)</h1>
+<pre id="result">RUNNING - waiting for emailjs.send ...</pre>
+<script>
+(function(){
+  var el = document.getElementById('result');
+  function show(t){ el.textContent = t; }
+  var done = false;
+  setTimeout(function(){ if(!done){ show('TIMEOUT after 20s - request never returned (network blocked or stalled)'); } }, 20000);
+  try {
+    emailjs.send('service_4250yia', 'template_ie35pqm', {
+      from_name: 'Diagnostic Test',
+      from_email: 'test@example.com',
+      inquiry_type: 'Purchase inquiry',
+      market: 'United States',
+      product: 'Live-Flora Probiotic Powder',
+      quantity: '500',
+      message: 'DIAGNOSTIC TEST - please ignore',
+      time: new Date().toISOString()
+    }, { publicKey: 'iC5WelJOG7qwWkpGbTpKM' }).then(function(res){
+      done = true;
+      show('SUCCESS\nstatus: ' + res.status + '\ntext: ' + res.text);
+    }, function(err){
+      done = true;
+      show('ERROR\nstatus: ' + (err && err.status) + '\ntext: ' + (err && err.text) + '\nfull: ' + JSON.stringify(err));
+    });
+  } catch(e) {
+    done = true;
+    show('EXCEPTION: ' + (e && e.message));
+  }
+})();
+</script>
+</body></html>
