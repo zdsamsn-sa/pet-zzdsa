@@ -174,11 +174,6 @@
   .storenav nav{display:flex;gap:2px;flex-wrap:wrap}
   .storenav nav a{text-decoration:none;font-weight:700;font-size:.95rem;padding:13px 16px;color:var(--ink);border-bottom:3px solid transparent;margin-bottom:-2px}
   .storenav nav a:hover{color:var(--green);border-bottom-color:var(--green)}
-  .store-search{margin-left:auto;display:flex;align-items:center;gap:8px;padding:7px 0}
-  .store-search input{border:1.5px solid var(--card-line);border-radius:999px;padding:8px 16px;background:var(--paper);color:var(--ink);width:230px;max-width:56vw}
-  .store-search input:focus-visible{outline:2px solid var(--green);outline-offset:1px}
-  .store-search button{background:var(--green);color:#fff;border:0;border-radius:999px;padding:8px 18px;font-weight:700}
-  .store-search button:hover{background:var(--green-deep)}
 
   /* Hero banner */
   .hero2{background:linear-gradient(118deg,var(--green-dark) 0%,var(--green-deep) 58%,#0a5a4a 100%);color:#e6f2e9}
@@ -246,9 +241,6 @@
   .chip[aria-pressed="true"]{background:var(--green);border-color:var(--green);color:#fff}
   .filterbar .spacer{flex:1}
   .prod-count{font-size:.88rem;color:var(--ink-soft);font-weight:600}
-  .search-note{display:none;align-items:center;gap:10px;margin-top:12px;background:var(--mint);border-radius:10px;padding:9px 14px;font-size:.88rem;font-weight:600}
-  .search-note.show{display:flex}
-  .search-note button{background:none;border:0;color:var(--green);font-weight:800;padding:2px 4px;min-height:0}
   .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:16px 0 8px}
   .card{background:var(--paper);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;transition:transform .18s ease,box-shadow .18s ease}
   .card:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
@@ -443,8 +435,6 @@
     .shows{grid-template-columns:1fr}
     .inquiry{padding:26px 20px}
     .field-row{grid-template-columns:1fr}
-    .store-search{margin-left:0;width:100%;padding-right:76px}
-    .store-search input{flex:1;width:auto;max-width:none;min-width:0}
     .co-actions{margin-left:0}
     .sample-band .btn{margin-left:0}
   }
@@ -620,10 +610,6 @@ button:disabled,input:disabled,select:disabled,textarea:disabled{cursor:not-allo
     <a href="shows/">展会案例</a>
     <a href="promotions/">营销专区</a>
   </nav>
-  <form class="store-search" id="storeSearch" role="search">
-    <input type="search" id="searchInput" placeholder="在店内搜索产品…" aria-label="店内搜索" />
-    <button type="submit">搜索</button>
-  </form>
 </div></div>
 
 <main>
@@ -1124,49 +1110,6 @@ desc:"三件基础款组合礼盒装，适合电商首发与节日促销，支�
 ];
 
 
-/* ---------- Product data lookup (in-store search) ---------- */
-function productHaystack(p){
-  var parts = [p.zh, p.en, p.spec, p.desc, LpName(p), LpDesc(p), LpSpec(p)];
-  var tr = PROD_TR[p.id];
-  if (tr){
-    if (tr.spec_en) parts.push(tr.spec_en);
-    ["en","es","de","ja","pt"].forEach(function(l){ if (tr[l]){ parts.push(tr[l].name); parts.push(tr[l].desc); } });
-  }
-  p.forms.forEach(function(f){ parts.push(f); parts.push(LpForm(f)); });
-  return parts.join(" ").toLowerCase();
-}
-/* ---------- In-store search: jump to the matching product ---------- */
-var searchInput = document.getElementById("searchInput");
-document.getElementById("storeSearch").addEventListener("submit", function(e){
-  e.preventDefault();
-  var q = searchInput.value.trim().toLowerCase();
-  if (q){
-    var i, names;
-    /* exact / substring name match first (any language) */
-    for (i = 0; i < PRODUCTS.length; i++){
-      names = [PRODUCTS[i].zh, PRODUCTS[i].en, LpName(PRODUCTS[i])];
-      var tr = PROD_TR[PRODUCTS[i].id];
-      if (tr) ["en","es","de","ja","pt"].forEach(function(l){ if (tr[l]) names.push(tr[l].name); });
-      for (var j = 0; j < names.length; j++){
-        var n = (names[j] || "").toLowerCase();
-        if (n && (n === q || n.indexOf(q) >= 0)){
-          window.location.href = "products/" + PRODUCTS[i].id + "/";
-          return;
-        }
-      }
-    }
-    /* then keyword match across specs / descriptions / forms */
-    var toks = q.split(/\s+/).filter(Boolean);
-    for (i = 0; i < PRODUCTS.length; i++){
-      var hay = productHaystack(PRODUCTS[i]);
-      if (toks.every(function(tok){ return hay.indexOf(tok) >= 0; })){
-        window.location.href = "products/" + PRODUCTS[i].id + "/";
-        return;
-      }
-    }
-  }
-  window.location.href = "products/";
-});
 
 /* ---------- Toast ---------- */
 var toastTimer = null;
