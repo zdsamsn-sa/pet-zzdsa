@@ -150,16 +150,14 @@
 
   /* Company banner (Alibaba-style store header) */
   .co-banner{background:var(--paper);border-bottom:1px solid var(--line)}
-  .co-in{display:flex;align-items:center;gap:18px;padding:18px 0;flex-wrap:wrap}
-  .co-logo{width:68px;height:68px;object-fit:contain;flex:none}
-  .co-id{min-width:0}
-  .co-name{font-size:1.55rem;font-weight:800;line-height:1.15;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
-  .co-name .cn{font-size:1.15rem;font-weight:700;color:var(--ink-soft)}
-  .verified{display:inline-flex;align-items:center;gap:6px;background:var(--mint);color:var(--green-deep);font-size:.76rem;font-weight:800;border-radius:999px;padding:4px 12px;letter-spacing:.02em}
-  @media (prefers-color-scheme: dark){.verified{color:#b5e8d5}}
-  .verified svg{width:14px;height:14px;stroke:currentColor;fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;flex:none}
-  .co-meta{margin-top:6px;font-size:.9rem;color:var(--ink-soft);font-weight:600;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
-  .co-meta .dot{color:var(--card-line)}
+  .co-in{display:flex;align-items:center;gap:10px 18px;padding:18px 20px;flex-wrap:wrap}
+    .co-logo-link{display:inline-block;line-height:0}
+  .co-logo{height:72px;width:auto;flex:none}
+  @media (max-width:700px){.co-meta{order:2}.co-actions{order:3}}
+  @media (max-width:640px){.co-logo{height:54px}}
+  .co-id{min-width:0;flex:1 1 0}
+  .co-meta{margin-top:0;flex:1 1 100%;order:3;font-size:.9rem;color:var(--ink-soft);font-weight:600;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+  
   .co-meta b{color:var(--ink);font-weight:700}
   .co-actions{margin-left:auto;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
   .co-actions .btn{padding:10px 20px}
@@ -453,8 +451,7 @@
   @media (max-width:430px){
     .grid{grid-template-columns:1fr 1fr}
     .oem-grid{grid-template-columns:1fr}
-    .co-name{font-size:1.35rem}
-  }
+    }
   /* Hero carousel (4 slides, one shared height: JS sizes .hero-track to
      the tallest slide, shorter slides centre vertically, so rotating
      never changes the hero block height) */
@@ -577,16 +574,7 @@
 
 <!-- COMPANY BANNER -->
 <div class="co-banner"><div class="wrap co-in">
-  <img class="co-logo" src="../assets/logo/logo-emblem.png" alt="" width="68" height="68" />
-  <div class="co-id">
-    <div class="co-name"><span>泽达宠物</span>
-      <span class="verified"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>已验厂认证</span></span>
-    </div>
-    <div class="co-meta">
-      <span>河南 · 郑州</span><span class="dot">·</span>
-      <span><b>主营产品：</b>宠物益生菌 · 关节软咀嚼 · 鱼油 · 皮毛护理 · 综合营养</span>
-    </div>
-  </div>
+  <div class="co-id"><a class="co-logo-link" href="./" aria-label="pet-zzdsa"><img class="co-logo" src="../assets/images/logo-banner.png" alt="pet-zzdsa" width="640" height="413" /></a></div><div class="co-meta"><span><b>Hauptprodukte:</b> Probiotika für Haustiere · Gelenk-Soft-Kaustücke · Fischöl · Haut &amp; Fell · Tägliche Ernährung</span></div>
   <div class="co-actions">
     <label class="lang-switcher" title="Market">
       <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3Z"/></svg>
@@ -1803,12 +1791,12 @@ var HTML_TR = [
  de:'Werk für Tiernahrungsergänzung mit <em>Lebendkeimzahl-Garantie bis zum Ablauf</em>',
  ja:'ペットサプリメント工場、<em>賞味期限末まで生菌数を保証</em>',
  pt:'Fábrica de suplementos para pets com <em>contagem viva garantida até o vencimento</em>'},
-{sel:".co-meta", zh:'<span>河南 · 郑州</span><span class="dot">·</span><span><b>主营产品：</b>宠物益生菌 · 关节软咀嚼 · 鱼油 · 皮毛护理 · 综合营养</span>',
- en:'<span>Zhengzhou, Henan, China</span><span class="dot">·</span><span><b>Main products:</b> Pet probiotics · Joint soft chews · Fish oil · Skin &amp; coat · Daily nutrition</span>',
- es:'<span>Zhengzhou, Henan, China</span><span class="dot">·</span><span><b>Productos principales:</b> Probióticos para mascotas · Masticables articulares · Aceite de pescado · Piel y pelaje · Nutrición diaria</span>',
- de:'<span>Zhengzhou, Henan, China</span><span class="dot">·</span><span><b>Hauptprodukte:</b> Probiotika für Haustiere · Gelenk-Soft-Kaustücke · Fischöl · Haut &amp; Fell · Tägliche Ernährung</span>',
- ja:'<span>中国・河南省鄭州</span><span class="dot">·</span><span><b>主力製品：</b>ペット用プロバイオティクス · 関節ソフトチュウ · フィッシュオイル · 皮膚被毛ケア · 総合栄養</span>',
- pt:'<span>Zhengzhou, Henan, China</span><span class="dot">·</span><span><b>Produtos principais:</b> Probióticos para pets · Mastigáveis articulares · Óleo de peixe · Pele e pelagem · Nutrição diária</span>'},
+{sel:".co-meta", zh:'<span><b>主营产品：</b>宠物益生菌 · 关节软咀嚼 · 鱼油 · 皮毛护理 · 综合营养</span>',
+ en:'<span><b>Main products:</b> Pet probiotics · Joint soft chews · Fish oil · Skin &amp; coat · Daily nutrition</span>',
+ es:'<span><b>Productos principales:</b> Probióticos para mascotas · Masticables articulares · Aceite de pescado · Piel y pelaje · Nutrición diaria</span>',
+ de:'<span><b>Hauptprodukte:</b> Probiotika für Haustiere · Gelenk-Soft-Kaustücke · Fischöl · Haut &amp; Fell · Tägliche Ernährung</span>',
+ ja:'<span><b>主力製品：</b>ペット用プロバイオティクス · 関節ソフトチュウ · フィッシュオイル · 皮膚被毛ケア · 総合栄養</span>',
+ pt:'<span><b>Produtos principais:</b> Probióticos para pets · Mastigáveis articulares · Óleo de peixe · Pele e pelagem · Nutrição diária</span>'},
 {sel:".hero-stats div:nth-child(1)", zh:'<b>15+ 年</b>制造经验',
  en:'<b>15+ years</b> manufacturing', es:'<b>15+ años</b> fabricando', de:'<b>15+ Jahre</b> Fertigung', ja:'<b>15年以上</b> 製造実績', pt:'<b>15+ anos</b> de fabricação'},
 {sel:".hero-stats div:nth-child(2)", zh:'<b>30+</b>出口国家',
