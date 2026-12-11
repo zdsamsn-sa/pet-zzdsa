@@ -168,18 +168,12 @@ footer.site a{text-decoration:none}footer.site a:hover{text-decoration:underline
 @media (max-width:430px){.rel-grid{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 
-.store-search{margin-left:auto;display:flex;align-items:center;gap:8px;padding:7px 0}
-.store-search input{border:1.5px solid var(--card-line);border-radius:999px;padding:8px 16px;background:var(--paper);color:var(--ink);width:230px;max-width:56vw}
-.store-search input:focus-visible{outline:2px solid var(--green);outline-offset:1px}
-.store-search button{background:var(--green);color:#fff;border:0;border-radius:999px;padding:8px 18px;font-weight:700;cursor:pointer}
-.store-search button:hover{background:var(--green-deep)}
 footer.site address{font-style:normal;font-size:.9rem;margin-top:12px;line-height:1.75}
 footer.site address a{font-weight:700}
 .cert-stage{margin:22px 0 0}
 .cert-stage img{width:100%;height:auto;border-radius:14px;border:1px solid var(--line)}
 .cert-stage figcaption{font-size:.88rem;color:var(--ink-soft);margin-top:9px}
 .cert-stage figcaption b{display:block;color:var(--ink);font-size:.95rem;margin-bottom:2px}
-@media (max-width:820px){.store-search{margin-left:0;width:100%}.store-search input{flex:1;width:auto;max-width:none}}
 
 /* Section styles carried over from the homepage */
 .wrap{max-width:1180px;margin:0 auto;padding:0 20px}
@@ -257,19 +251,7 @@ button:disabled,input:disabled,select:disabled,textarea:disabled{cursor:not-allo
     <a class="btn btn-ghost" href="https://wa.me/14808185845?text=Hallo%20pet-zzdsa%2C%20ich%20h%C3%A4tte%20gern%20ein%20Angebot%20f%C3%BCr%20Tiernahrungserg%C3%A4nzung%20als%20Eigenmarke%20%28MOQ%20500%29." target="_blank" rel="noopener">Jetzt chatten</a>
   </div>
 </div></div>
-<div class="storenav"><div class="wrap"><nav aria-label="Store navigation"><a href="../">Startseite</a><a href="../types/">Produkttypen</a><a href="../products/">Produkte</a><a href="../dosage/">Darreichungs-Anpassung</a><a href="../profile/">Firmenprofil</a><a href="../factory/">Werk</a><a href="../quality/">Qualität & Zertifikate</a><a href="../contact/">Kontakt</a><a href="../shows/">Messeauftritte</a><a href="../promotions/" aria-current="page">Aktionen</a></nav><form class="store-search" id="storeSearch" role="search" data-home="../"><input type="search" id="searchInput" list="prodList" placeholder="Produkte in diesem Shop suchen…" aria-label="In diesem Shop suchen" /><datalist id="prodList"><option value="Live-Flora™ Probiotika-Pulver"></option><option value="Postbiotika Beruhigungs-Gel"></option><option value="Anti-Haarballen-Paste"></option><option value="Hüft- & Gelenk-Soft-Kaustücke"></option><option value="Wild-Fischöl Weichkapseln"></option><option value="Haut- & Fell-Spray"></option><option value="Dental-Sticks für Hunde"></option><option value="Beruhigungs-Kaustücke"></option><option value="Tägliches Multivitamin-Pulver"></option><option value="Cranberry Harnwegs-Kaustücke"></option><option value="Ziegenmilchpulver"></option><option value="Duo Wellness Geschenkbox"></option></datalist><button type="submit">Suchen</button></form></div></div>
-<script>
-"use strict";
-var SEARCH_PRODUCTS = [{"u": "../products/probiotic/", "n": ["Live-Flora™ 益生菌粉", "Live-Flora™ Probiotika-Pulver", "Live-Flora™ Probiotic Powder", "Probiotic Complete Powder"]}, {"u": "../products/postbiotic-gel/", "n": ["Postbiotics Gel 15ml", "Postbiotics Soothing Gel", "后生元调理凝胶", "Postbiotika Beruhigungs-Gel"]}, {"u": "../products/hairball/", "n": ["Anti-Haarballen-Paste", "Hairball Control Paste", "化毛营养膏"]}, {"u": "../products/joint-chews/", "n": ["关节养护软咀嚼", "Hüft- & Gelenk-Soft-Kaustücke", "Hip & Joint Soft Chews"]}, {"u": "../products/fish-oil/", "n": ["Wild Fish Oil Softgels", "Wild-Fischöl Weichkapseln", "野生深海鱼油软胶囊"]}, {"u": "../products/skin-spray/", "n": ["Skin & Coat Spray 200ml", "Skin & Coat Spray", "Haut- & Fell-Spray", "皮毛护理喷雾"]}, {"u": "../products/dental/", "n": ["洁齿磨牙棒", "Dental-Sticks für Hunde", "Dental Sticks for Dogs"]}, {"u": "../products/calm-chews/", "n": ["Beruhigungs-Kaustücke", "舒缓咀嚼片", "Calming Chews"]}, {"u": "../products/multi-powder/", "n": ["Daily Multivitamin Powder", "每日综合维生素粉", "Tägliches Multivitamin-Pulver"]}, {"u": "../products/urinary/", "n": ["Cranberry Harnwegs-Kaustücke", "Cranberry Urinary Chews", "蔓越莓泌尿咀嚼片"]}, {"u": "../products/milk/", "n": ["Ziegenmilchpulver", "幼宠羊奶粉", "Goat Milk Powder"]}, {"u": "../products/duo-bundle/", "n": ["犬猫健康组合礼盒", "Duo Wellness Gift Box", "Duo Wellness Geschenkbox"]}];
-document.getElementById("storeSearch").addEventListener("submit", function(e){
-  e.preventDefault();
-  var q = document.getElementById("searchInput").value.trim().toLowerCase();
-  if (q){ for (var i=0;i<SEARCH_PRODUCTS.length;i++){ var ns = SEARCH_PRODUCTS[i].n;
-    for (var j=0;j<ns.length;j++){ var n = ns[j].toLowerCase();
-      if (n === q || n.indexOf(q) >= 0 || q.indexOf(n) >= 0){ window.location.href = SEARCH_PRODUCTS[i].u; return; } } } }
-  window.location.href = "../#products";
-});
-</script>
+<div class="storenav"><div class="wrap"><nav aria-label="Store navigation"><a href="../">Startseite</a><a href="../types/">Produkttypen</a><a href="../products/">Produkte</a><a href="../dosage/">Darreichungs-Anpassung</a><a href="../profile/">Firmenprofil</a><a href="../factory/">Werk</a><a href="../quality/">Qualität & Zertifikate</a><a href="../contact/">Kontakt</a><a href="../shows/">Messeauftritte</a><a href="../promotions/" aria-current="page">Aktionen</a></nav></div></div>
 <script>
 "use strict";
 var MARKET_DIRS = {us:"", de:"de/", es:"es/", ja:"ja/", pt:"pt/", zh:"zh/"};
