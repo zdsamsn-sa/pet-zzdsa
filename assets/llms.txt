@@ -1,23 +1,27 @@
 # pet-zzdsa
 > pet-zzdsa （泽达宠物， pet.zzdsa.com) is a pet health supplement OEM/ODM manufacturer based in Zhengzhou, Henan, China. Private label MOQ 500 units per SKU; samples in 7 days; custom formulas, dosage forms, flavours, shapes and packaging available (custom MOQ assessed per project). Certificates the factory can provide: business licence, feed production licence, U.S. FDA registration, HACCP system certification and AAA credit rating. Live-Flora(TM) probiotics use the spore-forming strain Bacillus coagulans GBI-30, 6086 with microencapsulation, guaranteed at 50 billion CFU at the end of the 24-month shelf life, verified per batch and stated on the COA. 15+ years of manufacturing, exporting to 30+ countries. Contact: pet@zzdsa.com, +1 480 818 5845. Enquiries are answered within 1 business day. Pricing is confirmed per project in a formal quotation; no prices are published on the website.
 
-## Products (12)
-- [Probiotic Complete Powder](https://pet.zzdsa.com/): Live-Flora Bacillus coagulans GBI-30, 6086, prebiotic fibre; 250 g jar, for dogs and cats
-- [Hip & Joint Soft Chews](https://pet.zzdsa.com/): Glucosamine, chondroitin, green-lipped mussel, MSM; 60-count jar
-- [Wild Fish Oil Softgels](https://pet.zzdsa.com/): Anchovy and sardine oil, EPA + DHA omega-3; 90 softgels
-- [Calming Chews](https://pet.zzdsa.com/): L-theanine, chamomile, valerian; 45 chews
-- [Daily Multivitamin Powder](https://pet.zzdsa.com/): 22 vitamins and minerals; 300 g jar
-- [Cranberry Urinary Chews](https://pet.zzdsa.com/): Cranberry extract, D-mannose; 60 chews
-- [Goat Milk Powder](https://pet.zzdsa.com/): Whole goat milk plus probiotics for puppies and kittens; 200 g jar
-- [Dental Sticks for Dogs](https://pet.zzdsa.com/): Mint flavour; 28 sticks per bag
-- [Postbiotics Gel 15ml](https://pet.zzdsa.com/): Fast gut support; 15 ml syringe
-- [Skin & Coat Spray 200ml](https://pet.zzdsa.com/): Leave-on, lick-safe; 200 ml spray
-- [Hairball Control Paste](https://pet.zzdsa.com/): For cats; 120 g tube
-- [Duo Wellness Gift Box](https://pet.zzdsa.com/): Probiotics + fish oil + multivitamin set for dogs and cats
+## Products
+- [Allergy, Itch & Gut Probiotic Soft Chews](https://pet.zzdsa.com/products/dog-allergy-probiotic-chews/): Allergy, Gut & Immunity; Soft Chews · 90 / 120-count jar; North America · Australia
+- [Pumpkin Gut & Prebiotic Soft Chews](https://pet.zzdsa.com/products/pumpkin-probiotic-chews-dogs/): Allergy, Gut & Immunity; Soft Chews · 90 / 120-count jar; North America · United Kingdom
+- [Synbiotic Gut Health Stick Packs](https://pet.zzdsa.com/products/pet-probiotic-stick-packs/): Allergy, Gut & Immunity; Foil stick-pack powder · 2 g × 30 sticks / box; Japan · Europe
+- [Pro-Dental Postbiotic Cleaning Powder](https://pet.zzdsa.com/products/pet-dental-cleaning-powder/): Oral & Dental Care; Ultra-fine topper powder · 100 g / 150 g jar; North America · Europe
+- [Enzyme Water Additive Fresh Breath](https://pet.zzdsa.com/products/pet-dental-water-additive/): Oral & Dental Care; Liquid water additive · 250 ml / 500 ml bottle; North America · Southeast Asia
+- [8-in-1 Daily Multivitamin Soft Chews](https://pet.zzdsa.com/products/8-in-1-multivitamin-soft-chews/): Mobility, Aging & Multivitamin; Soft Chews · 120 / 180-count large jar; North America · Southeast Asia
+- [Senior 11-in-1 & NAD+ Healthy Aging Chews](https://pet.zzdsa.com/products/senior-dog-11-in-1-aging-chews/): Mobility, Aging & Multivitamin; Soft Chews / topper powder · 90-count jar / 60 g powder; North America · Japan
+- [EFSA-Ready Green-Lipped Mussel Joint Chews](https://pet.zzdsa.com/products/efsa-joint-mobility-chews/): Mobility, Aging & Multivitamin; Soft Chews / joint powder · 90-count / 150 g jar; Europe (Germany / UK / France)
+- [Hydrolyzed Collagen + UC-II Liquid](https://pet.zzdsa.com/products/liquid-collagen-uc2-dogs/): Mobility, Aging & Multivitamin; Liquid dropper / pump bottle · 100 ml / 250 ml glass or PET; Australia · North America
+- [Bone Broth & Collagen Meal Topper](https://pet.zzdsa.com/products/bone-broth-collagen-powder/): Mobility, Aging & Multivitamin; Freeze- / spray-dried powder · 150 g / 250 g stand-up pouch; North America · Australia
+- [Wild Alaskan Omega-3 Liquid Pump Oil](https://pet.zzdsa.com/products/wild-alaskan-fish-oil-pump/): Calming, Skin & Coat; Pump liquid bottle · 16 fl oz (473 ml) / 32 fl oz; North America · Europe / Southeast Asia
+- [Hemp-Free Ashwagandha Calming Chews](https://pet.zzdsa.com/products/hemp-free-calming-soft-chews/): Calming, Skin & Coat; Soft Chews · 90 / 120-count jar; North America · Europe / Australia
+- [Tropical Skin & Coat Biotin Powder](https://pet.zzdsa.com/products/skin-coat-biotin-powder/): Calming, Skin & Coat; Topper powder / sachet · 80 g jar / 50 g pouch; Southeast Asia · Latin America
+- [Cat Colostrum & Lysine Immunity Topper](https://pet.zzdsa.com/products/cat-colostrum-immunity-powder/): Feline Specialty Line; Ultra-fine topper powder / stick packs · 60 g jar / 30 sticks; North America · Japan / Australia
+- [Cat Urinary Cranberry & D-Mannose Chews](https://pet.zzdsa.com/products/cat-urinary-cranberry-chews/): Feline Specialty Line; Mini soft chews (1 g each) · 60 / 90-count small jar; North America · Europe / Japan
+- [Feline Hairball & Kidney Care Lickable Paste](https://pet.zzdsa.com/products/cat-hairball-kidney-paste-oem/): Feline Specialty Line; Aluminium-plastic tube / 15 g lickable sticks · 60 g tube / 15 g × 14 sticks; Southeast Asia · Japan
 
 ## Factory
 - [OEM / ODM process](https://pet.zzdsa.com/): Six steps — requirement discussion, solution design, sampling (7 days for stock formulas), sample approval, mass production, logistics & delivery. Private label MOQ 500 per SKU.
-- [Certificates & Compliance](https://pet.zzdsa.com/): Business licence, feed production licence, U.S. FDA registration, HACCP, AAA credit rating; per-batch COA, raw-material traceability, certificate of origin; factory audits and video audits supported.
+- [Certificates & Compliance](https://pet.zzdsa.com/): Business licence, feed production licence, U.S. FDA registration, HACCP, AAA credit rating; per-batch COA, raw-material traceability, certificate of origin; factory audits and video audits supported; unredacted certificate originals shown during audits and due diligence.
 - [FAQ](https://pet.zzdsa.com/): MOQ 500 per SKU, 7-day sampling, certificates and documents, live CFU guarantee to expiry.
 
 ## Contact
