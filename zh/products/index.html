@@ -168,17 +168,19 @@ footer.site a{text-decoration:none}footer.site a:hover{text-decoration:underline
 @media (max-width:430px){.rel-grid{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 
-/* Search lives in the banner row (right of the actions on desktop, beside
-   the logo on mobile) so these pages' header is no taller than other pages'. */
-.co-id{min-width:112px}
-.store-search{display:flex;align-items:center;gap:6px;flex:none;margin-left:auto}
-.store-search input{border:1.5px solid var(--card-line);border-radius:999px;padding:8px 14px;background:var(--paper);color:var(--ink);width:216px;font-size:.92rem;line-height:1.35}
+/* Search sits at the right end of the nav's last row — below the banner,
+   right-aligned as in its original own-row spot — so these pages' header is
+   exactly as tall as other pages'. The script after the nav sizes the form
+   to that row's free space, tightening nav link padding only when needed. */
+.storenav nav{flex:1 1 auto;min-width:0}
+.storenav nav a{padding:var(--nav-padv,13px) var(--nav-pad,16px);font-size:var(--nav-fs,.95rem)}
+.store-search{display:flex;align-items:stretch;gap:8px;flex:none;margin-left:auto;align-self:center;width:340px;max-width:100%}
+.store-search input{border:1.5px solid var(--card-line);border-radius:999px;padding:11px 16px;background:var(--paper);color:var(--ink);flex:1 1 auto;min-width:0;font-size:.95rem;line-height:1.35}
+.store-search input::placeholder{font-size:.9rem}
 .store-search input:focus-visible{outline:2px solid var(--green);outline-offset:1px}
-.store-search button{background:var(--green);color:#fff;border:0;border-radius:999px;padding:9px 16px;font-weight:700;cursor:pointer;font-size:.92rem;line-height:1.35}
+.store-search button{background:var(--green);color:#fff;border:0;border-radius:999px;padding:11px 20px;font-weight:700;cursor:pointer;font-size:.95rem;line-height:1.35;flex:none}
 .store-search button:hover{background:var(--green-deep)}
-@media (max-width:1180px){.store-search input{width:140px}}
-@media (max-width:980px){.store-search input{width:112px}.store-search button{padding:9px 12px}}
-@media (max-width:700px){.co-id{flex:none;min-width:0}.store-search input::placeholder{font-size:.85rem}.store-search{flex:1 1 0;min-width:0}.store-search input{flex:1 1 auto;width:auto;min-width:0;padding:7px 12px;font-size:1rem}.store-search button{flex:none;padding:8px 12px}}
+@media (max-width:700px){.store-search input{font-size:1rem;padding:11px 14px}.store-search button{padding:11px 16px}}
 footer.site address{font-style:normal;font-size:.9rem;margin-top:12px;line-height:1.75}
 footer.site address a{font-weight:700}
 .cert-stage{margin:22px 0 0}
@@ -253,9 +255,122 @@ button:disabled,input:disabled,select:disabled,textarea:disabled{cursor:not-allo
     <a class="btn btn-primary" href="../contact/">联系商家</a>
     <a class="btn btn-ghost" href="https://wa.me/14808185845?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E5%92%A8%E8%AF%A2%E5%AE%A0%E7%89%A9%E4%BF%9D%E5%81%A5%E5%93%81%E8%B4%B4%E7%89%8C%E6%8A%A5%E4%BB%B7%EF%BC%88MOQ%20500%EF%BC%89%E3%80%82" target="_blank" rel="noopener">立即沟通</a>
   </div>
-  <form class="store-search" id="storeSearch" role="search" data-home="../"><input type="search" id="searchInput" list="prodList" placeholder="在店内搜索产品…" aria-label="店内搜索" /><datalist id="prodList"><option value="Live-Flora™ 益生菌粉"></option><option value="后生元调理凝胶"></option><option value="化毛营养膏"></option><option value="关节养护软咀嚼"></option><option value="野生深海鱼油软胶囊"></option><option value="皮毛护理喷雾"></option><option value="洁齿磨牙棒"></option><option value="舒缓咀嚼片"></option><option value="每日综合维生素粉"></option><option value="蔓越莓泌尿咀嚼片"></option><option value="幼宠羊奶粉"></option><option value="犬猫健康组合礼盒"></option></datalist><button type="submit">搜索</button></form>
 </div></div>
-<div class="storenav"><div class="wrap"><nav aria-label="Store navigation"><a href="../">首页</a><a href="../types/">产品类型</a><a href="../products/" aria-current="page">产品</a><a href="../dosage/">剂型定制</a><a href="../profile/">公司档案</a><a href="../factory/">工厂</a><a href="../quality/">质检与认证</a><a href="../contact/">联系我们</a><a href="../shows/">展会案例</a><a href="../promotions/">营销专区</a></nav></div></div>
+<div class="storenav"><div class="wrap"><nav aria-label="Store navigation"><a href="../">首页</a><a href="../types/">产品类型</a><a href="../products/" aria-current="page">产品</a><a href="../dosage/">剂型定制</a><a href="../profile/">公司档案</a><a href="../factory/">工厂</a><a href="../quality/">质检与认证</a><a href="../contact/">联系我们</a><a href="../shows/">展会案例</a><a href="../promotions/">营销专区</a><form class="store-search" id="storeSearch" role="search" data-home="../"><input type="search" id="searchInput" list="prodList" placeholder="在店内搜索产品…" aria-label="店内搜索" /><datalist id="prodList"><option value="Live-Flora™ 益生菌粉"></option><option value="后生元调理凝胶"></option><option value="化毛营养膏"></option><option value="关节养护软咀嚼"></option><option value="野生深海鱼油软胶囊"></option><option value="皮毛护理喷雾"></option><option value="洁齿磨牙棒"></option><option value="舒缓咀嚼片"></option><option value="每日综合维生素粉"></option><option value="蔓越莓泌尿咀嚼片"></option><option value="幼宠羊奶粉"></option><option value="犬猫健康组合礼盒"></option></datalist><button type="submit">搜索</button></form></nav></div></div>
+<script>
+"use strict";
+/* Size the store search to the free space at the right end of the nav's
+   last row, so this page's header stays exactly as tall as other pages'.
+   Only when that space is too small does it tighten nav link padding,
+   then slightly scale nav font size (block padding compensates, so the
+   row height never changes). If even that cannot free a usable width
+   without dropping a nav row, it drops one row and makes the remaining
+   rows taller, keeping the total nav height identical. */
+(function () {
+  var form = document.getElementById("storeSearch");
+  if (!form || !form.parentNode) return;
+  var nav = form.parentNode;
+  var links = nav.querySelectorAll("a");
+  if (!links.length) return;
+  var MIN = 176, MAX = 340;
+  function measure() {
+    var navRight = nav.getBoundingClientRect().right;
+    var rows = 0, lastTop = null, lastRight = 0;
+    for (var i = 0; i < links.length; i++) {
+      var r = links[i].getBoundingClientRect();
+      var top = Math.round(r.top);
+      if (top !== lastTop) { rows++; lastTop = top; lastRight = r.right; }
+      else if (r.right > lastRight) lastRight = r.right;
+    }
+    return { rows: rows, slack: navRight - lastRight };
+  }
+  function navHeight() {
+    form.style.display = "none";
+    var h = nav.getBoundingClientRect().height;
+    form.style.display = "";
+    return h;
+  }
+  function apply(step, extra) {
+    if (!step) {
+      nav.style.removeProperty("--nav-pad");
+      nav.style.removeProperty("--nav-padv");
+      nav.style.removeProperty("--nav-fs");
+      return;
+    }
+    nav.style.setProperty("--nav-pad", step.pad + "px");
+    nav.style.setProperty("--nav-fs", (0.95 * step.fs) + "rem");
+    nav.style.setProperty("--nav-padv", (13 + 12.16 * (1 - step.fs) + extra) + "px");
+  }
+  function applyTaller(step, base, baseNavH) {
+    var extra = (baseNavH / (base.rows - 1) - baseNavH / base.rows) / 2;
+    apply(step, extra);
+    var m = measure();
+    if (m.rows !== base.rows - 1) return null;
+    var delta = (baseNavH - navHeight()) / (2 * m.rows);
+    if (Math.abs(delta) > 0.01) {
+      extra += delta;
+      apply(step, extra);
+      if (measure().rows !== base.rows - 1) return null;
+    }
+    return extra;
+  }
+  function fit() {
+    apply(null, 0);
+    form.style.width = "";
+    var base = measure();
+    var baseNavH = navHeight();
+    var target = Math.min(MAX, base.slack - 4);
+    if (target >= MIN) { form.style.width = target + "px"; return; }
+    var ladder = [];
+    for (var p = 15; p >= 12; p--) ladder.push({ pad: p, fs: 1 });
+    ladder.push(
+      { pad: 12, fs: .94 }, { pad: 10, fs: .94 }, { pad: 10, fs: 1 },
+      { pad: 12, fs: .91 }, { pad: 10, fs: .91 }, { pad: 8, fs: .91 },
+      { pad: 10, fs: .88 }, { pad: 8, fs: .88 },
+      { pad: 8, fs: .85 }, { pad: 6, fs: .85 });
+    var bestA = null, i, m, t;
+    for (i = 0; i < ladder.length; i++) {
+      apply(ladder[i], 0);
+      m = measure();
+      if (m.rows !== base.rows) continue;
+      t = Math.min(MAX, m.slack - 4);
+      if (!bestA || t > bestA.t) bestA = { step: ladder[i], t: t };
+      if (t >= MIN) { form.style.width = t + "px"; return; }
+    }
+    if (bestA && bestA.t >= 150) {
+      apply(bestA.step, 0);
+      form.style.width = bestA.t + "px";
+      return;
+    }
+    if (base.rows >= 2) {
+      var bestB = null;
+      for (i = 0; i < ladder.length; i++) {
+        var extra = applyTaller(ladder[i], base, baseNavH);
+        if (extra === null) continue;
+        m = measure();
+        t = Math.min(MAX, m.slack - 4);
+        if (!bestB || t > bestB.t) bestB = { step: ladder[i], extra: extra, t: t };
+        if (t >= MIN) { form.style.width = t + "px"; return; }
+      }
+      if (bestB && (!bestA || bestB.t > bestA.t)) {
+        apply(bestB.step, bestB.extra);
+        form.style.width = bestB.t + "px";
+        return;
+      }
+    }
+    if (bestA) { apply(bestA.step, 0); form.style.width = bestA.t + "px"; }
+    else { apply(null, 0); form.style.width = Math.max(target, 0) + "px"; }
+  }
+  fit();
+  var raf = 0;
+  window.addEventListener("resize", function () {
+    if (raf) return;
+    raf = requestAnimationFrame(function () { raf = 0; fit(); });
+  });
+  window.addEventListener("load", fit);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
+})();
+</script>
 <script>
 "use strict";
 var SEARCH_PRODUCTS = [{"u": "../products/probiotic/", "n": ["Live-Flora™ Probiotic Powder", "Live-Flora™ 益生菌粉", "Probiotic Complete Powder"]}, {"u": "../products/postbiotic-gel/", "n": ["Postbiotics Gel 15ml", "后生元调理凝胶", "Postbiotics Soothing Gel"]}, {"u": "../products/hairball/", "n": ["Hairball Control Paste", "化毛营养膏"]}, {"u": "../products/joint-chews/", "n": ["Hip & Joint Soft Chews", "关节养护软咀嚼"]}, {"u": "../products/fish-oil/", "n": ["Wild Fish Oil Softgels", "野生深海鱼油软胶囊"]}, {"u": "../products/skin-spray/", "n": ["Skin & Coat Spray 200ml", "Skin & Coat Spray", "皮毛护理喷雾"]}, {"u": "../products/dental/", "n": ["洁齿磨牙棒", "Dental Sticks for Dogs"]}, {"u": "../products/calm-chews/", "n": ["舒缓咀嚼片", "Calming Chews"]}, {"u": "../products/multi-powder/", "n": ["Daily Multivitamin Powder", "每日综合维生素粉"]}, {"u": "../products/urinary/", "n": ["Cranberry Urinary Chews", "蔓越莓泌尿咀嚼片"]}, {"u": "../products/milk/", "n": ["幼宠羊奶粉", "Goat Milk Powder"]}, {"u": "../products/duo-bundle/", "n": ["犬猫健康组合礼盒", "Duo Wellness Gift Box"]}];
