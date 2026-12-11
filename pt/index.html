@@ -455,14 +455,19 @@
     .oem-grid{grid-template-columns:1fr}
     .co-name{font-size:1.35rem}
   }
-  /* Hero carousel (3 slides) */
+  /* Hero carousel (4 slides, one shared height: JS sizes .hero-track to
+     the tallest slide, shorter slides centre vertically, so rotating
+     never changes the hero block height) */
   .hero-carousel{position:relative;background:var(--green-dark)}
-  .hero-track{display:block}
+  .hero-track{display:block;position:relative}
   .hero-slide{display:none}
-  .hero-slide.active{display:block}
-  .hero-slide .hero2{background:transparent}
+  .hero-slide.active{display:block;height:100%}
+  .hero-slide .hero2{background:transparent;height:100%}
+  .hero-slide .hero2 .wrap{height:100%;align-content:center}
+  .hero-track.hero-measuring .hero-slide{display:block;position:absolute;left:0;right:0;top:0;height:auto;visibility:hidden}
+  .hero-track.hero-measuring .hero-slide .wrap{height:auto}
   .hero-slide-plain{background:linear-gradient(118deg,var(--green-dark) 0%,var(--green-deep) 58%,#0a5a4a 100%);color:#e6f2e9}
-  .hero-slide-plain .wrap{padding-top:44px;padding-bottom:52px}
+  .hero-slide-plain .wrap{padding-top:44px;padding-bottom:52px;height:100%;display:flex;flex-direction:column;justify-content:center}
   .hero-slide-plain h2{color:#fff;font-size:clamp(1.7rem,3.4vw,2.5rem)}
   .hero-slide-plain .lede{color:#c3dcc9;margin:12px 0 0;max-width:44rem}
   .mini-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:24px}
@@ -473,6 +478,8 @@
   .mini-card p{margin:4px 0 0;font-size:.84rem;color:#c3dcc9}
   .hero-show-img{border-radius:18px;overflow:hidden;margin-top:22px;box-shadow:0 18px 44px rgba(0,0,0,.3)}
   .hero-show-img img{width:100%;aspect-ratio:21/8;object-fit:cover}
+  .hero-cert-img{border-radius:18px;overflow:hidden;margin-top:22px;box-shadow:0 18px 44px rgba(0,0,0,.3)}
+  .hero-cert-img img{width:100%;height:auto;object-fit:contain}
   .hero-dots{position:relative;z-index:5;display:flex;justify-content:center;gap:9px;margin-top:-38px;padding:0 16px 10px}
   .hero-dots button{width:11px;height:11px;min-height:0;border-radius:50%;border:2px solid #fff;background:transparent;padding:0}
   .hero-dots button[aria-current="true"]{background:#c9a227;border-color:#c9a227}
@@ -667,11 +674,19 @@
         <div class="hero-show-img"><img src="../assets/images/show-orlando.webp" alt="宠物行业展会现场氛围示意插图" loading="lazy" decoding="async" /></div>
         <div class="hero-cta"><a class="btn btn-light" href="#shows">查看展会计划</a><a class="btn btn-outline-w" href="#inquiry-mid">预约展会洽谈</a></div>
       </div></div>
+      <div class="hero-slide hero-slide-plain"><div class="wrap">
+        <p class="kicker" style="color:#c9a227">资质原件</p>
+        <h2>九张证书，一次看完</h2>
+        <p class="lede">九张证书对应质量体系、生产许可、产品注册与专利；点按图片可看原图，需要按证书编号核验可邮件索取高清扫描件。</p>
+        <div class="hero-cert-img"><a href="../assets/images/cert-stage-banner-brand-toned.png" target="_blank" rel="noopener" aria-label="查看证书原图"><img src="../assets/images/cert-stage-banner-brand-toned.png" alt="合作工厂的九张资质证书原件：质量管理体系、饲料生产许可证、兽药GMP、HACCP、FDA 注册与专利证书" width="1920" height="649" loading="lazy" decoding="async" /></a></div>
+        <div class="hero-cta"><a class="btn btn-light" href="quality/">质检与认证</a></div>
+      </div></div>
     </div>
     <div class="hero-dots" role="tablist" aria-label="首屏轮播切换">
       <button type="button" data-hero-dot="0" aria-current="true" aria-label="第 1 张：工厂主横幅"></button>
       <button type="button" data-hero-dot="1" aria-current="false" aria-label="第 2 张：定制能力总览"></button>
       <button type="button" data-hero-dot="2" aria-current="false" aria-label="第 3 张：展会计划"></button>
+      <button type="button" data-hero-dot="3" aria-current="false" aria-label="第 4 张：证书原件"></button>
     </div>
   </div>
 
@@ -1785,7 +1800,7 @@ function showToast(text){
     slides.forEach(function(s, i){ s.classList.toggle("active", i === idx); });
     dots.forEach(function(d, i){ d.setAttribute("aria-current", i === idx ? "true" : "false"); });
   }
-  function start(){ if (reduced || timer) return; timer = setInterval(function(){ go(idx + 1); }, 5000); }
+  function start(){ if (reduced || timer) return; timer = setInterval(function(){ go(idx + 1); }, 3000); }
   function stop(){ if (timer){ clearInterval(timer); timer = null; } }
   dots.forEach(function(d){ d.addEventListener("click", function(){ stop(); go(parseInt(d.getAttribute("data-hero-dot"), 10)); start(); }); });
   var car = document.getElementById("heroCarousel");
@@ -1794,6 +1809,26 @@ function showToast(text){
     car.addEventListener("mouseleave", start);
     car.addEventListener("touchstart", stop, {passive:true});
   }
+  /* Equal height: size the track to the tallest slide so rotating never
+     changes the hero block height. Hidden slides are measured absolutely
+     positioned (visibility:hidden) in one synchronous pass, so nothing
+     paints or scrolls. Re-measured after i18n/market copy lands
+     (DOMContentLoaded + a tick), on load, once fonts settle and on
+     resize, since wrapping differs per market and viewport. */
+  function fit(){
+    track.classList.add("hero-measuring");
+    var h = 0;
+    slides.forEach(function(s){ if (s.offsetHeight > h) h = s.offsetHeight; });
+    track.classList.remove("hero-measuring");
+    if (h) track.style.height = h + "px";
+  }
+  var fitTimer = null;
+  function fitSoon(){ clearTimeout(fitTimer); fitTimer = setTimeout(fit, 120); }
+  document.addEventListener("DOMContentLoaded", function(){ setTimeout(fit, 0); });
+  window.addEventListener("load", fit);
+  window.addEventListener("resize", fitSoon);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
+  fit();
   go(0);
   start();
 })();
@@ -2413,6 +2448,7 @@ var LEAF = {
 "第 1 张：工厂主横幅":{en:"Slide 1: factory banner",es:"Diapositiva 1: banner de fábrica",de:"Folie 1: Werksbanner",ja:"1枚目：工場バナー",pt:"Slide 1: banner da fábrica"},
 "第 2 张：定制能力总览":{en:"Slide 2: customization overview",es:"Diapositiva 2: resumen de personalización",de:"Folie 2: Anpassungsübersicht",ja:"2枚目：カスタム概要",pt:"Slide 2: visão geral de personalização"},
 "第 3 张：展会计划":{en:"Slide 3: trade show plan",es:"Diapositiva 3: plan de ferias",de:"Folie 3: Messeplan",ja:"3枚目：展示会予定",pt:"Slide 3: plano de feiras"},
+"第 4 张：证书原件":{en:"Slide 4: certificates",es:"Diapositiva 4: certificados",de:"Folie 4: Zertifikate",ja:"4枚目：証明書",pt:"Slide 4: certificados"},
 "虚拟工厂导览区域":{en:"Virtual factory tour areas",es:"Zonas de la visita virtual",de:"Bereiche der virtuellen Führung",ja:"バーチャルツアーエリア",pt:"Áreas do tour virtual"},
 "虚拟导览：生产车间灌装贴标线":{en:"Virtual tour: workshop filling & labelling line",es:"Visita virtual: línea de llenado y etiquetado",de:"Virtuelle Führung: Abfüll- und Etikettierlinie",ja:"バーチャルツアー：充填・ラベリングライン",pt:"Tour virtual: linha de envase e rotulagem"}
 };
