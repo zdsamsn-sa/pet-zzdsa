@@ -180,7 +180,6 @@ footer.site address a{font-weight:700}
 .cert-stage figcaption b{display:block;color:var(--ink);font-size:.95rem;margin-bottom:2px}
 @media (max-width:820px){.store-search{margin-left:0;width:100%}.store-search input{flex:1;width:auto;max-width:none}}
 </style>
-<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
 </head>
 <body>
 <div class="topbar"><div class="wrap">
@@ -243,7 +242,7 @@ document.getElementById("marketSelect").addEventListener("change", function(){
     </div>
     <form class="inq-form" id="inqForm" novalidate>
       <h2>获取工厂报价</h2>
-      <p class="hint">提交后会生成一封带完整询盘内容的邮件，由你确认发送至 pet@zzdsa.com。</p>
+      <p class="hint">提交后，询盘将直接发送到工厂邮箱和 WhatsApp，无需跳转，你会留在当前页面。</p>
       <div class="field-row">
         <div class="field"><label for="fName">您的姓名 *</label><input id="fName" type="text" autocomplete="name" /></div>
         <div class="field"><label for="fEmail">企业邮箱 *</label><input id="fEmail" type="email" autocomplete="email" /></div>
@@ -261,87 +260,63 @@ document.getElementById("marketSelect").addEventListener("change", function(){
 </div>
 <script>
 "use strict";
-/* EmailJS is the email channel once real keys replace the placeholders below.
-   While any value is still a placeholder, emailjsConfigured() is false and the
-   email path stays exactly the previous FormSubmit flow — no error, no lost
-   inquiry. The recipient address lives only inside the EmailJS template;
-   nothing in this page names or passes a recipient. */
-var EMAILJS_CONFIG = {
-  publicKey: "iC5WelJOG7qwWkpGbTpKM",
-  serviceId: "service_4250yia",
-  templateId: "template_ie35pqm"
-};
 var FORMSUBMIT_URL = "https://formsubmit.co/ajax/pet@zzdsa.com";
-function emailjsConfigured(){
-  if (!EMAILJS_CONFIG.publicKey || EMAILJS_CONFIG.publicKey.indexOf("YOUR_") === 0) return false;
-  if (!EMAILJS_CONFIG.serviceId || EMAILJS_CONFIG.serviceId.indexOf("YOUR_") === 0) return false;
-  if (!EMAILJS_CONFIG.templateId || EMAILJS_CONFIG.templateId.indexOf("YOUR_") === 0) return false;
-  return typeof window !== "undefined" && !!window.emailjs && typeof window.emailjs.send === "function";
-}
 function sendFormSubmit(payload, onOk, onFail){
   fetch(FORMSUBMIT_URL, { method: "POST", headers: { "Content-Type": "application/json", "Accept": "application/json" }, body: JSON.stringify(payload) }).then(function(res){ if (!res || !res.ok){ onFail(); return; } res.json().then(function(data){ if (data && (data.success === false || data.success === "false")) onFail(); else onOk(); }, function(){ onOk(); }); }, function(){ onFail(); });
 }
-/* Email channel: EmailJS first when configured; templateParams carries the
-   inquiry fields only — never a recipient. Any EmailJS failure (or a 10s
-   stall) falls back to FormSubmit; the caller keeps mailto as last resort. */
-function sendInquiryEmail(params, payload, onOk, onFail){
-  if (!emailjsConfigured()){ sendFormSubmit(payload, onOk, onFail); return; }
-  var settled = false;
-  var guard = setTimeout(function(){
-    if (settled) return; settled = true;
-    sendFormSubmit(payload, onOk, onFail);
-  }, 10000);
-  try {
-    window.emailjs.send(EMAILJS_CONFIG.serviceId, EMAILJS_CONFIG.templateId, params, { publicKey: EMAILJS_CONFIG.publicKey }).then(function(){
-      if (settled) return; settled = true; clearTimeout(guard); onOk();
-    }, function(){
-      if (settled) return; settled = true; clearTimeout(guard); sendFormSubmit(payload, onOk, onFail);
-    });
-  } catch(err){
-    if (!settled){ settled = true; clearTimeout(guard); sendFormSubmit(payload, onOk, onFail); }
-  }
-}
+/* Email channel: submit directly to the fixed FormSubmit recipient. */
+/* Fixed endpoint recipient: pet@zzdsa.com. No visitor mail app is opened. */
+function sendInquiryEmail(params, payload, onOk, onFail){ sendFormSubmit(payload, onOk, onFail); }
 document.getElementById("inqForm").addEventListener("submit", function(e){
   e.preventDefault();
   var name = document.getElementById("fName").value.trim();
   var email = document.getElementById("fEmail").value.trim();
   var ok = document.getElementById("inqOk");
+  var submit = document.querySelector("#inqForm button[type=submit]");
   ok.style.display = "block";
-  if (!name || !email || email.indexOf("@") < 1 || email.indexOf(".") < 0){
-    ok.innerHTML = "<b>" + "\u8fd8\u5dee\u4e00\u6b65\uff1a\u8bf7\u586b\u5199\u59d3\u540d\u548c\u6709\u6548\u7684\u4f01\u4e1a\u90ae\u7bb1\uff0c\u6211\u4eec\u624d\u80fd\u628a\u62a5\u4ef7\u53d1\u7ed9\u4f60\u3002" + "</b>";
+  if (!name || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+    ok.textContent = "Please enter your name and a valid business email.";
     return;
   }
-  var lines = [
-    "\u60a8\u7684\u59d3\u540d *" + ": " + name,
-    "\u4f01\u4e1a\u90ae\u7bb1 *" + ": " + email,
-    "\u6211\u60f3\u54a8\u8be2" + ": " + document.getElementById("fType").value,
-    "\u610f\u5411\u4ea7\u54c1" + ": " + (document.getElementById("fProduct").value || "-"),
-    "\u9884\u4f30\u6570\u91cf" + ": " + (document.getElementById("fQty").value.trim() || "-"),
-    "\u91c7\u8d2d\u8981\u6c42\uff08\u5242\u578b\u3001\u5305\u88c5\u3001\u76ee\u6807\u5e02\u573a\u7b49\uff09" + ": " + (document.getElementById("fMsg").value.trim() || "-")
-  ];
-  var subject = "\u83b7\u53d6\u5de5\u5382\u62a5\u4ef7" + " — " + name;
-  var bodyText = lines.join("\n");
-  var href = "mailto:pet@zzdsa.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(bodyText);
-  ok.innerHTML = "正在发送询盘…";
-  var payload = { _subject: subject, _template: "table", _captcha: "false", _replyto: email };
-  lines.forEach(function(line){ var i = line.indexOf(": "); if (i > 0) payload[line.slice(0, i)] = line.slice(i + 2); });
-  var emailParams = { from_name: name, from_email: email, inquiry_type: document.getElementById("fType").value, market: "", product: document.getElementById("fProduct").value, quantity: document.getElementById("fQty").value.trim(), message: document.getElementById("fMsg").value.trim(), time: new Date().toISOString() };
-  var done = false;
-  function sent(){ if (done) return; done = true; clearTimeout(timer); ok.innerHTML = "询盘已发送 ✓ 询盘已直接发到工厂邮箱，WhatsApp 也已打开并预填了同样的内容，在那边点一下发送即可。工厂 1 个工作日内回复。"; }
-  function fail(){ if (done) return; done = true; clearTimeout(timer); ok.innerHTML = "<b>自动发送没成功。</b> 正在打开你的邮箱 App，询盘已预填好，点发送即可；也可以点下面的按钮。WhatsApp 也已打开并预填了询盘内容。" + '<br/><br/><a href="' + href + '">' + "\u6253\u5f00\u90ae\u4ef6\u5e76\u53d1\u9001\u8be2\u76d8 \u2192" + "</a>"; try { window.location.href = href; } catch(err){} }
-  var timer = null;
-  function apiSent(){ if (done) return; done = true; clearTimeout(timer); ok.innerHTML = "询盘已发送 ✓ 询盘已直接发送到工厂，WhatsApp 立即送达，无需再点发送。工厂 1 个工作日内回复。"; try { sendInquiryEmail(emailParams, payload, function(){}, function(){}); } catch(err){} }
-  function legacySend(){
-    try { window.open("https://wa.me/14808185845?text=" + encodeURIComponent(subject + "\n" + bodyText), "_blank"); } catch(err){}
-    timer = setTimeout(function(){ fail(); }, 15000);
-    try { sendInquiryEmail(emailParams, payload, sent, fail); } catch(err){ fail(); }
-  }
-  var apiSettled = false;
-  function apiFallback(){ if (apiSettled) return; apiSettled = true; legacySend(); }
-  var apiGuard = setTimeout(apiFallback, 12000);
-  try {
-    fetch("/api/inquiry", { method: "POST", headers: { "Content-Type": "application/json", "Accept": "application/json" }, body: JSON.stringify({ name: name, email: email, company: "", type: document.getElementById("fType").value, product: document.getElementById("fProduct").value, quantity: document.getElementById("fQty").value.trim(), message: document.getElementById("fMsg").value.trim(), market: "" }) }).then(function(res){ if (!res){ clearTimeout(apiGuard); apiFallback(); return; } res.json().then(function(data){ clearTimeout(apiGuard); if (apiSettled) return; apiSettled = true; if (data && data.ok === true) apiSent(); else legacySend(); }, function(){ clearTimeout(apiGuard); apiFallback(); }); }, function(){ clearTimeout(apiGuard); apiFallback(); });
-  } catch(err){ clearTimeout(apiGuard); apiFallback(); }
+  var data = {
+    name: name,
+    email: email,
+    company: "",
+    type: document.getElementById("fType").value,
+    product: document.getElementById("fProduct").value,
+    quantity: document.getElementById("fQty").value.trim(),
+    message: document.getElementById("fMsg").value.trim(),
+    market: ""
+  };
+  var subject = "Get a factory quote — " + name;
+  var payload = { _subject: subject, _template: "table", _captcha: "false", _replyto: email, "Customer name": name, "Customer email": email, "Inquiry type": data.type, "Product of interest": data.product || "-", "Estimated quantity": data.quantity || "-", "Requirements": data.message || "-" };
+  var emailParams = {
+    from_name: name,
+    from_email: email,
+    inquiry_type: data.type,
+    market: data.market,
+    product: data.product,
+    quantity: data.quantity,
+    message: data.message,
+    time: new Date().toISOString()
+  };
+  ok.textContent = "正在同时发送到邮箱和 WhatsApp…";
+  if (submit) submit.disabled = true;
+  var emailResult = new Promise(function(resolve){
+    try { sendInquiryEmail(emailParams, payload, function(){ resolve(true); }, function(){ resolve(false); }); }
+    catch (err) { resolve(false); }
+  });
+  var whatsappResult = fetch("/api/inquiry", {
+    method: "POST",
+    headers: { "Content-Type": "application/json", "Accept": "application/json" },
+    body: JSON.stringify(data)
+  }).then(function(res){
+    return res.json().then(function(result){ return !!(res.ok && result && result.ok === true); }, function(){ return false; });
+  }, function(){ return false; });
+  Promise.all([emailResult, whatsappResult]).then(function(results){
+    ok.textContent = (results[0] && results[1]) ? "询盘已发送 ✓ 信息已同步发送到工厂邮箱和 WhatsApp，你可以留在当前页面。" : "暂时无法确认两个渠道都已送达。请稍后重试，或使用本页联系方式直接联系。";
+    if (submit) submit.disabled = false;
+  });
 });
 </script>
 </main>
